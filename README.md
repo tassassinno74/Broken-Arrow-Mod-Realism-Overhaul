@@ -5,7 +5,7 @@
 <p align="center"><b>The campaign, the scenarios and the skirmish, fought the way the equipment was actually built to fight.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-6.5-2ea44f?style=for-the-badge" alt="Version 6.5">
+  <img src="https://img.shields.io/badge/version-6.6-2ea44f?style=for-the-badge" alt="Version 6.6">
   <img src="https://img.shields.io/badge/Broken%20Arrow-1.2.2-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.2.2">
   <img src="https://img.shields.io/badge/MelonLoader-0.7.3-8957e5?style=for-the-badge" alt="MelonLoader 0.7.3">
   <br>
@@ -22,7 +22,7 @@
 </div>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.5-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download ALL-IN-ONE 6.5"></a>
+  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.6-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download ALL-IN-ONE 6.6"></a>
   <a href="https://discord.gg/brokenarrowrealism"><img src="https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
   <a href="https://ko-fi.com/brokenarrowrealism"><img src="https://img.shields.io/badge/KO--FI-SUPPORT%20THE%20MOD-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
   <a href="https://www.youtube.com/@FrenchBaguette0609"><img src="https://img.shields.io/badge/YOUTUBE-THE%20CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
@@ -37,6 +37,8 @@ Broken Arrow gives you real vehicles, real weapons and real doctrine, and then l
 This mod rewrites **more than 12,000 values** with real-world data and rebuilds the game around them: real armour, engines, rates of fire, loadouts and published ranges up to 100 km, every price set on real combat value, and an **enemy commander** who plays like a real staff. You fight as a **nation**, one of thirteen countries in two camps, NATO and CSTO, with the equipment it really fields, and you **choose your realism**: Vanilla, Realistic or Semi-realistic.
 
 You play the campaign, the official scenarios, the skirmish and the mod's own modes against the AI (**Logistics Front**, **Breakthrough**, **Command Post Hunt**) alone, or together in the mod's own lobbies: co-op against the AI with up to 5 players, or PvP between mod players up to 5 v 5. The official servers are never used.
+
+**6.6** adds the **PCM faction** (armed groups played by the mod's AI, in solo on the official multiplayer maps), a **Squad reinforcement** setting, a Breakthrough with **no time limit** and **reversing** in solo. The AI commander is less passive and keeps its distances, air defence, aircraft, kamikaze drones and many weapons come closer to real life, and games between friends get many fixes. [What's new in 6.6.](#new-66)
 
 **6.5** makes **Javelin, JAGM, Spike LR, Hellfire Longbow and PARS 3 LR** fire-and-forget again, fixes a crash after the AI's precision strikes and brings **cards** back: Poland's Shilka, the Geran-2, surface-to-surface missiles and NATO kamikaze drones. [What's new in 6.5.](#new-65)
 
@@ -72,7 +74,7 @@ You play the campaign, the official scenarios, the skirmish and the mod's own mo
 
 | The mod | The battlefield | Practical |
 |---|---|---|
-| [What's new in 6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [6.0](#new-60) | [Vehicles and the Arsenal](#vehicles) | [Download and install](#install) |
+| [What's new in 6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [6.0](#new-60) | [Vehicles and the Arsenal](#vehicles) | [Download and install](#install) |
 | [Playing together](#lobbies) · [crossplay and privacy](#privacy) | [Ground war](#ground-war) | [Update or uninstall](#update) |
 | [The mod's menu](#menu) | [Air war](#air-war) | [Settings](#settings) |
 | [Your deck](#deck) | [The enemy commander](#commander) | [Where it runs](#where-it-runs) · [Questions players ask](#faq) |
@@ -81,6 +83,111 @@ You play the campaign, the official scenarios, the skirmish and the mod's own mo
 | | [Underneath it all](#underneath) | [Community](#community) · [Credits and licence](#credits) |
 
 ---
+
+<a id="new-66"></a>
+
+## 🆕 What's new in 6.6
+
+> **The 6.6 in five lines**
+> - **PCM faction**: a third side played by the mod's AI, armed groups that enter from a flank: **Off** (default), **Allied with NATO**, **Allied with Russia** or **Against everyone**. In solo, on the official multiplayer maps.
+> - **New settings**: **Squad reinforcement** (realistic wounded, or the base game's refill at depots) and **Time limit: No limit** in Breakthrough. In solo, vehicles finally back up in reverse.
+> - **AI commander**: less passive on the Logistics Front, its vehicles keep their distances, it no longer sees through smoke, its aircraft no longer take off towards a known air defence only to turn back without firing, and the cards it buys come with their turret. In scenarios, the mod leaves the script's own units alone.
+> - **Air war**: your aircraft no longer leave on their own to hunt between two orders; one fire-and-forget missile per target with Shift+click; hypersonic missiles engaged only by Patriot, S-400 and S-350; ships fire SM-6 and ESSM at helicopters.
+> - **Fixes**: a crash in the Arsenal, games between friends (depots, surrender vote, long loading), real kamikaze drones, real autocannon penetration, a mine plough for the Bradley and Stryker ESV.
+
+> From 6.5, close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the `RealismOverhaul_Vehicules` folder into the game folder, as before (let Windows replace the files). **Every player in a lobby needs 6.6.**
+
+### 💥 Crashes and stability
+- The game no longer closes in the **Arsenal** while it prepares the base game's wheels of some vehicles (PLL-05, WZ551, ZBD-09...). This fault was also in 6.5.
+- **Precision strikes**: the mod no longer touches them at all. They are the base game's own.
+- Two functions that could close the game are replaced by the game's own code: the texture of the fog banks and the moving parts of the 3D vehicles.
+- The low-flight control of aircraft checks everything before it acts; at the slightest doubt, it leaves the aircraft to the game.
+- The mod no longer sets any of its hooks during a battle: those it used to set mid-battle are now set once, when the game starts.
+- **After the game closed unexpectedly**, the mod writes a short summary at the next launch (`PLANTAGE_<date>.txt` in `UserData\RealismOverhaul_Sonde`) and puts it at the top of the file to send.
+
+### 🧠 AI commander
+- **Logistics Front: less passive.** It sends its tanks from the start, buys its air defence only once it has seen an aircraft (or after 8 minutes), defends its base before it is invaded, keeps a reserve that follows the line and pushes again after 5 minutes without action.
+- **No more crowding on its lines**: its vehicles keep their distances (100 m when stopped, 50 m in a full assault, 50 m for trucks) and gather 1,000 m behind the line, under cover.
+- It no longer sees through **smoke**.
+- **Its aircraft no longer take off towards an air defence they already know, only to turn back without firing.** An air defence the AI has spotted and then lost from sight still counts as a threat when it plans a sortie, until one of its units sees the spot empty or the air defence is destroyed. In flight, when an air defence covers the rest of the route, the aircraft takes a new route or turns back before it enters the air defence's range.
+- Its aircraft count the missiles they fire correctly, also after the order to return; their self-defence air-to-air missiles no longer count towards their attack, and an aircraft with no guided missile left goes home. An aircraft is no longer sent on a mission without the weapon for it: an air-to-ground weapon fitted for a ground attack, an anti-radar missile for SEAD.
+- Its air defence that reaches 20 km or more keeps its radar on.
+- Its anti-tank gunners who are still guiding a missile are no longer moved before the impact (30 s at most). This now works for the AI ally too.
+- A crew that "stays and fights" is no longer evacuated by force while its vehicle is not hit again.
+- The mod's cards that the AI buys come with their turret (some used to leave without one).
+- It no longer buys radar cards that players cannot buy.
+
+### 🎮 Modes and menus
+- **PCM faction (armed groups)**: a third faction played by the mod's AI, groups that belong to no real organisation. **Off** (default: nothing changes), **Allied with NATO**, **Allied with Russia** or **Against everyone**. They enter from a flank, far from both bases, 3 minutes in at the earliest; they never take a zone and count for no victory. Solo only, on the official multiplayer maps (**Create a game > Multiplayer maps > Play solo**). [More.](#pcm)
+- **Breakthrough: Time limit**: **Per line (normal)** (default) or **No limit**. With no limit, the battle ends when line 3 is taken, when a side has had no units for 1 minute, or when the player leaves. With friends, the host chooses.
+- **Squad reinforcement**: **Realistic: wounded evacuated** (default, as before) or **Base game: depots replace soldiers** (not realistic: a supply crate, a depot or an IFV refills the whole squad, the dead included). In **Create a game** (Realism tab) and in **Esc > Options > Mod**; with friends, the host's choice, shown in the lobby and in the lobby list.
+- **Reversing in solo**: vehicles finally back up in reverse instead of turning round: a hit vehicle falling back, backing up after unloading, the reverse button, "let pass" on a narrow bridge, an artillery piece backing up after it fires. With friends, nothing changes.
+- **Nuclear weapons: Disabled** also refuses the Pershing II and the Iskander-M; the description of the setting says so (6 aircraft and 2 missiles).
+- **Weather**: a fixed weather lowers sight on the ground like the changing weather (90 / 75 / 55 %), for everyone, the AI included. It snows instead of raining on Narva and Tallinn Harbour.
+- **For the host**, **Map size**, **Weather** and **Wrecks, bodies, fires and craters** are locked once the lobby is created; the line says "Chosen when the lobby was created: ...". They are free again once the lobby is closed.
+- Nuclear weapons, Abandonment allowed and PCM faction no longer keep a locked value from the previous game.
+- **Enemy commander**: level 1 is called **Easy** where he plays, and **Absent** only where it really turns him off; the chevrons shown are those of the right map.
+- The lobby and the lobby list show the 6 ranges chosen by the host, and a Breakthrough with no time limit.
+- **Vanilla mode** saved in your options: city fighting, electronic warfare and the view of aircraft over forests follow it from the start.
+- Official skirmish: ships are placed on an enlarged map too.
+- **Scenarios**: the mod no longer touches the units of the scenario's own script (the bots that the mod's commander does not play). Their helicopters are no longer put into low flight or given a fuel limit, their aircraft are no longer sent back to refuel, and their vehicles' orders are no longer moved back to the water's edge. Before, the script's helicopters could be sent home and run out of fuel, and the script no longer brought them back. In a scenario, the mod's AI commander only takes command of the infantry that leaves its own transports (or jumps from its own aircraft), never of the script's units.
+
+### 🤝 Games between friends
+- The host captures supply depots like the other players.
+- A friend whose loading takes long is no longer removed from the game (a black screen for several minutes).
+- Only the players present vote for surrender: a friend who left no longer blocks it.
+- Messages from a friend to the host that get lost on the way are sent again, a friend who comes back after a drop is no longer simulated twice, and the Logistics Front money stays right for everyone.
+- **With several human players, air defence no longer fires at shells, rockets and dropped bombs**: it put the game out of sync. In solo, nothing changes.
+- The **AI ally** and **AI ally country** lines no longer show for the host (no AI ally plays there).
+
+### 🛡️ Air defence
+- **Networked air defence**: the launcher that has taken an aircraft keeps it long enough to aim and fire (before, launchers passed the target to each other endlessly and aircraft got through).
+- **C-RAM and anti-aircraft guns** aim right against artillery shells and mortar bombs: the mod reads the shell's real speed. In solo only (see above).
+- **Ships**: SM-6 and ESSM missiles fire at helicopters and low-flying aircraft within the ship's radar horizon; the Mk 45 gun's anti-aircraft shell has a 10 m proximity fuse and a 120 m minimum range.
+- **Kinzhal and Kh-32 hypersonic missiles**: only the Patriot, the S-400 and the S-350 can engage them, about one in three is shot down, and a missed shot no longer destroys the missile.
+- Against helicopters in flight, the realistic spread of machine guns and cannons applies again in solo and against the AI (a check switched it off by mistake); with friends, nothing changes.
+- A ground radar that is on spots a low-flying helicopter up to its radar horizon (about 20 km for a helicopter 10 m above the ground).
+- **1V119 Reostat**: its radar only sees ground targets that move (vehicles up to 10 km, infantry up to 5 km), once it has stood still for 5 minutes, never through a forest, and half as far in the rain.
+
+### ✈️ Aircraft and helicopters
+- **Your aircraft** no longer leave on their own to hunt an aircraft between two orders of their queue. Automatic hunting waits for 10 s of unbroken rest and follows the **Engage helicopters / aircraft / drones** boxes (aircraft armed against air targets get them too), even against the game's automatic attack and at x4 speed.
+- Aircraft no longer climb to fire at an abandoned vehicle, and no longer climb and dive in a loop over the same target.
+- An aircraft that climbed to high flight to fire a missile at a ground target **stays high** during its attack instead of gliding back down (as over Kosovo in 1999, above 4,500 m against light air defence).
+- **Maverick and other fire-and-forget missiles**: with Shift+click on several targets, the aircraft or helicopter sends one missile per target; a laser-guided missile stays on its target until impact.
+- The **guns** of the F-15, F-16, F/A-18, F-22 (M61), F-35A (GAU-22), Su-24 and MiG-31 (GSh-6-23M) can fire at ground units.
+- **Kh-25ML**: minimum range 2.5 km instead of 200 m (aircraft and helicopters).
+- **New real loadouts**: Su-35S "1x R-37M + 2x R-77M" (not on the Chinese Su-35); Su-57 "2x R-77M + 2x R-74M2"; Mi-8AMTSh-VN and Ka-29: 8 thermobaric Ataka missiles.
+- **Su-57**: 2 R-77 per main bay instead of 3, with prices set to match.
+- **Z-10W**: it gets its 23 mm gun and its missiles back (the mod refused them at every loading), and its tail rotor turns.
+
+### 🎯 Anti-tank, guns and armour
+- **Javelin and Spike LR fired from the ground** follow the game's trajectory again, which adapts to the distance: at short range they no longer fly over their target (the top attack stays).
+- **Autocannons**: penetration set back to the manufacturers' real values (30 mm Bushmaster II 110 mm instead of 125, 57 mm, 2A42 / 2A72, GAU-8, CV9035, 20 mm, NC621...).
+- **Bradley ESV and Stryker ESV**: new **Mine plough** button (16 km/h at most). It pushes surface-laid mines out of the way; buried and magnetic mines are not touched. The AI uses it too.
+- **Camouflage**: a vehicle that has stood still for 4 minutes (outside a forest, without firing for 30 s) is harder to see for observers without a thermal camera; nothing changes against thermal cameras.
+- **Anti-drone roof**: it stops a small single charge (4.5 kg at most) and tears under a heavier or tandem charge.
+- **ZTZ-99A and ZTQ-15**: their gun-launched missiles ride a laser beam, as in real life. Chaff, jammers and towed decoys no longer fool them, but smoke can.
+
+### 💣 Kamikaze drones
+- Each kamikaze drone only has the choices of the real drone, with its charge in the name of the choice: LUCAS 18.1 kg and 194 km/h, Liutyi 75 kg, Warmate 1.4 kg (electric, 150 km/h), HX-2 4 kg (220 km/h), Switchblade 600 tandem charge (185 km/h), Mini Harpy 7 kg (electric, 370 km/h). The old choices are replaced in saved decks.
+
+### 🚙 Vehicles and cards
+- **Type-625** and **ZBL-08AG**: the base game's wheels. **ZTZ-20**: its turret finally turns apart from the hull.
+- The base game's wheels on our vehicles no longer shine white at night.
+- **Fallschirmjäger** (Germany): the Wirkmittel 90 is replaced by a second Panzerfaust 3.
+- **Ukraine and Estonia**: the M252 mortar is no longer offered (it did not have its real look).
+
+### 🖥️ Interface
+- Cards made in **South Korea** and **Israel** show the small flag of their country (for example the K9 in Poland and Estonia, the Mini Harpy in Estonia).
+- Chinese: the mod's button is called "创建对局" everywhere.
+- New texts in 5 languages: PCM faction, Time limit, Squad reinforcement, snow, "No AI for this country".
+- **Battle log**: it also notes when the AI crowds together and when it stays passive (less than 10 % of its units firing in 3 minutes).
+
+### ⚡ Performance
+- **Start of a battle**: the aircraft choice list is read only once, under the black screen, and the mod's 3D vehicles chosen by the AI are prepared in advance.
+- **Fewer stutters when the AI's 3D vehicles arrive**: a vehicle that the AI buys is prepared before it appears, and its images are decoded in the background.
+- **Less memory**: the mod lets go of the 3D vehicle data that no unit on the map uses. When a battle loads, it does so once many vehicles have been read since the game started; in battle, it does so for a vehicle type that has been off the map for 8 minutes (2 minutes in Low-end PC mode). The data is read again when that vehicle comes back.
+- **Zombie scenario**: 150 dead squads are shown at most; the oldest disappear (beyond that, the frame rate dropped).
 
 <a id="new-65"></a>
 
@@ -224,7 +331,7 @@ Each Chinese vehicle now has its own 3D model, its real data and the real weapon
 - **Abandonment allowed**: Yes / No (No: vehicles fight to the death; aircraft crews keep their real chances of survival).
 
 ### 🎯 Combat
-- **C-RAM** also targets mortar bombs, artillery shells, rockets and Grad salvos, with its real limits: a 2 km bubble, one target at a time, saturated by a big salvo, short bursts and a real chance per projectile.
+- **C-RAM** also targets mortar bombs, artillery shells, rockets and Grad salvos, with its real limits: a 2 km bubble, one target at a time, saturated by a big salvo, short bursts and a real chance per projectile. (Since 6.6: in solo only.)
 - **Lines of sight**: never through a forest (treetops at 20 m); from high ground you see over it; a garrison looks out from the side of the building facing the target and from the top floor.
 - **Buildings**: neighbouring sections no longer fall from a hit that does not touch them; each charge has its real radius.
 - **Capture by balance of forces** on skirmish zones: a lone shooter no longer blocks a capture; the stronger side takes the zone, all the faster as it is stronger. The **Destruction** mode is back on the front: one large central zone.
@@ -358,7 +465,7 @@ Each Chinese vehicle now has its own 3D model, its real data and the real weapon
 <a id="update"></a>
 
 ### Update from an older version
-Download the new archive with the **DOWNLOAD** button. **From 6.1, 6.0.3 or 6.0.2**, close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the new `RealismOverhaul_Vehicules` folder into the game folder, letting Windows replace the files. Keep MelonLoader 0.7.3 and the other folders as they are; your decks are kept. The first launch after the game update to 1.2.2 takes a few more minutes while MelonLoader rebuilds its files. **From an older version, delete the old `RealismOverhaul_Vehicules` folder from the game folder before you copy anything**: the old files of the 5.9.x versions are no longer used. Then copy the new files and folders over the old ones, open your decks and check them. To play together, you and your friends need exactly the same version, 6.1: otherwise the lobby list shows **Wrong version**.
+Download the new archive with the **DOWNLOAD** button. **From 6.5, or any version from 6.0.2 on**, close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the new `RealismOverhaul_Vehicules` folder into the game folder, letting Windows replace the files. Keep MelonLoader 0.7.3 and the other folders as they are; your decks are kept. The first launch after the game update to 1.2.2 takes a few more minutes while MelonLoader rebuilds its files. **From an older version, delete the old `RealismOverhaul_Vehicules` folder from the game folder before you copy anything**: the old files of the 5.9.x versions are no longer used. Then copy the new files and folders over the old ones, open your decks and check them. To play together, you and your friends need exactly the same version, 6.6: otherwise the lobby list shows **Wrong version**.
 
 ### Uninstall
 Delete `Mods\BrokenArrowRealismOverhaul.dll`, the `UserData\RealismOverhaul...` folders, the `RealismOverhaul_Vehicules` folder and the `RealismOverhaul_SousMods` folder. To remove MelonLoader too, delete `version.dll` and the `MelonLoader` folder. The game's own divisions and menu come back, exactly as before.
@@ -406,7 +513,7 @@ The mod keeps the game off the official servers on purpose and gives it **lobbie
 - **Launch (n/m ready)** for the host, then **Starting in 3… 2… 1…** on every screen. A lobby chat, **Invite**, **Kick** (host only), **Close** or **Leave**.
 
 ### In battle
-- A black **Synchronization** screen: the battle starts when everyone is ready, with the estimated wait.
+- A black **Synchronization** screen: the battle starts when everyone is ready, with the estimated wait. A player whose loading takes long is not removed from the game.
 - **F8** shows the players, and the host can kick one. He can also **block** a player from the games he hosts: his block list stays on his own PC, in `UserData\RealismOverhaul_bloques.txt`, and he can unblock at any time.
 - **Connection lost**: after 15 seconds without news, the host's PC takes over the missing player's units **in pure defence**. When he comes back, the host sends him what he missed and gives his units back.
 
@@ -422,9 +529,10 @@ Start the game again and open **Find a lobby**: your host's game shows **Rejoin 
 |---|---|
 | **Battle chat** | **All** and **Allies**, with the sender's name and colour, in every language. |
 | **Units, timers, player list, objectives, scores** | The same on every PC, as in an official game. |
-| **Surrender vote** | **Esc > Surrender**: the host counts the votes. |
+| **Surrender vote** | **Esc > Surrender**: the host counts the votes of the players present. |
 | **Money** | Each player gets his own starting points and his share of the income; the side's unit cap is the cap per player times its players. |
-| **Depots, mines, explosions, repairs, suppression, damaged parts** | The same for everyone. |
+| **Depots, mines, explosions, repairs, suppression, damaged parts** | The same for everyone. The host captures depots like the other players. |
+| **Air defence** | With several human players, it does not fire at shells, rockets and dropped bombs (it would put the game out of sync); in solo, it does. |
 | **Scenario scripts** | Units handed out by an official PvE scenario reach the right player. |
 | **The same battle** | Every PC builds the same map and the same stats. **The host's rules and settings apply to everyone.** |
 
@@ -456,13 +564,13 @@ The mod gives the game a menu of its own, clean and in your language. A green in
 | Card | What it opens |
 |---|---|
 | **Campaign** | The game's campaign, untouched, played with the mod's rules. |
-| **Create a game** | On the left: **Multiplayer maps** (the skirmish is here), **Game modes vs AI** (Logistics Front, Breakthrough, Command post hunt), **Official scenarios** and **Steam Workshop**. On the right, **one panel** for everything: the map, the mode, the size, the recommended memory, the **number of players**, **Max units per player**, the **realism mode**, the host's ranges, aircraft spawn and abandonment settings, your side, country and battlegroup, the enemy commander (level and countries), the AI ally (solo only), the lobby, the time and the weather; for an official scenario, the **Difficulty** and the **Enemy bots** and **Allied bots**. Then **Play solo** or **Play multiplayer**. |
+| **Create a game** | On the left: **Multiplayer maps** (the skirmish is here), **Game modes vs AI** (Logistics Front, Breakthrough, Command post hunt), **Official scenarios** and **Steam Workshop**. On the right, **one panel** for everything: the map, the mode, the size, the recommended memory, the **number of players**, **Max units per player**, the **realism mode** and **squad reinforcement**, the host's ranges, aircraft spawn and abandonment settings, the **PCM faction** (solo, multiplayer maps), the **time limit** of Breakthrough, your side, country and battlegroup, the enemy commander (level and countries), the AI ally (solo only), the lobby, the time and the weather; for an official scenario, the **Difficulty** and the **Enemy bots** and **Allied bots**. Then **Play solo** or **Play multiplayer**. |
 | **Find a lobby** | The mod's lobbies (Steam and VK Play) and your **Steam friends playing the mod**. |
 | **Guide** | The whole mod explained: getting started, game modes, realism modes, range settings, wounded and evacuation, engineers and repair, supply, artillery, air war and air defence, electronic warfare, the battle log, the scenario AI commander. Also on the mod's home page. |
 | **Training centre** | Learn the mod step by step. Also on the mod's home page. |
 
 ### Options > Mod
-**Esc > Options > Mod** keeps what belongs to you: the **realism mode**, the duration of **wrecks, bodies, fires and craters**, the **unit cap**, **Vehicle abandonment**, **Laser designators**, the **Battle log**, the **Low-end PC mode**, the **Interface (HUD)** and **About**. [All the settings.](#settings)
+**Esc > Options > Mod** keeps what belongs to you: the **realism mode**, **squad reinforcement**, the duration of **wrecks, bodies, fires and craters**, the **unit cap**, **Vehicle abandonment**, **Laser designators**, the **Battle log**, the **Low-end PC mode**, the **Interface (HUD)** and **About**. [All the settings.](#settings)
 
 ### Report a mod bug 🐞
 The game's bug button, in the main menu and in battle, opens the mod's **Report a mod bug** window: where to report on the Discord, the logs to attach **before you start the game again** (`Latest.log`, the `Logs` folder and the game's `GameLogs` folder, each with an **Open folder** button), and a line with the versions to copy into the ticket.
@@ -475,19 +583,22 @@ Everything in the mod is always on, except the few things below, shown in Englis
 | Setting | Where | Choices |
 |---|---|---|
 | **Realism mode** | Esc > Options > Mod, or **Create a game** | **Vanilla** gives every card of the mod the stats of its base-game card; **Realistic** keeps the real values untouched; **Semi-realistic** (default) rebalances them: +60 % health on everything, aircraft included, ranges unchanged, aircraft a little luckier against missiles, more survivors from a destroyed carrier, sturdier buildings. Locked during the battle |
-| **Wrecks, bodies, fires and craters** | Esc > Options > Mod | 5, 15, 30 or 60 minutes or **Infinite** (30 by default). Also the time after which an abandoned vehicle that nobody recovers destroys itself (never with Infinite) |
+| **Squad reinforcement** | Esc > Options > Mod, or **Create a game** (Realism tab) | **Realistic: wounded evacuated** (default): a fallen soldier is killed, lightly wounded or seriously wounded; after 5 min of care at a supply crate, a depot or your base, the lightly wounded rejoin their squad. **Base game: depots replace soldiers**: a crate, a depot or an IFV refills the whole squad, the dead included (not realistic). Set by the host; not used in Vanilla mode |
+| **Wrecks, bodies, fires and craters** | Esc > Options > Mod | 5, 15, 30 or 60 minutes or **Infinite** (30 by default). Also the time after which an abandoned vehicle that nobody recovers destroys itself (never with Infinite). For the host, locked once the lobby is created |
 | **Number of players** | **Create a game**, and the lobby screen | 1 to 5 against the AI; 2, 4, 6, 8 or 10 between players on the front maps (1 v 1 to 5 v 5). Set by the host, locked at launch |
 | **Max units per player** | **Create a game**, or Esc > Options > Mod | 25, 50, 75, 100, 125 or 150 per player (100 by default); a side's total is that number times its players, and the AI across has the same total (450 at most). Or **Dynamic**: no limit for the players; the AI starts at 150, rises to the players' number of units on the map and never comes down during the battle (450 at most). Chosen before the game and locked in battle |
 | **Your side** | **Create a game** | NATO, CSTO or **Mixed** (any deck in the scenarios; the AI takes the faction across) |
-| **Air defence range** | Host, before the game | Realistic, 25 km, 15 km or Vanilla; greyed out in Vanilla mode |
+| **PCM faction (armed groups)** | **Create a game**, solo on an official multiplayer map | **Off** (default), **Allied with NATO**, **Allied with Russia** or **Against everyone**: a third faction played by the mod's AI that enters from a flank, takes no zone and counts for no victory. Chosen before the game |
+| **Time limit** | **Create a game**, Breakthrough | **Per line (normal)** (default) or **No limit**. Set by the host |
+| **Air defence: long range** | Host, before the game | Realistic, 25 km, 15 km or Vanilla; short range, MANPADS and guns have their own lines; greyed out in Vanilla mode |
 | **Missile and artillery range** | Host, before the game | Realistic, 50 %, 25 % or Vanilla; greyed out in Vanilla mode |
 | **Aircraft spawn** | Host, before the game | Aircraft 1, 5 or 10 km behind the map edge; helicopters 1, 2, 3 or 5 km |
 | **Abandonment allowed** | Host, before the game | **Yes** or **No** (No: vehicles fight to the death; aircraft crews keep their real chances of survival) |
 | **Vehicle abandonment** | Esc > Options > Mod | **Manual** (default: a flashing yellow triangle and an **Abandon** button at 30 % health or less) or **Automatic**; each player for his own vehicles. The AI always abandons automatically |
 | **Laser designators** | Esc > Options > Mod | **Automatic** (default; a laser you set yourself is never moved) or **Manual** (nothing is automatic); each player for his own units, never set by the host |
 | **Graphics lines** | Options > Graphics | **Object distance**, **Grass distance**, **Grass density**, **Tree distance**, **Shadow distance** (0 to 5,000 m), shadows and effects one by one, **Menu frame rate**, a **Default values** button; **DLSS** (NVIDIA RTX) and FSR 3 switch each other off. Each player sets his own |
-| **Map size** | **Create a game** | Vanilla, Medium or Large, with the real kilometres of each map. The campaign keeps the game's own size |
-| **Weather** | **Create a game**, **Additional settings** | Automatic, Clear, Cloudy, Overcast, Rain or Fog, and **Weather during the game**: **Fixed** or **Changing** |
+| **Map size** | **Create a game** | Vanilla, Medium or Large, with the real kilometres of each map. The campaign keeps the game's own size. For the host, locked once the lobby is created |
+| **Weather** | **Create a game**, **Additional settings** | Automatic, Clear, Cloudy, Overcast, Rain or Fog, and **Weather during the game**: **Fixed** or **Changing**. For the host, locked once the lobby is created |
 | **Commanders** | **Create a game**: **Enemy commander** and **AI ally (solo)** | Their level and countries |
 | **Scenarios** | **Create a game**, for an official scenario | **Difficulty** (Easy, Normal, Hard) and **Enemy bots** / **Allied bots** (None, 1, 2 or 3) |
 | **Mod AI commander (scenario)** | **Create a game**, for a scenario | **By difficulty** (default: Easy = the script alone, Normal = like a normal player, Hard = much harder) or **Off** (no mod commander at any difficulty). Set by the host |
@@ -570,7 +681,7 @@ The game only knows two sides, so every country belongs to one of them: NATO cou
 - **Real engines to choose** for each vehicle, with their name and horsepower: older ones cheaper, newer ones dearer. The engine changes the acceleration, and the top speed only when it really does.
 - **Real protections to choose**: reactive armour, active protection, armour kits for light vehicles and radars.
 - **External protection (+10)**: slat cages on Russian, Belarusian and Ukrainian tanks and armoured vehicles, which really stop part of the rockets and single-charge HEAT missiles on the sides and rear. The slat armour already fitted on light vehicles protects too (+5).
-- **Anti-drone roof (+10)**: stops the first small drone that hits the roof, then it is torn off. Big kamikaze drones get through.
+- **Anti-drone roof (+10)**: stops the first small drone with a single charge (4.5 kg at most) that hits the roof, then it is gone. A heavier or tandem charge tears it and gets through.
 - **Camouflage** on tanks and armoured vehicles: terrain pattern (+5), bushes (+10), very dense bushes (+20). Harder to spot, decoration only.
 - **Front equipment**: a dozer blade (+10) on Soviet-school tanks to dig in 3 times faster without engineers, or **KMT-6 / KMT-8 mine ploughs** (+10) on Russian tanks: a mine in the path of a track goes off on the plough, and the **Mine-clearing mode** button sweeps a lane at 12 km/h. The AI uses them too.
 - Loadouts the real vehicle never carried are hidden, and the pylon choices of aircraft go from the most to the least powerful, with filters.
@@ -626,6 +737,7 @@ Stress rises with hits **and near misses**, up to **shaken** and then **panicked
 - **City fighting**: infantry in a building is hard to drive out with small arms, and a single ordinary shell no longer wipes out a squad inside; explosives, thermobarics, artillery and tank guns still work.
 - Infantry bodies stay for the duration you chose, even off-screen.
 - **Standing soldiers are treated** at a depot, a supply truck or the base; snipers reach their real practical range.
+- **Squad reinforcement**, chosen before the game: **Realistic** (default), the lightly wounded rejoin their squad after 5 min of care, while the dead and the seriously wounded do not come back; **Base game**, a crate, a depot or an IFV refills the whole squad, the dead included.
 
 <a id="entrench"></a>
 
@@ -633,11 +745,12 @@ Stress rises with hits **and near misses**, up to **shaken** and then **panicked
 - **Five real levels** for infantry and vehicles that stay in place, up to 45 minutes, faster near supply, with engineers or with a dozer blade. Each level makes the unit harder to spot, to hit and to drive out.
 - **Two kinds of engineers** in every country: **sappers** lay and clear mines (**Clear a mine lane**) and repair vehicles; **construction engineers** fortify buildings and carry a depot's stock inside. Engineers can fortify a whole area with visible walls.
 - **Special forces and recon** move, camouflage and aim faster.
+- **A vehicle at a halt hides**: after 4 minutes standing still outside a forest, without firing for 30 s, it is harder to spot for observers without a thermal camera; nothing changes against thermal cameras.
 
 ### Mines
 - **Engineers** lay anti-tank mines in a line; a mine is live the moment it lands, and **any vehicle** that rolls over it is destroyed, friend or foe.
 - **Remote mining**, the same number on each side: RAAM shells for the United States, 9M28K rockets for Russia, 10 km range, mines that stay for the whole game, at most 100 per side. Grad anti-tank mine rockets can also be fired as a full salvo.
-- **Mine clearing**: mine-clearing vehicles, sappers, and KMT ploughs with their **Mine-clearing mode**.
+- **Mine clearing**: mine-clearing vehicles, sappers, KMT ploughs with their **Mine-clearing mode**, and the **Mine plough** of the Bradley ESV and Stryker ESV (16 km/h at most), which pushes surface-laid mines aside but not buried or magnetic ones.
 - Mines are shared by every player in co-op, with their explosion and crater.
 
 ### Artillery
@@ -681,12 +794,12 @@ Every aircraft and helicopter carries its **real self-protection suite** (flares
 In Semi-realistic, each countermeasure succeeds 25 % more often. Several add up, never beyond 95 %.
 
 ### Aircraft and helicopters
-- **Real manoeuvrability**: every fighter turns at its real rate, those with thrust vectoring first, and can **dodge a missile**. Your fighters with no order hunt the enemy aircraft your side sees, then come home when hit or short of ammunition. They never climb on their own toward an air target beyond 10 km: you climb with the button.
+- **Real manoeuvrability**: every fighter turns at its real rate, those with thrust vectoring first, and can **dodge a missile**. Your fighters with no order hunt the enemy aircraft your side sees, after 10 s of unbroken rest and as the **Engage helicopters / aircraft / drones** boxes allow, then come home when hit or short of ammunition. They never climb on their own toward an air target beyond 10 km: you climb with the button.
 - **Stealth against radar only**: stealth aircraft are found by radar much closer, by the age of the radar, while eyes and infrared see them like any other aircraft.
 - **Real engines**: real thrust, climb and turn.
 - **Real endurance** on every map and a **real turnaround time** at base (5 to 45 minutes). Helicopters can **land**, engine off.
 - **Aircraft appear 1, 5 or 10 km and helicopters 1, 2, 3 or 5 km outside the map, behind their own side**, as the host chooses. No aircraft is shot down as it appears.
-- **Low flight** hides from long-range radar missiles but hands you to every gun in reach, and big aircraft no longer crash in it; **high flight** is seen by all, up to the real ceiling of the air defence.
+- **Low flight** hides from long-range radar missiles but hands you to every gun in reach, and big aircraft no longer crash in it; **high flight** is seen by all, up to the real ceiling of the air defence. An aircraft that climbs to fire a missile at a ground target stays high during its attack.
 
 ### Strike
 - **Glide bombs** at their real stand-off (50 to 100 km), released with the precision-strike order; guided bombs of several calibres are all released.
@@ -694,12 +807,18 @@ In Semi-realistic, each countermeasure succeeds 25 % more often. Several add up,
 - **Over 160 real loadouts** on the right pylons, among them UMPK glide bombs (FAB-500 and FAB-1500), SDB and StormBreaker (up to 28 SDB), HARM, JSOW, GBU-54, and Ataka + Verba on helicopters; loadouts the real aircraft never carried are hidden. The StormBreaker hits a moving target, and heavy guided bombs no longer fall straight down.
 - **Real missile profiles**: the Kinzhal, the Zircon and the ARRW fly the way they really do; Javelin, Spike and Hellfire dive onto the roof.
 - **Laser designation** on the units that really carry a designator: **Automatic** or **Manual** (Esc > Options > Mod); a laser you set yourself is never moved, and the automatic laser never picks abandoned vehicles.
-- **Kamikaze drones**: five engines, three warheads, and the **DIVE HERE** button. Jet kamikaze drones can only be shot down by missiles.
+- **One missile per target**: with Shift+click on several targets, an aircraft or helicopter sends one Maverick (or other fire-and-forget missile) per target; a laser-guided missile stays on its target until impact.
+- **Guns against the ground**: the guns of the F-15, F-16, F/A-18, F-22, F-35A, Su-24 and MiG-31 can fire at ground units.
+- **Kamikaze drones**: the Geran-2 with five engines and three warheads; the LUCAS, Liutyi, Warmate, HX-2, Switchblade 600 and Mini Harpy with only the choices of the real drone, its charge in the name of the choice; and the **DIVE HERE** button. Jet kamikaze drones can only be shot down by missiles.
 
 ### Air defence
 - **Two anti-air missile hits bring down anything that flies.** A 12.7 mm machine gun reaches a helicopter in flight up to 1,000 m; cannons without radar reach helicopters at 1,500 m at most.
 - **You set each launcher**: missiles, helicopters, aircraft, drones. **Anti-missile** and **Rocket/bomb intercept** switches on the systems built for it.
-- **C-RAM** also targets mortar bombs, artillery shells, rockets and Grad salvos, with its real limits: a 2 km bubble, one target at a time, saturated by a big salvo, short bursts and a real chance per projectile.
+- **Networked air defence**: the launcher that has taken an aircraft keeps it long enough to aim and fire.
+- **C-RAM** also targets mortar bombs, artillery shells, rockets and Grad salvos, with its real limits: a 2 km bubble, one target at a time, saturated by a big salvo, short bursts and a real chance per projectile. It aims with the shell's real speed. **In solo only**: with several human players, air defence does not fire at shells, rockets and dropped bombs, because it would put the game out of sync.
+- **Hypersonic missiles**: only the Patriot, the S-400 and the S-350 can engage the Kinzhal and the Kh-32, and about one in three is shot down.
+- **Ships**: SM-6 and ESSM missiles also fire at helicopters and low-flying aircraft within the ship's radar horizon.
+- **A ground radar that is on** spots a low-flying helicopter up to its radar horizon (about 20 km for a helicopter 10 m above the ground).
 - **The host sets the ranges**: air defence Realistic, 25 km, 15 km or Vanilla; missiles and artillery Realistic, 50 %, 25 % or Vanilla.
 - **A radar that is on gets picked up** by enemy aircraft; switch it off to hide.
 
@@ -713,14 +832,16 @@ In Semi-realistic, each countermeasure succeeds 25 % more often. Several add up,
 
 A second commander plays the enemy side of every campaign mission next to the mission script, takes the place of the computer players in scenarios and skirmishes, and is the only enemy in the modes vs AI.
 
-- **A player's eyes**: he sees exactly what the game shows his side, nothing more, and decides after a staff delay. **No hidden advantage.**
+- **A real staff's pace**: he decides after a staff delay, not in an instant.
 - **One commander for every two players** on the front against the AI: 1 for 1-2 players, 2 for 3-4, 3 for 5, attacking from different sides.
 - **You choose his country**, one or several of the other camp, and he bears the name of its head of state (for the United States, General Dan Caine).
 - **He reads what you field and answers it**: your helicopters bring surface-to-air missiles, your artillery brings counter-battery, your armour brings anti-tank teams and a flanking group.
 - **Defence first**: a real defensive line with its air defence and a reserve, recon before every attack, ambushes at bridges, crossroads and forest edges.
+- **Spread out like a real unit**: his vehicles keep their distances (100 m when stopped, 50 m in a full assault and for trucks) and gather 1,000 m behind the line, under cover.
+- **On the Logistics Front he takes the initiative**: tanks from the start, a reserve that follows the line, and a new push after 5 minutes without action.
 - **Disciplined fire**: guns that move after every salvo, air defence that never rides in the assault column, aircraft that never fly into known air defence. He calls for fire support and hunts the air defence he has seen.
 - **He learns**: a technique that fails is not used twice on the same objective, and an axis where he lost units is avoided.
-- **He spends like you**: a real wallet, cards like yours, supply trucks, engineers and sappers.
+- **He spends from a real wallet**: cards like yours, supply trucks, engineers and sappers.
 - **He never breaks a mission**: he checks the script before adding anything.
 
 **An AI ally** can fight at your side when you play alone against the AI, with the same brain as the enemy. In Breakthrough it pushes into contested zones and sends reinforcements; on the front it buys like the enemy (infantry, air defence, reserve, operations) and holds a defensive line. It also calls for fire support and hunts the air defence it has seen.
@@ -747,10 +868,17 @@ The mod's own mode: two bases, a big map, one enemy, and no money unless your su
 | **Victory** | Keep a ground unit inside the enemy base for 2 minutes and you win; the same rule applies to your own base. |
 
 ### Breakthrough
-The attacker must take **three defence lines** one after the other in urban districts, 45 minutes per line, against a defender who sees every line and has his helicopters, aircraft and anti-tank minefields from the start.
+The attacker must take **three defence lines** one after the other in urban districts, 45 minutes per line, against a defender who sees every line and has his helicopters, aircraft and anti-tank minefields from the start. With **Time limit: No limit**, there is no countdown: the battle ends when the attacker takes line 3, when a side has had no units for 1 minute, or when the player leaves.
 
 ### Command Post Hunt
 Find and destroy the enemy command post, with your supply stock as your money.
+
+<a id="pcm"></a>
+
+### PCM faction (armed groups)
+A third faction played by the mod's AI: armed groups that belong to no real organisation. They enter the map from a flank, far from both bases, 3 minutes in at the earliest. They never take a zone, count for no victory, and their losses give no points.
+- **Off** (default): nothing changes. **Allied with NATO** or **Allied with Russia**: they fight at the side of that camp (read from the country of the decks). **Against everyone**: they are the enemies of both sides.
+- Solo only, on the official multiplayer maps: **Create a game > Multiplayer maps > Play solo**. Never with friends, never on the game's servers.
 
 ### Players vs players and scenarios
 - On the **multiplayer maps**: the official mode, Front, Breakthrough or Hunt in pure **players vs players**, from 1 v 1 up to 5 v 5, with no AI.
@@ -812,7 +940,9 @@ Sizes in kilometres. **Medium** is 144 km² or more, **Large** 200 to 225 km².
 - **Heights are measured** on the game's own height map, and a flattened building stops hiding the street behind it. A garrison looks out from the side of the building facing the target and from the top floor.
 - **An unidentified enemy stays a generic contact** until you get close or it opens fire.
 - **Infantry that stops sees further** (binoculars), recon that stops even further (thermal), troops on the run see less. The same for the AI.
-- **Weather**: rain and fog shorten sight a little for everyone, and the weather can change during the game. A **wind** drawn for each battle carries the smoke.
+- **Weather**: rain and fog shorten sight on the ground for everyone, the AI included, whether the weather is fixed or changes during the game. It snows instead of raining on Narva and Tallinn Harbour. A **wind** drawn for each battle carries the smoke.
+- **Smoke** hides from the AI too: it no longer sees through it.
+- **Ground surveillance radar**: the 1V119 Reostat only sees ground targets that move (vehicles up to 10 km, infantry up to 5 km), after 5 minutes at a halt, never through a forest, and half as far in the rain.
 - **Water**: vehicles that cannot swim never drive into it and take the bridges; amphibious vehicles swim at their real speed, and infantry wades the fords. A vehicle in the water is hit as on land. On the maps with real sea on both sides, each side has a launch point for its ships.
 - **Battle icons** stay visible when you zoom out, sized to the camera distance. The fog of war is unchanged.
 
@@ -869,7 +999,7 @@ Sizes in kilometres. **Medium** is 144 km² or more, **Large** 200 to 225 km².
 | The game's scenarios | ✅ Solo, and co-op for the 16 PvE scenarios |
 | Logistics Front, Breakthrough, Command Post Hunt | ✅ Solo, or co-op up to 5 players, one enemy commander for every two players |
 | Skirmish between players | ✅ PvP in a mod lobby, from 1 v 1 up to 5 v 5 |
-| Skirmish alone against the commander | ✅ Create a game > Multiplayer maps > Play solo |
+| Skirmish alone against the commander | ✅ Create a game > Multiplayer maps > Play solo, with the PCM faction if you wish |
 | VK Play version of the game | ✅ Solo, skirmish and campaign; the mod's public lobbies through the optional crossplay |
 | Official servers: lobbies, quick search, ranked | ⛔ Never used: hidden from the menu and closed by the mod |
 | A game started with EasyAntiCheat | ⛔ The mod closes the game |
@@ -917,6 +1047,7 @@ Sizes in kilometres. **Medium** is 144 km² or more, **Large** 200 to 225 km².
 - The Arsenal card of a Shtora vehicle still shows the game's own value; in battle the mod uses the real one.
 - Fast rope: the ropes hang from the middle of every helicopter.
 - Some Steam Workshop maps do not allow every game mode.
+- **Breakthrough with No limit**: as a defender against the AI, the battle only ends when the attacker takes line 3 or has had no units for 1 minute, or when you leave.
 - **Damaged parts in co-op**: the icons are seen by everyone, but the on-screen notice only appears on the PC that fired.
 
 Found something else? Click the game's bug button 🐞: the **Report a mod bug** window tells you where to report it on the [Discord](https://discord.gg/brokenarrowrealism) and which logs to send. Translation errors can be reported the same way.
@@ -931,6 +1062,7 @@ Found something else? Click the game's bug button 🐞: the **Report a mod bug**
 
 | Version | Date | Highlights |
 |:-:|:-:|---|
+| **6.6** | November 2026 | PCM faction (armed groups played by the AI, solo); Squad reinforcement setting; Breakthrough with no time limit; reversing in solo; a less passive AI that keeps its distances and no longer sees through smoke; fixes for games between friends; networked air defence, hypersonic missiles, ships against helicopters, Reostat radar; aircraft that no longer hunt on their own, one missile per target, guns against the ground, new loadouts; real kamikaze drones and autocannon penetration; mine plough for the ESV; AI aircraft that no longer turn back without firing in front of a known air defence; the scenario script's units left to the script; less memory and fewer stutters for 3D vehicles; Arsenal crash fixed. |
 | **6.5** | November 2026 | Crash after the AI's precision strikes in some scenarios fixed (precision strikes as in the base game); vehicle textures in HD (2048 px at most); guided missiles fire-and-forget again; Poland's Shilka, the Geran-2, surface-to-surface missiles and NATO kamikaze drones back. |
 | **6.4** | November 2026 | A more realistic AI commander (supply spread over many depots, air defence and artillery behind the line, vehicles under cover, more infantry, attacks on weak points); realistic buildings sized by their real floor area; air defence: the best-placed launcher fires, cold launch, separate range settings; precision bombing, AC-130 and J-20 fixed; Chinese vehicle models redone. |
 | **6.3** | November 2026 | Fixes after 6.2 and a sharper enemy commander. |
@@ -1011,6 +1143,6 @@ Found something else? Click the game's bug button 🐞: the **Report a mod bug**
 > [!IMPORTANT]
 > **© 2026 tassassinno74. All rights reserved.** You are welcome to download the mod and play it. Re-uploading it anywhere (Steam, Steam Workshop, Nexus Mods, ModDB or any other site), redistributing it, reusing its code or data, or publishing modified versions without the author's written permission is not allowed. Full terms: [LICENSE](LICENSE). MelonLoader, included in the ALL-IN-ONE archive, keeps its own licence (Apache 2.0, file included).
 
-<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.5-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.5"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="by tassassinno74"></p>
+<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.6-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.6"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="by tassassinno74"></p>
 
 <div align="right"><a href="#top">back to top</a></div>

@@ -5,7 +5,7 @@
 <p align="center"><b>La campagne, les scénarios et l'escarmouche, menés comme le matériel a réellement été conçu pour combattre.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-6.5-2ea44f?style=for-the-badge" alt="Version 6.5">
+  <img src="https://img.shields.io/badge/version-6.6-2ea44f?style=for-the-badge" alt="Version 6.6">
   <img src="https://img.shields.io/badge/Broken%20Arrow-1.2.2-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.2.2">
   <img src="https://img.shields.io/badge/MelonLoader-0.7.3-8957e5?style=for-the-badge" alt="MelonLoader 0.7.3">
   <br>
@@ -22,7 +22,7 @@
 </div>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.5-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Télécharger ALL-IN-ONE 6.5"></a>
+  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.6-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Télécharger ALL-IN-ONE 6.6"></a>
   <a href="https://discord.gg/brokenarrowrealism"><img src="https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Rejoindre le Discord"></a>
   <a href="https://ko-fi.com/brokenarrowrealism"><img src="https://img.shields.io/badge/KO--FI-SUPPORT%20THE%20MOD-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Soutenir le mod sur Ko-fi"></a>
   <a href="https://www.youtube.com/@FrenchBaguette0609"><img src="https://img.shields.io/badge/YOUTUBE-THE%20CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Chaîne YouTube"></a>
@@ -38,9 +38,11 @@ Ce mod réécrit **plus de 12 000 valeurs** avec des données réelles et recons
 
 Tu joues la campagne, les scénarios officiels, l'escarmouche et les modes du mod contre l'IA (**Front Logistique**, **Percée**, **Chasse au poste de commandement**) seul, ou ensemble dans les salons du mod : jusqu'à 5 en coop contre l'IA, ou jusqu'à 5 contre 5 en JcJ entre joueurs du mod. Les serveurs officiels ne sont jamais utilisés.
 
+La **6.6** ajoute la **faction PCM** (des groupes armés joués par l'IA du mod, en solo sur les cartes multijoueur officielles), un réglage **Renfort des escouades**, une Percée **sans limite de temps** et la **marche arrière** en solo. Le commandant IA est moins passif et garde ses distances, la défense antiaérienne, les avions, les drones kamikazes et beaucoup d'armes se rapprochent du vrai, et les parties entre amis reçoivent de nombreuses corrections. [Nouveautés de la 6.6.](#new-66)
+
 La **6.5** rend à **Javelin, JAGM, Spike LR, Hellfire Longbow et PARS 3 LR** leur « tire et oublie », corrige un plantage après les frappes de précision de l'IA et ramène des **cartes** : la Shilka polonaise, le Geran-2, des missiles sol-sol et les drones kamikazes de l'OTAN. [Nouveautés de la 6.5.](#new-65)
 
-La **6.4** apporte un **commandant IA plus réaliste**, des **bâtiments réalistes** dont les places suivent la vraie surface, une **défense aérienne** plus fine et de nombreuses corrections. [Nouveautés de la 6.5.](#new-65) · [6.4](#new-64)
+La **6.4** apporte un **commandant IA plus réaliste**, des **bâtiments réalistes** dont les places suivent la vraie surface, une **défense aérienne** plus fine et de nombreuses corrections. [Nouveautés de la 6.4.](#new-64)
 
 **La 6.1** est faite pour le jeu **1.2.2** : le plantage au chargement des cartes est réparé. Elle ajoute une **sonde** que tu règles toi-même (Désactivée, Activée ou Complète, rien n'est envoyé sur Internet), une mémoire allégée et un **mode petit PC**, un **nouvel ATH** aux blocs déplaçables et à la taille réglable, des **salons** et une **création de partie** refaits, un **Guide** et un **Centre d'entraînement** dans l'onglet Jouer, un commandant IA des scénarios qui suit la difficulté, de vrais missiles chinois et de nouveaux emports, et beaucoup de corrections. [Nouveautés de la 6.1.](#new-61)
 
@@ -72,7 +74,7 @@ La **6.4** apporte un **commandant IA plus réaliste**, des **bâtiments réalis
 
 | Le mod | Le champ de bataille | Pratique |
 |---|---|---|
-| [Nouveautés de la 6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [de la 6.0](#new-60) | [Véhicules et Arsenal](#vehicles) | [Télécharger et installer](#install) |
+| [Nouveautés de la 6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [de la 6.0](#new-60) | [Véhicules et Arsenal](#vehicles) | [Télécharger et installer](#install) |
 | [Jouer ensemble](#lobbies) · [crossplay et vie privée](#privacy) | [Guerre au sol](#ground-war) | [Mettre à jour ou désinstaller](#update) |
 | [Le menu du mod](#menu) | [Guerre aérienne](#air-war) | [Réglages](#settings) |
 | [Ton deck](#deck) | [Le commandant ennemi](#commander) | [Où il fonctionne](#where-it-runs) · [Les questions des joueurs](#faq) |
@@ -81,6 +83,111 @@ La **6.4** apporte un **commandant IA plus réaliste**, des **bâtiments réalis
 | | [Sous le capot](#underneath) | [Communauté](#community) · [Crédits et licence](#credits) |
 
 ---
+
+<a id="new-66"></a>
+
+## 🆕 Nouveautés de la 6.6
+
+> **La 6.6 en cinq lignes**
+> - **Faction PCM** : un troisième camp joué par l'IA du mod, des groupes armés qui entrent par un flanc : **Absente** (par défaut), **Alliée de l'OTAN**, **Alliée des Russes** ou **Contre tous**. En solo, sur les cartes multijoueur officielles.
+> - **Nouveaux réglages** : **Renfort des escouades** (blessés réalistes, ou escouades refaites aux dépôts comme dans le jeu de base) et **Limite de temps : Sans limite** en Percée. En solo, les véhicules reculent enfin en marche arrière.
+> - **Commandant IA** : moins passif en Front Logistique, ses véhicules gardent leurs distances, il ne voit plus à travers les fumigènes, ses avions ne partent plus vers une DCA connue pour rentrer sans tirer, et les cartes qu'il achète partent avec leur tourelle. Dans les scénarios, le mod laisse les unités du script tranquilles.
+> - **Guerre aérienne** : tes avions ne partent plus seuls à la chasse entre deux ordres ; un missile « tire et oublie » par cible avec Maj+clic ; missiles hypersoniques visés seulement par Patriot, S-400 et S-350 ; les navires tirent leurs SM-6 et ESSM sur les hélicoptères.
+> - **Corrections** : un plantage dans l'Arsenal, les parties entre amis (dépôts, vote de reddition, chargement long), de vrais drones kamikazes, la vraie perforation des canons automatiques, une charrue de déminage pour les Bradley et Stryker ESV.
+
+> Si tu viens de la 6.5, ferme le jeu, remplace `Mods\BrokenArrowRealismOverhaul.dll` et copie le dossier `RealismOverhaul_Vehicules` dans le dossier du jeu, comme avant (laisse Windows remplacer les fichiers). **Tous les joueurs d'un salon doivent avoir la 6.6.**
+
+### 💥 Plantages et stabilité
+- Le jeu ne se ferme plus dans l'**Arsenal** quand il prépare les roues du jeu de base de certains véhicules (PLL-05, WZ551, ZBD-09...). Ce défaut était aussi dans la 6.5.
+- **Frappes de précision** : le mod ne les touche plus du tout. Ce sont celles du jeu de base.
+- Deux fonctions qui pouvaient faire fermer le jeu sont remplacées par le code du jeu lui-même : la texture du brouillard en bancs et les pièces mobiles des véhicules 3D.
+- Le pilotage des avions près du sol vérifie tout avant d'agir ; au moindre doute, il laisse faire le jeu.
+- Le mod ne pose plus aucun crochet pendant une bataille : ceux qu'il posait en pleine bataille sont posés une seule fois, au lancement du jeu.
+- **Après une fermeture imprévue du jeu**, le mod écrit un petit résumé au lancement suivant (`PLANTAGE_<date>.txt` dans `UserData\RealismOverhaul_Sonde`) et le met en tête du fichier à envoyer.
+
+### 🧠 Commandant IA
+- **Front Logistique : moins passif.** Il sort ses chars dès le départ, n'achète sa DCA qu'après avoir vu un aéronef (ou après 8 minutes), défend sa base avant l'invasion, garde une réserve qui suit la ligne et relance une poussée après 5 minutes sans action.
+- **Il ne s'entasse plus sur ses lignes** : ses véhicules gardent leurs distances (100 m à l'arrêt, 50 m en plein assaut, 50 m pour les camions) et se rassemblent 1 000 m derrière la ligne, à couvert.
+- Il ne voit plus à travers les **fumigènes**.
+- **Ses avions ne partent plus vers une DCA qu'ils connaissent déjà pour rentrer sans tirer.** Une DCA que l'IA a repérée puis perdue de vue compte encore comme une menace quand elle prépare une sortie, jusqu'à ce qu'une de ses unités voie la place vide ou que la DCA soit détruite. En vol, quand une DCA couvre la suite du trajet, l'avion prend un nouveau trajet ou rentre avant d'entrer dans sa portée.
+- Ses avions comptent juste les missiles qu'ils tirent, même après l'ordre de retour ; leurs missiles air-air d'autodéfense ne comptent plus dans leur attaque, et un avion qui n'a plus de missile guidé rentre. Un avion n'est plus envoyé en mission sans l'arme qu'il lui faut : une arme air-sol montée pour une attaque au sol, un missile antiradar pour le SEAD.
+- Sa DCA qui porte à 20 km ou plus garde son radar allumé.
+- Ses tireurs antichars qui guident encore leur missile ne sont plus déplacés avant l'impact (30 s au plus). C'est maintenant vrai aussi chez l'allié IA.
+- Un équipage qui « reste et se bat » n'est plus évacué de force tant que son véhicule n'est pas touché de nouveau.
+- Les cartes du mod que l'IA achète partent avec leur tourelle (avant, certaines partaient sans).
+- Il n'achète plus de carte radar que les joueurs ne peuvent pas acheter.
+
+### 🎮 Modes et menus
+- **Faction PCM (groupes armés)** : une troisième faction jouée par l'IA du mod, des groupes qui ne sont aucune organisation réelle. **Absente** (par défaut : rien ne change), **Alliée de l'OTAN**, **Alliée des Russes** ou **Contre tous**. Ils entrent par un flanc, loin des deux bases, au plus tôt après 3 minutes ; ils ne prennent aucune zone et ne comptent pour aucune victoire. Solo seulement, sur les cartes multijoueur officielles (**Créer une partie > Cartes multijoueur > Jouer en solo**). [En savoir plus.](#pcm)
+- **Percée : Limite de temps** : **Par ligne (normal)** (par défaut) ou **Sans limite**. Sans limite, la bataille finit quand la ligne 3 est prise, quand un camp n'a plus aucune unité depuis 1 minute, ou quand le joueur part. Entre amis, c'est le choix de l'hôte.
+- **Renfort des escouades** : **Réaliste : blessés évacués** (par défaut, comme avant) ou **Jeu de base : les dépôts remplacent les soldats** (pas réaliste : une caisse, un dépôt ou un VCI refait toute l'escouade, morts compris). Dans **Créer une partie** (onglet Réalisme) et dans **Échap > Options > Mod** ; entre amis, c'est le choix de l'hôte, montré dans le salon et dans la liste des salons.
+- **Marche arrière en solo** : les véhicules reculent enfin en marche arrière au lieu de faire demi-tour : repli d'un véhicule touché, recul après débarquement, bouton de recul, « laisser passer » sur un pont étroit, recul d'une pièce d'artillerie après son tir. Entre amis, rien ne change.
+- **Armes nucléaires : Désactivées** refuse aussi le Pershing II et l'Iskander-M ; la description du réglage le dit (6 avions et 2 missiles).
+- **Météo** : une météo fixe baisse la vue au sol comme la météo changeante (90 / 75 / 55 %), pour tout le monde, IA comprise. Il neige au lieu de pleuvoir sur Narva et Tallinn Harbour.
+- **Chez l'hôte**, **Taille de la carte**, **Météo** et **Épaves, morts, feux et cratères** sont figées dès le salon créé ; la ligne dit « Choisi à la création du salon : ... ». Le salon fermé, elles redeviennent libres.
+- Armes nucléaires, Abandon autorisé et Faction PCM ne gardent plus une valeur figée de la partie d'avant.
+- **Commandant ennemi** : le niveau 1 s'appelle **Facile** là où il joue, et **Absent** seulement là où il coupe vraiment le commandant ; les chevrons montrés sont ceux de la bonne carte.
+- Le salon et la liste des salons montrent les 6 portées choisies par l'hôte, et la Percée « sans limite ».
+- **Mode Vanilla** enregistré dans tes options : les combats en ville, la guerre électronique et la vue des avions au-dessus des forêts le suivent dès le lancement.
+- Escarmouche officielle : les navires sont aussi placés sur une carte agrandie.
+- **Scénarios** : le mod ne touche plus aux unités du script du scénario (les bots que le commandant du mod ne joue pas). Leurs hélicoptères ne sont plus mis en vol bas et n'ont plus de limite de carburant, leurs avions ne sont plus renvoyés faire le plein, et les ordres de leurs véhicules ne sont plus ramenés au bord de l'eau. Avant, les hélicoptères du script pouvaient être renvoyés à leur base et tomber en panne sèche, et le script ne les faisait plus revenir. Dans un scénario, le commandant IA du mod ne prend plus en main que l'infanterie qui sort de ses propres transports (ou qui saute de ses propres avions), jamais les unités du script.
+
+### 🤝 Parties entre amis
+- L'hôte capture enfin les dépôts de ravitaillement comme les autres joueurs.
+- Un ami dont le chargement est long n'est plus retiré de la partie (écran noir de plusieurs minutes).
+- Seuls les joueurs présents votent la reddition : un ami parti ne la bloque plus.
+- Les messages d'un ami vers l'hôte perdus en route sont renvoyés, un ami revenu après une coupure n'est plus simulé deux fois, et l'argent du Front Logistique reste juste chez tout le monde.
+- **Avec plusieurs joueurs humains, la DCA ne tire plus sur les obus, roquettes et bombes larguées** : cela désynchronisait la partie. En solo, rien ne change.
+- Les lignes **Allié IA** et **Pays allié IA** ne s'affichent plus chez l'hôte (aucun allié IA n'y joue).
+
+### 🛡️ Défense antiaérienne
+- **DCA en réseau** : la pièce qui a pris un avion le garde assez longtemps pour viser et tirer (avant, les DCA se passaient la cible sans fin et les avions passaient).
+- **C-RAM et canons antiaériens** visent enfin juste contre les obus d'artillerie et de mortier : le mod lit la vraie vitesse de l'obus. En solo seulement (voir plus haut).
+- **Navires** : les missiles SM-6 et ESSM tirent sur les hélicoptères et les avions en vol bas dans l'horizon radar du navire ; l'obus antiaérien du canon Mk 45 a une fusée de proximité de 10 m et une portée minimale de 120 m.
+- **Missiles hypersoniques Kinjal et Kh-32** : seuls le Patriot, le S-400 et le S-350 peuvent les viser, environ un sur trois est abattu, et un tir raté ne détruit plus le missile.
+- Contre les hélicoptères en vol, la dispersion réaliste des mitrailleuses et des canons s'applique de nouveau en solo et contre l'IA (un contrôle la coupait par erreur) ; entre amis, rien ne change.
+- Un radar au sol allumé repère un hélicoptère en vol bas jusqu'à son horizon radar (environ 20 km pour un hélicoptère à 10 m du sol).
+- **1V119 Reostat** : son radar ne voit que les cibles au sol qui bougent (véhicules jusqu'à 10 km, infanterie jusqu'à 5 km), une fois arrêté depuis 5 minutes, jamais à travers la forêt, et moitié moins loin sous la pluie.
+
+### ✈️ Avions et hélicoptères
+- **Tes avions** ne partent plus seuls chasser un appareil entre deux ordres de leur file. La chasse automatique attend 10 s de repos sans interruption et respecte les cases **Abattre les hélicos / les avions / les drones** (que les avions armés contre l'air reçoivent aussi), même contre l'attaque automatique du jeu et en vitesse x4.
+- Les avions ne montent plus pour tirer sur un véhicule abandonné, et ne montent et descendent plus en boucle sur une même cible.
+- Un avion monté en vol haut pour tirer un missile sur une cible au sol **reste en haut** pendant son attaque, au lieu de redescendre en planant (comme au Kosovo en 1999, au-dessus de 4 500 m contre la DCA légère).
+- **Maverick et autres missiles « tire et oublie »** : avec Maj+clic sur plusieurs cibles, l'avion ou l'hélicoptère envoie un missile par cible ; un missile laser reste sur sa cible jusqu'à l'impact.
+- Les **canons** des F-15, F-16, F/A-18, F-22 (M61), du F-35A (GAU-22), du Su-24 et du MiG-31 (GSh-6-23M) peuvent tirer sur les unités au sol.
+- **Kh-25ML** : portée minimale de 2,5 km au lieu de 200 m (avions et hélicoptères).
+- **Nouveaux emports réels** : Su-35S « 1x R-37M + 2x R-77M » (pas sur le Su-35 chinois) ; Su-57 « 2x R-77M + 2x R-74M2 » ; Mi-8AMTSh-VN et Ka-29 : 8 missiles Ataka thermobariques.
+- **Su-57** : 2 R-77 par soute principale au lieu de 3, prix revus en conséquence.
+- **Z-10W** : il reçoit de nouveau son canon de 23 mm et ses missiles (le mod les refusait à chaque chargement), et son rotor de queue tourne.
+
+### 🎯 Antichars, canons et blindés
+- **Javelin et Spike LR tirés du sol** reprennent la trajectoire du jeu, qui s'adapte à la distance : à courte distance, ils ne passent plus au-dessus de leur cible (l'attaque par le toit reste).
+- **Canons automatiques** : perforation remise aux vraies valeurs des fabricants (30 mm Bushmaster II 110 mm au lieu de 125, 57 mm, 2A42 / 2A72, GAU-8, CV9035, 20 mm, NC621...).
+- **Bradley ESV et Stryker ESV** : nouveau bouton **Charrue de déminage** (16 km/h au plus). Elle écarte les mines posées en surface ; les mines enterrées et magnétiques ne sont pas touchées. L'IA s'en sert aussi.
+- **Camouflage** : un véhicule immobile depuis 4 minutes (hors forêt, sans tirer depuis 30 s) est plus dur à voir pour les observateurs sans caméra thermique ; rien ne change contre la thermique.
+- **Toit anti-drones** : il arrête une petite charge simple (4,5 kg au plus) et se déchire sous une charge plus lourde ou en tandem.
+- **ZTZ-99A et ZTQ-15** : les missiles tirés par leur canon suivent un faisceau laser, comme en vrai. Les paillettes, les brouilleurs et les leurres remorqués ne les trompent plus, mais les fumigènes le peuvent.
+
+### 💣 Drones kamikazes
+- Chaque drone kamikaze n'a plus que les choix de son vrai drone, avec sa charge dans le nom du choix : LUCAS 18,1 kg et 194 km/h, Liutyi 75 kg, Warmate 1,4 kg (électrique, 150 km/h), HX-2 4 kg (220 km/h), Switchblade 600 charge tandem (185 km/h), Mini Harpy 7 kg (électrique, 370 km/h). Les anciens choix sont remplacés dans les decks enregistrés.
+
+### 🚙 Véhicules et cartes
+- **Type-625** et **ZBL-08AG** : roues du jeu de base. **ZTZ-20** : sa tourelle tourne enfin à part de la caisse.
+- Les roues du jeu de base sur nos véhicules ne brillent plus en blanc la nuit.
+- **Fallschirmjäger** (Allemagne) : le Wirkmittel 90 est remplacé par un 2e Panzerfaust 3.
+- **Ukraine et Estonie** : le mortier M252 n'est plus proposé (il n'avait pas sa vraie apparence).
+
+### 🖥️ Interface
+- Les cartes fabriquées en **Corée du Sud** et en **Israël** montrent le petit drapeau de leur pays (par exemple le K9 en Pologne et en Estonie, le Mini Harpy en Estonie).
+- Chinois : le bouton du mod s'appelle « 创建对局 » partout.
+- Nouveaux textes en 5 langues : Faction PCM, Limite de temps, Renfort des escouades, neige, « Pas d'IA pour ce pays ».
+- **Sonde** : elle note aussi quand l'IA s'entasse et quand elle reste passive (moins de 10 % de ses unités qui tirent en 3 minutes).
+
+### ⚡ Performances
+- **Début de bataille** : la liste des choix des avions est lue une seule fois, sous l'écran noir, et les véhicules 3D du mod choisis par l'IA sont préparés d'avance.
+- **Moins d'à-coups à l'arrivée des véhicules 3D de l'IA** : un véhicule que l'IA achète est préparé avant d'apparaître, et ses images sont décodées en arrière-plan.
+- **Moins de mémoire** : le mod libère les données des véhicules 3D qu'aucune unité de la carte n'utilise. Au chargement d'une bataille, il le fait quand beaucoup de véhicules ont été lus depuis le lancement du jeu ; en bataille, il le fait pour un type de véhicule absent de la carte depuis 8 minutes (2 minutes en **Mode petit PC**). Ces données sont relues quand ce véhicule revient.
+- **Scénario zombie** : 150 escouades mortes sont montrées au plus ; les plus anciennes disparaissent (au-delà, les images par seconde chutaient).
 
 <a id="new-65"></a>
 
@@ -225,7 +332,7 @@ Choisis avant la partie, les mêmes chez tous.
 - **Abandon autorisé** : Oui ou Non. Avec Non, les véhicules se battent jusqu'à la mort, et les équipages d'aéronefs gardent leurs vraies chances de survie.
 
 ### 🎯 Combat
-- **C-RAM** : il vise aussi les obus de mortier et d'artillerie et les roquettes, Grad comprises, avec ses vraies limites : une bulle de 2 km, une cible à la fois, saturé par une grosse salve, un tir court et une vraie chance par projectile.
+- **C-RAM** : il vise aussi les obus de mortier et d'artillerie et les roquettes, Grad comprises, avec ses vraies limites : une bulle de 2 km, une cible à la fois, saturé par une grosse salve, un tir court et une vraie chance par projectile. (Depuis la 6.6 : en solo seulement.)
 - **Lignes de vue** : jamais à travers une forêt (cimes à 20 m) ; en hauteur, tu vois par-dessus ; une garnison regarde depuis la façade tournée vers la cible et depuis le dernier étage.
 - **Bâtiments** : les pans voisins ne tombent plus pour un coup qui ne les touche pas, et chaque charge a son vrai rayon.
 - **Capture au rapport de forces** sur les zones d'escarmouche : un tireur isolé ne bloque plus une prise ; le plus fort prend la zone, d'autant plus vite qu'il est plus fort. **Le mode Destruction revient sur le front**, avec une grande zone centrale.
@@ -365,7 +472,7 @@ Choisis avant la partie, les mêmes chez tous.
 <a id="update"></a>
 
 ### Mettre à jour depuis une ancienne version
-Télécharge la nouvelle archive avec le bouton **DOWNLOAD**. **Si tu viens de la 6.1, 6.0.3 ou de la 6.0.2**, ferme le jeu, remplace `Mods\BrokenArrowRealismOverhaul.dll` et copie le nouveau dossier `RealismOverhaul_Vehicules` dans le dossier du jeu, en laissant Windows remplacer les fichiers. Garde MelonLoader 0.7.3 et les autres dossiers tels quels ; tes decks sont gardés. Le premier lancement après la mise à jour du jeu en 1.2.2 prend quelques minutes de plus : MelonLoader refait ses fichiers. **Depuis une version plus ancienne, supprime l'ancien dossier `RealismOverhaul_Vehicules` du jeu avant de copier** : les anciens fichiers de la 5.9.x ne servent plus. Copie ensuite les nouveaux fichiers et dossiers par-dessus les anciens, puis ouvre tes decks et vérifie-les. Pour jouer ensemble, tes amis et toi devez avoir exactement la même version, la 6.1 : sinon, la liste des salons affiche **Mauvaise version**.
+Télécharge la nouvelle archive avec le bouton **DOWNLOAD**. **Si tu viens de la 6.5, ou de toute version depuis la 6.0.2**, ferme le jeu, remplace `Mods\BrokenArrowRealismOverhaul.dll` et copie le nouveau dossier `RealismOverhaul_Vehicules` dans le dossier du jeu, en laissant Windows remplacer les fichiers. Garde MelonLoader 0.7.3 et les autres dossiers tels quels ; tes decks sont gardés. Le premier lancement après la mise à jour du jeu en 1.2.2 prend quelques minutes de plus : MelonLoader refait ses fichiers. **Depuis une version plus ancienne, supprime l'ancien dossier `RealismOverhaul_Vehicules` du jeu avant de copier** : les anciens fichiers de la 5.9.x ne servent plus. Copie ensuite les nouveaux fichiers et dossiers par-dessus les anciens, puis ouvre tes decks et vérifie-les. Pour jouer ensemble, tes amis et toi devez avoir exactement la même version, la 6.6 : sinon, la liste des salons affiche **Mauvaise version**.
 
 ### Désinstaller
 Supprime `Mods\BrokenArrowRealismOverhaul.dll`, les dossiers `UserData\RealismOverhaul...`, le dossier `RealismOverhaul_Vehicules` et le dossier `RealismOverhaul_SousMods`. Pour retirer aussi MelonLoader, supprime `version.dll` et le dossier `MelonLoader`. Les divisions d'origine du jeu et son menu reviennent, exactement comme avant.
@@ -412,7 +519,7 @@ Le mod tient le jeu à l'écart des serveurs officiels, exprès, et lui donne **
 - **Lancer (n/m prêts)** pour l'hôte, puis **Lancement dans 3… 2… 1…** sur chaque écran. Une discussion du salon, **Inviter**, **Exclure** (hôte uniquement), **Fermer** ou **Quitter**.
 
 ### En bataille
-- Un écran noir de **Synchronisation** : la bataille commence quand tout le monde est prêt, avec le temps d'attente estimé.
+- Un écran noir de **Synchronisation** : la bataille commence quand tout le monde est prêt, avec le temps d'attente estimé. Un joueur dont le chargement est long n'est pas retiré de la partie.
 - **F8** affiche les joueurs, et l'hôte peut en exclure un. Avec **Bloquer**, il peut aussi écarter un joueur des parties qu'il héberge : sa liste reste sur son propre PC, dans `UserData\RealismOverhaul_bloques.txt`, et il peut débloquer à tout moment.
 - **Connexion perdue** : après 15 secondes sans nouvelles, le PC de l'hôte reprend les unités du joueur absent **en pure défense**. À son retour, l'hôte lui envoie ce qu'il a manqué et lui rend ses unités.
 
@@ -428,9 +535,10 @@ Relance le jeu et ouvre **Chercher un salon** : la partie de ton hôte affiche *
 |---|---|
 | **Discussion en bataille** | **Tous** et **Alliés**, avec le nom et la couleur de l'expéditeur, dans toutes les langues. |
 | **Unités, minuteries, liste des joueurs, objectifs, scores** | Les mêmes sur chaque PC, comme dans une partie officielle. |
-| **Vote de reddition** | Dans le menu **Échap** : l'hôte compte les voix. |
+| **Vote de reddition** | Dans le menu **Échap** : l'hôte compte les voix des joueurs présents. |
 | **Argent** | Chaque joueur a ses propres points de départ et sa part du revenu ; le plafond d'unités du camp est le plafond par joueur fois le nombre de joueurs. |
-| **Dépôts, mines, explosions, réparations, suppression, pièces endommagées** | Les mêmes pour tous. |
+| **Dépôts, mines, explosions, réparations, suppression, pièces endommagées** | Les mêmes pour tous. L'hôte capture les dépôts comme les autres joueurs. |
+| **Défense antiaérienne** | Avec plusieurs joueurs humains, elle ne tire pas sur les obus, roquettes et bombes larguées (cela désynchroniserait la partie) ; en solo, si. |
 | **Scripts des scénarios** | Les unités données par un scénario JcE officiel arrivent au bon joueur. |
 | **La même bataille** | Chaque PC construit la même carte et les mêmes stats. **Les règles et les réglages de l'hôte s'appliquent à tous.** |
 
@@ -462,13 +570,13 @@ Le mod donne au jeu un menu à lui, épuré et dans ta langue. Une intro verte, 
 | Vignette | Ce qu'elle ouvre |
 |---|---|
 | **Campagne** | La campagne du jeu, intacte, jouée avec les règles du mod. |
-| **Créer une partie** | À gauche : **Cartes multijoueur** (l'escarmouche est là), **Modes de jeu contre l'IA** (Front Logistique, Percée, Chasse au poste de commandement), **Scénarios officiels** et **Steam Workshop**. À droite, **un seul panneau** pour tout : la carte, le mode, la taille, la mémoire conseillée, le **nombre de joueurs**, **Unités max par joueur**, le **mode de réalisme**, ton camp (OTAN, OTSC ou Mixte), ton pays et ton groupe de combat, le commandant ennemi (niveau et pays), l'allié IA (solo seulement), le salon, l'heure et la météo ; pour un scénario officiel, la **Difficulté** et les **Bots ennemis** et **Bots alliés**. Puis **Jouer en solo** ou **Jouer en multijoueur**. |
+| **Créer une partie** | À gauche : **Cartes multijoueur** (l'escarmouche est là), **Modes de jeu contre l'IA** (Front Logistique, Percée, Chasse au poste de commandement), **Scénarios officiels** et **Steam Workshop**. À droite, **un seul panneau** pour tout : la carte, le mode, la taille, la mémoire conseillée, le **nombre de joueurs**, **Unités max par joueur**, le **mode de réalisme** et le **renfort des escouades**, la **faction PCM** (solo, cartes multijoueur), la **limite de temps** de la Percée, ton camp (OTAN, OTSC ou Mixte), ton pays et ton groupe de combat, le commandant ennemi (niveau et pays), l'allié IA (solo seulement), le salon, l'heure et la météo ; pour un scénario officiel, la **Difficulté** et les **Bots ennemis** et **Bots alliés**. Puis **Jouer en solo** ou **Jouer en multijoueur**. |
 | **Chercher un salon** | Les salons du mod (Steam et VK Play) et tes **amis Steam qui jouent au mod**. |
 | **Guide** | Tout le mod expliqué : bien commencer, modes de jeu, modes de réalisme, réglages de portée, blessés et évacuation, génie et réparation, ravitaillement, artillerie, aviation et DCA, guerre électronique, la sonde, le commandant IA des scénarios. Aussi sur la page d'accueil du mod. |
 | **Centre d'entraînement** | Apprends le mod pas à pas. Aussi sur la page d'accueil du mod. |
 
 ### Options > Mod
-**Échap > Options > Mod** garde ce qui t'appartient : le **mode de réalisme**, la durée des **épaves, morts, feux et cratères**, le **plafond d'unités**, l'**Abandon des véhicules**, le **Laser des désignateurs**, la **Sonde**, le **Mode petit PC**, l'**Interface (ATH)** et **À propos**. [Tous les réglages.](#settings)
+**Échap > Options > Mod** garde ce qui t'appartient : le **mode de réalisme**, le **Renfort des escouades**, la durée des **épaves, morts, feux et cratères**, le **plafond d'unités**, l'**Abandon des véhicules**, le **Laser des désignateurs**, la **Sonde**, le **Mode petit PC**, l'**Interface (ATH)** et **À propos**. [Tous les réglages.](#settings)
 
 ### Signaler un bug du mod 🐞
 Le bouton de bug du jeu, dans le menu principal comme en bataille, ouvre la fenêtre **Signaler un bug du mod** : où le signaler sur le Discord, les journaux à joindre **avant de relancer le jeu** (`Latest.log`, le dossier `Logs` et le dossier `GameLogs` du jeu, chacun avec un bouton **Ouvrir le dossier**), et une ligne avec les versions à recopier dans le ticket.
@@ -481,18 +589,21 @@ Tout le mod est toujours actif, sauf les quelques éléments ci-dessous, affich�
 | Réglage | Où | Choix |
 |---|---|---|
 | **Mode de réalisme** | Échap > Options > Mod, ou **Créer une partie** | **Vanilla** : chaque carte du mod prend les stats de sa carte de base du jeu ; **Réaliste** garde les vraies valeurs telles quelles ; **Semi-réaliste** (par défaut) les rééquilibre un peu (+60 % de vie partout, aéronefs compris, portées inchangées ; avions un peu plus chanceux face aux missiles, plus de survivants d'un transport détruit, bâtiments plus solides). Figé pendant la bataille |
-| **Épaves, morts, feux et cratères** | Échap > Options > Mod | 5, 15, 30 ou 60 minutes ou **Infini** (30 par défaut). C'est aussi le délai au bout duquel un véhicule abandonné que personne ne récupère s'autodétruit (jamais avec Infini) |
+| **Renfort des escouades** | Échap > Options > Mod, ou **Créer une partie** (onglet Réalisme) | **Réaliste : blessés évacués** (par défaut) : un soldat tombé est tué, blessé léger ou blessé grave ; après 5 min de soins à une caisse, un dépôt ou ta base, les blessés légers rejoignent leur escouade. **Jeu de base : les dépôts remplacent les soldats** : une caisse, un dépôt ou un VCI refait toute l'escouade, morts compris (pas réaliste). Choix de l'hôte ; sans objet en mode Vanilla |
+| **Épaves, morts, feux et cratères** | Échap > Options > Mod | 5, 15, 30 ou 60 minutes ou **Infini** (30 par défaut). C'est aussi le délai au bout duquel un véhicule abandonné que personne ne récupère s'autodétruit (jamais avec Infini). Chez l'hôte, figé dès le salon créé |
 | **Nombre de joueurs** | **Créer une partie**, ou l'écran du salon | Contre l'IA, de 1 à 5 joueurs ; entre joueurs sur les cartes du front, 2, 4, 6, 8 ou 10 (de 1 contre 1 à 5 contre 5). Choix de l'hôte, figé au lancement |
 | **Unités max par joueur** | **Créer une partie**, ou Échap > Options > Mod | 25, 50, 75, 100, 125 ou 150 par joueur (100 par défaut) : le total d'un camp est ce nombre fois ses joueurs, et l'IA d'en face a le même total (450 au plus) ; ou **Dynamique** (aucune limite pour les joueurs ; l'IA part de 150, monte au nombre d'unités des joueurs sur la carte dès qu'il est plus grand et ne redescend jamais pendant la bataille, 450 au plus) ; choisi avant la partie et figé en bataille |
-| **Portées** | Avant la partie (hôte) | **Portée de la DCA** : Réaliste, 25 km, 15 km ou Vanilla ; **Portée des missiles et de l'artillerie** : Réaliste, 50 %, 25 % ou Vanilla. Grisées en mode Vanilla |
+| **Portées** | Avant la partie (hôte) | **Anti-aérien : longue portée** : Réaliste, 25 km, 15 km ou Vanilla (courte portée, missiles d'épaule et canons ont leurs propres lignes) ; **Portée des missiles** et **Portée de l'artillerie** : Réaliste, 50 %, 25 % ou Vanilla. Grisées en mode Vanilla |
 | **Apparition des aéronefs** | Avant la partie (hôte) | Avions à 1, 5 ou 10 km derrière le bord de la carte ; hélicoptères à 1, 2, 3 ou 5 km |
 | **Abandon autorisé** | Avant la partie (hôte) | **Oui** ou **Non** (avec Non, les véhicules se battent jusqu'à la mort ; les équipages d'aéronefs gardent leurs vraies chances de survie) |
 | **Abandon des véhicules** | Échap > Options > Mod | **Manuel** (par défaut : un triangle jaune qui clignote et un bouton **Abandonner** à 30 % de vie ou moins) ou **Automatique** ; chaque joueur pour ses propres véhicules, quand l'hôte autorise l'abandon. L'IA abandonne toujours automatiquement |
 | **Laser des désignateurs** | Échap > Options > Mod | **Automatique** (par défaut ; un laser que tu poses toi-même n'est jamais déplacé) ou **Manuel** (rien n'est automatique) ; chaque joueur pour ses propres unités, jamais imposé par l'hôte |
 | **Lignes graphiques** | Options > Graphismes | **Distance des objets**, **Distance de l'herbe**, **Densité de l'herbe**, **Distance des arbres**, **Distance des ombres** (0 à 5 000 m), les ombres et les effets un par un, **Images par seconde au menu**, un bouton **Valeurs par défaut** ; le **DLSS** (NVIDIA RTX) et le FSR 3 se coupent l'un l'autre. Chaque joueur règle les siens |
-| **Taille de la carte** | **Créer une partie** | Vanilla, Moyenne ou Grande, avec les vrais kilomètres de chaque carte. La campagne garde la taille d'origine du jeu |
-| **Météo** | **Créer une partie**, **Paramètres supplémentaires** | Automatique, Dégagé, Nuageux, Couvert, Pluie ou Brouillard, et **Météo pendant la partie** : **Fixe** ou **Changeante** |
+| **Taille de la carte** | **Créer une partie** | Vanilla, Moyenne ou Grande, avec les vrais kilomètres de chaque carte. La campagne garde la taille d'origine du jeu. Chez l'hôte, figée dès le salon créé |
+| **Météo** | **Créer une partie**, **Paramètres supplémentaires** | Automatique, Dégagé, Nuageux, Couvert, Pluie ou Brouillard, et **Météo pendant la partie** : **Fixe** ou **Changeante**. Chez l'hôte, figée dès le salon créé |
 | **Commandants** | **Créer une partie** : **Commandant ennemi** et **Allié IA (solo)** | Leur niveau et leurs pays |
+| **Faction PCM (groupes armés)** | **Créer une partie**, en solo sur une carte multijoueur officielle | **Absente** (par défaut), **Alliée de l'OTAN**, **Alliée des Russes** ou **Contre tous** : une troisième faction jouée par l'IA du mod, qui entre par un flanc, ne prend aucune zone et ne compte pour aucune victoire. Se choisit avant la partie |
+| **Limite de temps** | **Créer une partie**, Percée | **Par ligne (normal)** (par défaut) ou **Sans limite**. Choix de l'hôte |
 | **Scénarios** | **Créer une partie**, pour un scénario officiel | **Difficulté** (Facile, Normale, Difficile) et **Bots ennemis** / **Bots alliés** (Aucun, 1, 2 ou 3) |
 | **Commandant IA du mod (scénario)** | **Créer une partie**, pour un scénario | **Selon la difficulté** (par défaut : Facile = le script seul, Normale = comme un joueur normal, Difficile = beaucoup plus dur) ou **Désactivé** (aucun commandant du mod, à toutes les difficultés). Choisi par l'hôte |
 | **Sonde** | Échap > Options > Mod > Diagnostic | **Désactivée**, **Activée** ou **Complète** : un journal de chaque bataille dans `UserData\RealismOverhaul_Sonde` (les 10 dernières), avec les identifiants Steam et les pseudos des joueurs, et le chat ; jamais d'adresse IP. Rien n'est envoyé sur Internet. **Préparer le fichier à envoyer** fait un `.zip` que tu envoies toi-même |
@@ -572,7 +683,7 @@ Au total, environ 400 modèles, ajoutés au fur et à mesure que le mod avance.
 - **De vrais moteurs au choix** pour chaque véhicule, avec leur nom et leur puissance : les anciens moins chers, les récents plus chers. Le moteur change l'accélération, et la vitesse de pointe seulement quand c'est le cas en vrai.
 - **De vraies protections au choix** quand le vrai véhicule les porte : blindage réactif, Shtora, Trophy, kits de blindage.
 - **Protection extérieure (+10)** : grilles anti-roquettes sur des chars et des blindés, qui arrêtent vraiment une partie des roquettes et des missiles à charge creuse simple sur les flancs et l'arrière. Les grilles déjà visibles sur les véhicules légers protègent aussi (+5).
-- **Toit anti-drones (+10)** : arrête le premier petit drone qui frappe le toit, puis il est arraché. Les gros drones kamikazes passent.
+- **Toit anti-drones (+10)** : arrête le premier petit drone à charge simple (4,5 kg au plus) qui frappe le toit, puis il est détruit. Une charge plus lourde ou en tandem le déchire et passe.
 - **Camouflage** sur des chars et des blindés : motif adapté au terrain (+5), buissons (+10), buissons très denses (+20). Plus difficiles à repérer, décor seulement.
 - **Équipement avant** : une lame de terrassement (+10) sur des chars, pour s'enterrer 3 fois plus vite sans génie, ou des **chasse-mines KMT-6 / KMT-8** (+10) : une mine sur le passage d'une chenille saute sur la charrue, et le bouton **Mode déminage** ouvre un passage à 12 km/h. L'IA s'en sert aussi.
 - Les emports que le vrai véhicule n'a jamais portés sont masqués, et les choix des pylônes des avions vont du plus puissant au moins puissant, avec des filtres.
@@ -628,6 +739,7 @@ Le stress monte avec les coups reçus **et les coups qui passent tout près**, j
 - **Combat en ville** : l'infanterie dans un bâtiment est difficile à déloger avec des armes légères, et un seul obus ordinaire n'anéantit plus une escouade à l'intérieur ; explosifs, thermobariques, artillerie et canons de chars marchent toujours.
 - Les corps de l'infanterie restent pour la durée que tu as choisie, même hors de l'écran.
 - **Les soldats encore debout sont soignés** à un dépôt, à un camion de ravitaillement ou à la base ; les tireurs d'élite atteignent leur vraie portée pratique.
+- **Renfort des escouades**, choisi avant la partie : **Réaliste** (par défaut), les blessés légers rejoignent leur escouade après 5 min de soins, les morts et les blessés graves ne reviennent pas ; **Jeu de base**, une caisse, un dépôt ou un VCI refait toute l'escouade, morts compris.
 
 <a id="entrench"></a>
 
@@ -635,11 +747,12 @@ Le stress monte avec les coups reçus **et les coups qui passent tout près**, j
 - **Cinq vrais niveaux** pour l'infanterie et les véhicules qui restent en place, jusqu'à 45 minutes, plus vite près du ravitaillement, avec le génie ou avec une lame de terrassement. Chaque niveau rend l'unité plus dure à repérer, à toucher et à déloger.
 - **Deux génies** dans chaque pays : les **sapeurs** posent et lèvent les mines (**Déminer un passage**) et réparent les véhicules ; le **génie de construction** fortifie les bâtiments et y range le stock d'un dépôt. Le génie peut fortifier toute une zone avec des murs visibles.
 - **Les forces spéciales et la reconnaissance** se déplacent, se camouflent et visent plus vite.
+- **Un véhicule à l'arrêt se cache** : immobile depuis 4 minutes hors forêt, sans tirer depuis 30 s, il est plus dur à repérer pour les observateurs sans caméra thermique ; rien ne change contre la thermique.
 
 ### Mines
 - **Le génie** pose des mines antichars en ligne ; une mine est active dès qu'elle touche le sol, et **tout véhicule** qui roule dessus est détruit, ami ou ennemi.
 - **Minage à distance**, le même nombre de chaque côté : obus RAAM pour les États-Unis, roquettes à mines 9M28K pour la Russie, 10 km de portée, des mines qui restent toute la partie, 100 au plus par camp.
-- **Déminage** : véhicules de déminage à charges allongées, sapeurs, et chasse-mines KMT avec leur **Mode déminage**.
+- **Déminage** : véhicules de déminage à charges allongées, sapeurs, chasse-mines KMT avec leur **Mode déminage**, et la **Charrue de déminage** des Bradley ESV et Stryker ESV (16 km/h au plus), qui écarte les mines posées en surface mais pas les mines enterrées ni magnétiques.
 - Les mines sont partagées par tous les joueurs en coop, avec leur explosion et leur cratère.
 
 ### Artillerie
@@ -683,12 +796,12 @@ Chaque avion et chaque hélicoptère porte sa **vraie suite d'autoprotection** (
 En Semi-réaliste, chaque contre-mesure réussit 25 % plus souvent. Plusieurs s'additionnent, jamais au-delà de 95 %.
 
 ### Avions et hélicoptères
-- **Vraie manœuvrabilité** : chaque chasseur tourne à sa vraie vitesse, les chasseurs à poussée vectorielle en tête, et peut **esquiver un missile**. Tes chasseurs sans ordre chassent les avions ennemis que ton camp voit, puis rentrent quand ils sont touchés ou à court de munitions.
+- **Vraie manœuvrabilité** : chaque chasseur tourne à sa vraie vitesse, les chasseurs à poussée vectorielle en tête, et peut **esquiver un missile**. Tes chasseurs sans ordre chassent les avions ennemis que ton camp voit, après 10 s de repos sans interruption et selon les cases **Abattre les hélicos / les avions / les drones**, puis rentrent quand ils sont touchés ou à court de munitions.
 - **La furtivité contre le radar seulement** : les avions furtifs sont trouvés par le radar bien plus près, selon l'âge du radar, tandis que les yeux et l'infrarouge les voient comme n'importe quel avion.
 - **De vrais moteurs** : vraie poussée, vraie montée, vrai virage.
 - **Une vraie autonomie** sur toutes les cartes et un **vrai temps de remise en état** à la base (5 à 45 minutes). Les hélicoptères peuvent **se poser**, moteur coupé.
 - **Les avions et les hélicoptères apparaissent hors de la carte, derrière leur camp**, à la distance choisie par l'hôte (avions à 1, 5 ou 10 km, hélicoptères à 1, 2, 3 ou 5 km), et plus aucun avion n'est abattu à son apparition.
-- **Le vol bas** cache des missiles radar à longue portée mais te livre à tous les canons à portée, et les gros avions ne s'y écrasent plus ; **le vol haut** est vu de tous, jusqu'au vrai plafond de la défense antiaérienne. Un avion ne monte pas tout seul vers une cible aérienne à plus de 10 km : c'est toi qui le fais monter, avec le bouton.
+- **Le vol bas** cache des missiles radar à longue portée mais te livre à tous les canons à portée, et les gros avions ne s'y écrasent plus ; **le vol haut** est vu de tous, jusqu'au vrai plafond de la défense antiaérienne. Un avion monté pour tirer un missile sur une cible au sol reste en haut pendant son attaque. Un avion ne monte pas tout seul vers une cible aérienne à plus de 10 km : c'est toi qui le fais monter, avec le bouton.
 
 ### Frappe
 - **Les bombes planantes** à leur vraie distance de tir (50 à 100 km), larguées avec l'ordre de frappe de précision ; les bombes guidées de plusieurs calibres sont toutes larguées.
@@ -696,12 +809,18 @@ En Semi-réaliste, chaque contre-mesure réussit 25 % plus souvent. Plusieurs s'
 - **Plus de 160 vrais emports** sur les bons pylônes, dont les bombes planantes UMPK, la SDB, la StormBreaker, le HARM, la JSOW et la GBU-54 ; les emports que le vrai avion n'a jamais portés sont masqués.
 - **De vrais profils de missiles** : le Kinjal, le Zircon et l'ARRW volent comme en vrai ; Javelin, Spike et Hellfire plongent sur le toit.
 - **La désignation laser** se fait sur les unités qui portent vraiment un désignateur, en **Automatique** ou en **Manuel** au choix dans Échap > Options > Mod ; un laser que tu poses toi-même n'est jamais déplacé.
-- **Drones kamikazes** : cinq moteurs, trois charges, et le bouton **PLONGER ICI**. Le drone kamikaze à réaction ne peut être abattu que par des missiles.
+- **Un missile par cible** : avec Maj+clic sur plusieurs cibles, un avion ou un hélicoptère envoie un Maverick (ou un autre missile « tire et oublie ») par cible ; un missile laser reste sur sa cible jusqu'à l'impact.
+- **Canons contre le sol** : les canons des F-15, F-16, F/A-18, F-22, F-35A, Su-24 et MiG-31 peuvent tirer sur les unités au sol.
+- **Drones kamikazes** : le Geran-2 avec cinq moteurs et trois charges ; les LUCAS, Liutyi, Warmate, HX-2, Switchblade 600 et Mini Harpy avec seulement les choix du vrai drone, sa charge dans le nom du choix ; et le bouton **PLONGER ICI**. Le drone kamikaze à réaction ne peut être abattu que par des missiles.
 
 ### Défense antiaérienne
 - **Deux missiles antiaériens abattent tout ce qui vole.** Contre un hélicoptère en vol, la mitrailleuse de 12,7 mm porte jusqu'à 1 000 m ; les canons sans radar atteignent les hélicoptères à 1 500 m au plus ; voler bas coûte plus cher face aux canons et aux mitrailleuses ; les missiles d'épaule ne tirent que s'ils voient la cible, et les missiles radar des systèmes sol-air sont aveugles en vol bas.
-- **Le C-RAM** vise aussi les obus de mortier et d'artillerie et les roquettes, avec ses vraies limites : une bulle de 2 km, une cible à la fois, saturé par une grosse salve.
+- **Le C-RAM** vise aussi les obus de mortier et d'artillerie et les roquettes, avec ses vraies limites : une bulle de 2 km, une cible à la fois, saturé par une grosse salve. Il vise avec la vraie vitesse de l'obus. **En solo seulement** : avec plusieurs joueurs humains, la DCA ne tire pas sur les obus, roquettes et bombes larguées, car cela désynchroniserait la partie.
 - **Tu règles chaque lanceur** : missiles, hélicoptères, avions, drones. Des interrupteurs **antimissile** et **Anti-roquettes/bombes** sur les systèmes faits pour ça.
+- **DCA en réseau** : la pièce qui a pris un avion le garde assez longtemps pour viser et tirer.
+- **Missiles hypersoniques** : seuls le Patriot, le S-400 et le S-350 peuvent viser le Kinjal et le Kh-32, et environ un sur trois est abattu.
+- **Navires** : les missiles SM-6 et ESSM tirent aussi sur les hélicoptères et les avions en vol bas dans l'horizon radar du navire.
+- **Un radar au sol allumé** repère un hélicoptère en vol bas jusqu'à son horizon radar (environ 20 km pour un hélicoptère à 10 m du sol).
 - **Un radar allumé se fait repérer** par les avions ennemis ; éteins-le pour te cacher.
 
 <div align="right"><a href="#top">retour en haut</a></div>
@@ -714,14 +833,16 @@ En Semi-réaliste, chaque contre-mesure réussit 25 % plus souvent. Plusieurs s'
 
 Un second commandant joue le camp ennemi de chaque mission de campagne à côté du script de la mission, prend la place des joueurs de l'ordinateur dans les scénarios et les escarmouches, et il est le seul ennemi dans les modes contre l'IA.
 
-- **Les yeux d'un joueur** : il voit exactement ce que le jeu montre à son camp, rien de plus, et décide après un délai d'état-major. **Aucun avantage caché.**
+- **Le rythme d'un vrai état-major** : il décide après un délai d'état-major, pas en un instant.
 - **Un commandant pour deux joueurs** sur le front : 1 ou 2 joueurs en affrontent un, 3 ou 4 en affrontent deux, 5 en affrontent trois, et ils attaquent de côtés différents.
 - **Tu choisis son pays**, un ou plusieurs pays de l'autre camp, et il porte le nom de son chef d'État (pour les États-Unis, le général Dan Caine).
 - **Il lit ce que tu déploies et y répond** : tes hélicoptères amènent des missiles sol-air, ton artillerie amène la contre-batterie, tes blindés amènent des équipes antichars et un groupe de débordement.
 - **La défense d'abord** : une vraie ligne de défense avec sa défense antiaérienne et une réserve, de la reconnaissance avant chaque attaque, des embuscades aux ponts, aux carrefours et aux lisières.
+- **Dispersé comme une vraie unité** : ses véhicules gardent leurs distances (100 m à l'arrêt, 50 m en plein assaut et pour les camions) et se rassemblent 1 000 m derrière la ligne, à couvert.
+- **En Front Logistique, il prend l'initiative** : des chars dès le départ, une réserve qui suit la ligne, et une nouvelle poussée après 5 minutes sans action.
 - **Un tir discipliné** : des pièces qui bougent après chaque salve, une défense antiaérienne jamais dans la colonne d'assaut, des avions qui n'entrent jamais dans une défense antiaérienne connue. Il demande un appui feu et chasse la défense antiaérienne qu'il a vue.
 - **Il apprend** : une technique qui échoue n'est pas rejouée sur le même objectif, et un axe où il a perdu des unités est évité.
-- **Il dépense comme toi** : un vrai porte-monnaie, des cartes comme les tiennes, des camions de ravitaillement, du génie et des sapeurs.
+- **Il dépense un vrai porte-monnaie** : des cartes comme les tiennes, des camions de ravitaillement, du génie et des sapeurs.
 - **Il ne casse jamais une mission** : il vérifie le script avant d'ajouter quoi que ce soit.
 
 **Un allié IA** peut combattre à tes côtés quand tu joues seul contre l'IA, avec le même cerveau que l'ennemi : en Percée, il pousse dans les zones contestées et envoie des renforts ; sur le front, il achète comme l'ennemi (infanterie, DCA, réserve, opérations), tient une ligne de défense, demande lui aussi un appui feu et chasse la DCA qu'il a vue.
@@ -748,10 +869,17 @@ Le mode du mod : deux bases, une grande carte, un seul ennemi, et pas d'argent s
 | **Victoire** | Garde une unité terrestre dans la base ennemie pendant 2 minutes et tu gagnes ; la même règle vaut pour ta propre base. |
 
 ### Percée
-L'attaquant doit prendre **trois lignes de défense** l'une après l'autre dans des quartiers urbains, 45 minutes par ligne, face à un défenseur qui voit toutes ses lignes et a ses hélicoptères, ses avions et des champs de mines antichars dès le début.
+L'attaquant doit prendre **trois lignes de défense** l'une après l'autre dans des quartiers urbains, 45 minutes par ligne, face à un défenseur qui voit toutes ses lignes et a ses hélicoptères, ses avions et des champs de mines antichars dès le début. Avec **Limite de temps : Sans limite**, il n'y a plus de compte à rebours : la bataille finit quand l'attaquant prend la ligne 3, quand un camp n'a plus aucune unité depuis 1 minute, ou quand le joueur part.
 
 ### Chasse au poste de commandement
 Trouve et détruis le poste de commandement ennemi, avec ton stock de ravitaillement pour argent.
+
+<a id="pcm"></a>
+
+### Faction PCM (groupes armés)
+Une troisième faction jouée par l'IA du mod : des groupes armés qui ne sont aucune organisation réelle. Ils entrent sur la carte par un flanc, loin des deux bases, au plus tôt après 3 minutes. Ils ne prennent jamais de zone, ne comptent pour aucune victoire, et leurs pertes ne donnent pas de points.
+- **Absente** (par défaut) : rien ne change. **Alliée de l'OTAN** ou **Alliée des Russes** : ils se battent aux côtés de ce camp (lu d'après le pays des decks). **Contre tous** : ils sont les ennemis des deux camps.
+- Solo seulement, sur les cartes multijoueur officielles : **Créer une partie > Cartes multijoueur > Jouer en solo**. Jamais entre amis, jamais sur les serveurs du jeu.
 
 ### Joueurs contre joueurs et scénarios
 - Sur les **cartes multijoueur** : le mode officiel, Front, Percée ou Chasse en pur **joueurs contre joueurs**, de 1 contre 1 à 5 contre 5, sans IA.
@@ -813,7 +941,9 @@ Tailles en kilomètres. **Moyenne** fait 144 km² ou plus, **Grande** de 200 à 
 - **Une garnison regarde** depuis la façade tournée vers la cible et depuis le dernier étage.
 - **Un ennemi non identifié reste un contact générique** tant que tu ne t'approches pas ou qu'il n'ouvre pas le feu.
 - **L'infanterie à l'arrêt voit plus loin** (jumelles), la reconnaissance à l'arrêt encore plus loin (thermique), les troupes en course voient moins. Pareil pour l'IA.
-- **Météo** : la pluie et le brouillard réduisent un peu la vue pour tout le monde, et la météo peut changer pendant la partie. Un **vent** tiré à chaque bataille emporte les fumées.
+- **Météo** : la pluie et le brouillard réduisent la vue au sol pour tout le monde, IA comprise, que la météo soit fixe ou qu'elle change pendant la partie. Il neige au lieu de pleuvoir sur Narva et Tallinn Harbour. Un **vent** tiré à chaque bataille emporte les fumées.
+- **Les fumigènes** cachent aussi de l'IA : elle ne voit plus à travers.
+- **Radar de surveillance du sol** : le 1V119 Reostat ne voit que les cibles au sol qui bougent (véhicules jusqu'à 10 km, infanterie jusqu'à 5 km), après 5 minutes à l'arrêt, jamais à travers la forêt, et moitié moins loin sous la pluie.
 - **Eau** : les véhicules qui ne nagent pas n'y entrent jamais et prennent les ponts ; les véhicules amphibies nagent à leur vraie vitesse, et l'infanterie passe les gués à pied. Un véhicule dans l'eau est touché comme sur terre. Sur les cartes qui ont une vraie mer des deux côtés, chaque camp a un point de mise à l'eau pour ses navires.
 - **Les icônes de bataille** restent visibles quand tu dézoomes, à la taille de la distance de la caméra. Le brouillard de guerre ne change pas.
 
@@ -870,7 +1000,7 @@ Tailles en kilomètres. **Moyenne** fait 144 km² ou plus, **Grande** de 200 à 
 | Les scénarios du jeu | ✅ Solo, et coop pour les 16 scénarios JcE |
 | Front Logistique, Percée, Chasse au poste de commandement | ✅ Solo, ou coop jusqu'à 5 joueurs, avec un commandant ennemi pour deux joueurs |
 | Escarmouche entre joueurs | ✅ JcJ dans un salon du mod, jusqu'à 5 contre 5 |
-| Escarmouche seul contre le commandant | ✅ Créer une partie > Cartes multijoueur > Jouer en solo |
+| Escarmouche seul contre le commandant | ✅ Créer une partie > Cartes multijoueur > Jouer en solo, avec la faction PCM si tu veux |
 | Version VK Play du jeu | ✅ Solo, escarmouche et campagne ; les salons publics du mod par le crossplay facultatif |
 | Serveurs officiels : salons, recherche rapide, classé | ⛔ Jamais utilisés : masqués dans le menu et fermés par le mod |
 | Une partie lancée avec EasyAntiCheat | ⛔ Le mod ferme le jeu |
@@ -918,6 +1048,7 @@ Tailles en kilomètres. **Moyenne** fait 144 km² ou plus, **Grande** de 200 à 
 - La fiche d'Arsenal d'un véhicule à Shtora montre encore la valeur du jeu ; en bataille, le mod utilise la vraie.
 - Descente en corde : les cordes pendent du milieu de chaque hélicoptère.
 - Certaines cartes du Steam Workshop n'acceptent pas tous les modes de jeu.
+- **Percée sans limite** : en défense contre l'IA, la bataille ne finit que quand l'attaquant prend la ligne 3 ou n'a plus aucune unité depuis 1 minute, ou quand tu pars.
 - **Pièces endommagées en coop** : les icônes sont vues par tous, mais l'avis à l'écran n'apparaît que sur le PC qui a tiré.
 
 Tu as trouvé autre chose ? Clique sur le bouton de bug du jeu 🐞 : la fenêtre **Signaler un bug du mod** te dit où le signaler sur le [Discord](https://discord.gg/brokenarrowrealism) et quels journaux envoyer. Les erreurs de traduction se signalent de la même façon.
@@ -932,6 +1063,7 @@ Tu as trouvé autre chose ? Clique sur le bouton de bug du jeu 🐞 : la fenêtr
 
 | Version | Date | Points forts |
 |:-:|:-:|---|
+| **6.6** | Novembre 2026 | Faction PCM (groupes armés joués par l'IA, en solo) ; réglage Renfort des escouades ; Percée sans limite de temps ; marche arrière en solo ; une IA moins passive qui garde ses distances et ne voit plus à travers les fumigènes ; corrections des parties entre amis ; DCA en réseau, missiles hypersoniques, navires contre hélicoptères, radar Reostat ; avions qui ne chassent plus seuls, un missile par cible, canons contre le sol, nouveaux emports ; vrais drones kamikazes et vraie perforation des canons automatiques ; charrue de déminage des ESV ; avions de l'IA qui ne rentrent plus sans tirer devant une DCA connue ; unités du script des scénarios laissées au script ; moins de mémoire et moins d'à-coups pour les véhicules 3D ; plantage de l'Arsenal corrigé. |
 | **6.5** | Novembre 2026 | Plantage après les frappes de précision de l'IA dans certains scénarios corrigé (frappes de précision comme dans le jeu de base) ; textures des véhicules en HD (2048 px au plus) ; missiles guidés de nouveau « tire et oublie » ; retour de la Shilka polonaise, du Geran-2, des missiles sol-sol et des drones kamikazes de l'OTAN. |
 | **6.4** | Novembre 2026 | Un commandant IA plus réaliste (ravitaillement réparti dans de nombreux dépôts, DCA et artillerie derrière la ligne, véhicules à couvert, plus d'infanterie, attaques sur les points faibles) ; bâtiments réalistes selon leur vraie surface ; défense aérienne : le lanceur le mieux placé tire, départ à froid, réglages de portée séparés ; bombardement de précision, AC-130 et J-20 corrigés ; modèles des véhicules chinois refaits. |
 | **6.3** | Novembre 2026 | Corrections après la 6.2 et un commandant ennemi plus malin. |
@@ -1012,6 +1144,6 @@ Tu as trouvé autre chose ? Clique sur le bouton de bug du jeu 🐞 : la fenêtr
 > [!IMPORTANT]
 > **© 2026 tassassinno74. Tous droits réservés.** Tu peux télécharger le mod et y jouer. Le remettre en ligne où que ce soit (Steam, Steam Workshop, Nexus Mods, ModDB ou tout autre site), le redistribuer, réutiliser son code ou ses données, ou publier des versions modifiées sans l'autorisation écrite de l'auteur n'est pas permis. Conditions complètes : [LICENSE](LICENSE). MelonLoader, inclus dans l'archive ALL-IN-ONE, garde sa propre licence (Apache 2.0, fichier inclus).
 
-<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.5-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.5"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="par tassassinno74"></p>
+<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.6-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.6"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="par tassassinno74"></p>
 
 <div align="right"><a href="#top">retour en haut</a></div>

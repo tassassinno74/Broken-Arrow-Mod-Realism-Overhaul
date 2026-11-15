@@ -5,7 +5,7 @@
 <p align="center"><b>Die Kampagne, die Szenarien und das Gefecht, geführt so, wie das Gerät tatsächlich für den Kampf gebaut wurde.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-6.5-2ea44f?style=for-the-badge" alt="Version 6.5">
+  <img src="https://img.shields.io/badge/version-6.6-2ea44f?style=for-the-badge" alt="Version 6.6">
   <img src="https://img.shields.io/badge/Broken%20Arrow-1.2.2-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.2.2">
   <img src="https://img.shields.io/badge/MelonLoader-0.7.3-8957e5?style=for-the-badge" alt="MelonLoader 0.7.3">
   <br>
@@ -22,7 +22,7 @@
 </div>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.5-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="ALL-IN-ONE 6.1 herunterladen"></a>
+  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.6-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="ALL-IN-ONE 6.6 herunterladen"></a>
   <a href="https://discord.gg/brokenarrowrealism"><img src="https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Dem Discord beitreten"></a>
   <a href="https://ko-fi.com/brokenarrowrealism"><img src="https://img.shields.io/badge/KO--FI-SUPPORT%20THE%20MOD-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Die Mod auf Ko-fi unterstützen"></a>
   <a href="https://www.youtube.com/@FrenchBaguette0609"><img src="https://img.shields.io/badge/YOUTUBE-THE%20CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube-Kanal"></a>
@@ -37,6 +37,8 @@ Broken Arrow gibt dir echte Fahrzeuge, echte Waffen und echte Doktrin, und dann 
 Diese Mod schreibt **mehr als 12.000 Werte** mit echten Daten neu und baut das Spiel um sie herum auf: echte Panzerung, Motoren, Kadenzen, Bewaffnungen und veröffentlichte Reichweiten bis 100 km, jeder Preis nach dem echten Kampfwert, und ein **feindlicher Kommandeur**, der wie ein echter Stab spielt. Du kämpfst als **Nation**, eines von dreizehn Ländern in zwei Lagern, NATO und OVKS, mit dem Gerät, das es wirklich einsetzt, und du **wählst deinen Realismus**: Realistisch, Halbrealistisch oder Vanilla.
 
 Du spielst die Kampagne, die offiziellen Szenarien, das Gefecht und die eigenen Modi der Mod gegen die KI (**Logistikfront**, **Durchbruch**, **Jagd auf den Gefechtsstand**) allein oder gemeinsam in den eigenen Lobbys der Mod: im Koop gegen die KI oder im PvP zwischen Mod-Spielern. Die offiziellen Server werden nie genutzt.
+
+Die **6.6** bringt die **PCM-Fraktion** (bewaffnete Gruppen, gespielt von der KI der Mod, solo auf den offiziellen Mehrspielerkarten), die Einstellung **Auffüllen der Trupps**, einen Durchbruch **ohne Zeitlimit** und das **Rückwärtsfahren** im Solo. Der KI-Kommandant ist weniger passiv und hält Abstand, Flugabwehr, Flugzeuge, Kamikazedrohnen und viele Waffen kommen der Wirklichkeit näher, und Partien unter Freunden bekommen viele Korrekturen. [Neu in der 6.6.](#new-66)
 
 Die **6.5** macht **Javelin, JAGM, Spike LR, Hellfire Longbow und PARS 3 LR** wieder zu „Fire and Forget“, behebt einen Absturz nach Präzisionsschlägen der KI und bringt **Karten** zurück: Polens Schilka, die Geran-2, Boden-Boden-Raketen und die Kamikaze-Drohnen der NATO. [Neu in der 6.5.](#new-65)
 
@@ -72,7 +74,7 @@ Die **6.4** bringt einen **realistischeren KI-Kommandanten**, **realistische Geb
 
 | Die Mod | Das Schlachtfeld | Praktisches |
 |---|---|---|
-| [Neu in der 6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [Neu in der 6.0](#new-60) | [Fahrzeuge und Arsenal](#vehicles) | [Download und Installation](#install) |
+| [Neu in der 6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [Neu in der 6.0](#new-60) | [Fahrzeuge und Arsenal](#vehicles) | [Download und Installation](#install) |
 | [Gemeinsam spielen](#lobbies) · [Crossplay und Datenschutz](#privacy) | [Landkrieg](#ground-war) | [Update oder Deinstallation](#update) |
 | [Das Menü der Mod](#menu) | [Luftkrieg](#air-war) | [Einstellungen](#settings) |
 | [Dein Deck](#deck) | [Der feindliche Kommandeur](#commander) | [Wo die Mod läuft](#where-it-runs) · [Fragen der Spieler](#faq) |
@@ -81,6 +83,111 @@ Die **6.4** bringt einen **realistischeren KI-Kommandanten**, **realistische Geb
 | | [Unter der Haube](#underneath) | [Community](#community) · [Danksagungen und Lizenz](#credits) |
 
 ---
+
+<a id="new-66"></a>
+
+## 🆕 Neu in der 6.6
+
+> **Die 6.6 in fünf Zeilen**
+> - **PCM-Fraktion**: eine dritte Seite, gespielt von der KI der Mod, bewaffnete Gruppen, die über eine Flanke kommen: **Aus** (Standard), **Mit der NATO verbündet**, **Mit Russland verbündet** oder **Gegen alle**. Solo, auf den offiziellen Mehrspielerkarten.
+> - **Neue Einstellungen**: **Auffüllen der Trupps** (realistische Verwundete oder das Auffüllen an Depots wie im Grundspiel) und **Zeitlimit: Ohne Limit** im Durchbruch. Im Solo fahren Fahrzeuge endlich rückwärts.
+> - **KI-Kommandant**: weniger passiv an der Logistikfront, seine Fahrzeuge halten Abstand, er sieht nicht mehr durch Rauch, seine Flugzeuge starten nicht mehr gegen eine bekannte Flugabwehr, nur um ohne Schuss umzukehren, und die Karten, die er kauft, kommen mit ihrem Turm. In Szenarien lässt die Mod die Einheiten des Skripts in Ruhe.
+> - **Luftkrieg**: Deine Flugzeuge ziehen zwischen zwei Befehlen nicht mehr allein auf Jagd; ein „Fire and Forget“-Flugkörper pro Ziel mit Umschalt+Klick; Hyperschallflugkörper nur von Patriot, S-400 und S-350 bekämpft; Schiffe feuern SM-6 und ESSM auf Hubschrauber.
+> - **Korrekturen**: ein Absturz im Arsenal, Partien unter Freunden (Depots, Kapitulationsabstimmung, langes Laden), echte Kamikazedrohnen, echte Durchschlagsleistung der Maschinenkanonen, ein Minenpflug für Bradley ESV und Stryker ESV.
+
+> Von 6.5 aus: Schließe das Spiel, ersetze `Mods\BrokenArrowRealismOverhaul.dll` und kopiere den Ordner `RealismOverhaul_Vehicules` in den Spielordner, wie bisher (lass Windows die Dateien ersetzen). **Alle Spieler einer Lobby brauchen die 6.6.**
+
+### 💥 Abstürze und Stabilität
+- Das Spiel schließt sich nicht mehr im **Arsenal**, wenn es die Räder des Grundspiels für einige Fahrzeuge vorbereitet (PLL-05, WZ551, ZBD-09 ...). Dieser Fehler steckte auch in der 6.5.
+- **Präzisionsschläge**: Die Mod rührt sie gar nicht mehr an. Es sind die des Grundspiels.
+- Zwei Funktionen, die das Spiel schließen konnten, sind durch den eigenen Code des Spiels ersetzt: die Textur der Nebelbänke und die beweglichen Teile der 3D-Fahrzeuge.
+- Die Tiefflugsteuerung der Flugzeuge prüft alles, bevor sie handelt; beim kleinsten Zweifel überlässt sie das Flugzeug dem Spiel.
+- Die Mod setzt während einer Schlacht keine Hooks mehr: Die Hooks, die sie früher mitten in der Schlacht setzte, werden jetzt einmal beim Start des Spiels gesetzt.
+- **Nachdem sich das Spiel unerwartet geschlossen hat**, schreibt die Mod beim nächsten Start eine kurze Zusammenfassung (`PLANTAGE_<datum>.txt` in `UserData\RealismOverhaul_Sonde`) und legt sie an den Anfang der Datei zum Senden.
+
+### 🧠 KI-Kommandant
+- **Logistikfront: weniger passiv.** Er schickt seine Panzer von Anfang an, kauft seine Flugabwehr erst, wenn er ein Luftfahrzeug gesehen hat (oder nach 8 Minuten), verteidigt seine Basis, bevor sie überrannt wird, hält eine Reserve, die der Linie folgt, und stößt nach 5 Minuten ohne Aktion erneut vor.
+- **Kein Gedränge mehr auf seinen Linien**: Seine Fahrzeuge halten Abstand (100 m im Stand, 50 m im vollen Angriff, 50 m für Lkw) und sammeln sich 1.000 m hinter der Linie, in Deckung.
+- Er sieht nicht mehr durch **Rauch**.
+- **Seine Flugzeuge starten nicht mehr in Richtung einer Flugabwehr, die sie schon kennen, nur um ohne Schuss umzukehren.** Eine Flugabwehr, die die KI entdeckt und dann aus den Augen verloren hat, zählt bei der Planung eines Einsatzes weiter als Bedrohung, bis eine ihrer Einheiten den Platz leer sieht oder die Flugabwehr zerstört ist. Deckt im Flug eine Flugabwehr den Rest der Strecke ab, nimmt das Flugzeug eine neue Strecke oder kehrt um, bevor es in ihre Reichweite kommt.
+- Seine Flugzeuge zählen die abgefeuerten Flugkörper richtig, auch nach dem Rückkehrbefehl; ihre Luft-Luft-Flugkörper zur Selbstverteidigung zählen nicht mehr zu ihrem Angriff, und ein Flugzeug ohne gelenkten Flugkörper an Bord kehrt heim. Ein Flugzeug wird nicht mehr ohne die passende Waffe in einen Einsatz geschickt: eine montierte Luft-Boden-Waffe für einen Bodenangriff, ein Antiradar-Flugkörper für SEAD.
+- Seine Flugabwehr mit 20 km Reichweite oder mehr lässt ihr Radar an.
+- Seine Panzerabwehrschützen, die noch einen Flugkörper lenken, werden vor dem Einschlag nicht mehr bewegt (höchstens 30 s). Das gilt jetzt auch beim KI-Verbündeten.
+- Eine Besatzung, die „bleibt und kämpft“, wird nicht mehr zwangsweise evakuiert, solange ihr Fahrzeug nicht erneut getroffen wird.
+- Die Karten der Mod, die die KI kauft, kommen mit ihrem Turm (früher kamen manche ohne).
+- Er kauft keine Radarkarten mehr, die Spieler nicht kaufen können.
+
+### 🎮 Modi und Menüs
+- **PCM-Fraktion (bewaffnete Gruppen)**: eine dritte Fraktion, gespielt von der KI der Mod, Gruppen, die keine reale Organisation sind. **Aus** (Standard: nichts ändert sich), **Mit der NATO verbündet**, **Mit Russland verbündet** oder **Gegen alle**. Sie kommen über eine Flanke, weit weg von beiden Basen, frühestens nach 3 Minuten; sie nehmen keine Zone ein und zählen für keinen Sieg. Nur solo, auf den offiziellen Mehrspielerkarten (**Partie erstellen > Mehrspielerkarten > Solo spielen**). [Mehr dazu.](#pcm)
+- **Durchbruch: Zeitlimit**: **Pro Linie (normal)** (Standard) oder **Ohne Limit**. Ohne Limit endet die Schlacht, wenn Linie 3 genommen ist, wenn eine Seite 1 Minute lang keine Einheiten mehr hat oder wenn der Spieler geht. Unter Freunden entscheidet der Host.
+- **Auffüllen der Trupps**: **Realistisch: Verwundete evakuiert** (Standard, wie bisher) oder **Basisspiel: Depots ersetzen die Soldaten** (nicht realistisch: eine Kiste, ein Depot oder ein Schützenpanzer füllt den ganzen Trupp auf, Gefallene eingeschlossen). In **Partie erstellen** (Reiter Realismus) und unter **Esc > Einstellungen > Mod**; unter Freunden entscheidet der Host, angezeigt in der Lobby und in der Lobbyliste.
+- **Rückwärtsfahren im Solo**: Fahrzeuge setzen endlich rückwärts zurück, statt zu wenden: Rückzug eines getroffenen Fahrzeugs, Zurücksetzen nach dem Absitzen, die Schaltfläche zum Zurücksetzen, „vorbeilassen“ auf einer schmalen Brücke, eine Artilleriewaffe, die nach dem Feuern zurücksetzt. Unter Freunden ändert sich nichts.
+- **Atomwaffen: Deaktiviert** sperrt auch die Pershing II und die Iskander-M; die Beschreibung der Einstellung sagt es (6 Flugzeuge und 2 Raketen).
+- **Wetter**: Festes Wetter senkt die Sicht am Boden wie wechselndes Wetter (90 / 75 / 55 %), für alle, die KI eingeschlossen. Auf Narva und Tallinn Harbour schneit es statt zu regnen.
+- **Beim Host** sind **Kartengröße**, **Wetter** und **Wracks, Gefallene, Brände und Krater** festgelegt, sobald die Lobby erstellt ist; die Zeile sagt „Bei Erstellung der Lobby gewählt: ...“. Ist die Lobby geschlossen, sind sie wieder frei.
+- Atomwaffen, Aufgeben erlaubt und PCM-Fraktion behalten keinen festgelegten Wert aus der vorigen Partie mehr.
+- **Feindlicher Kommandant**: Stufe 1 heißt **Leicht**, wo er spielt, und **Keiner** nur dort, wo sie den Kommandanten wirklich abschaltet; die angezeigten Chevrons sind die der richtigen Karte.
+- Die Lobby und die Lobbyliste zeigen die 6 vom Host gewählten Reichweiten und einen Durchbruch ohne Zeitlimit.
+- **Vanilla-Modus** in deinen Optionen gespeichert: Häuserkampf, elektronische Kampfführung und die Sicht der Flugzeuge über Wäldern folgen ihm ab dem Start.
+- Offizielles Gefecht: Schiffe werden auch auf einer vergrößerten Karte platziert.
+- **Szenarien**: Die Mod rührt die Einheiten des Szenario-Skripts nicht mehr an (die Bots, die der Kommandant der Mod nicht spielt). Ihre Hubschrauber werden nicht mehr in den Tiefflug geschickt und haben keine Treibstoffgrenze mehr, ihre Flugzeuge werden nicht mehr zum Tanken zurückgeschickt, und die Befehle ihrer Fahrzeuge werden nicht mehr an den Wasserrand zurückgesetzt. Früher konnten die Hubschrauber des Skripts heimgeschickt werden und ohne Treibstoff liegen bleiben, und das Skript brachte sie nicht mehr zurück. In einem Szenario übernimmt der KI-Kommandant der Mod nur noch die Infanterie, die aus seinen eigenen Transportern steigt (oder aus seinen eigenen Flugzeugen springt), nie die Einheiten des Skripts.
+
+### 🤝 Partien unter Freunden
+- Der Host nimmt Versorgungsdepots ein wie die anderen Spieler.
+- Ein Freund, dessen Laden lange dauert, wird nicht mehr aus der Partie entfernt (schwarzer Bildschirm für mehrere Minuten).
+- Nur die anwesenden Spieler stimmen über die Kapitulation ab: Ein Freund, der gegangen ist, blockiert sie nicht mehr.
+- Unterwegs verlorene Nachrichten eines Freundes an den Host werden erneut gesendet, ein nach einem Abbruch zurückgekehrter Freund wird nicht mehr doppelt simuliert, und das Geld der Logistikfront bleibt bei allen richtig.
+- **Mit mehreren menschlichen Spielern feuert die Flugabwehr nicht mehr auf Granaten, Raketen und abgeworfene Bomben**: Das brachte die Partie aus dem Takt. Im Solo ändert sich nichts.
+- Die Zeilen **KI-Verbündeter** und **Land des KI-Verbündeten** werden beim Host nicht mehr angezeigt (dort spielt kein KI-Verbündeter).
+
+### 🛡️ Flugabwehr
+- **Vernetzte Flugabwehr**: Die Waffe, die ein Flugzeug aufgefasst hat, behält es lange genug, um zu zielen und zu feuern (früher reichten sich die Werfer das Ziel endlos weiter, und die Flugzeuge kamen durch).
+- **C-RAM und Flugabwehrkanonen** zielen gegen Artillerie- und Mörsergranaten richtig: Die Mod liest die echte Geschwindigkeit der Granate. Nur im Solo (siehe oben).
+- **Schiffe**: SM-6- und ESSM-Flugkörper feuern auf Hubschrauber und tief fliegende Flugzeuge innerhalb des Radarhorizonts des Schiffs; die Flugabwehrgranate des Mk-45-Geschützes hat einen Annäherungszünder von 10 m und eine Mindestreichweite von 120 m.
+- **Hyperschallflugkörper Kinschal und Ch-32**: Nur Patriot, S-400 und S-350 können sie bekämpfen, etwa einer von drei wird abgeschossen, und ein Fehlschuss zerstört den Flugkörper nicht mehr.
+- Gegen Hubschrauber im Flug gilt die realistische Streuung von Maschinengewehren und Kanonen wieder im Solo und gegen die KI (eine Prüfung schaltete sie irrtümlich ab); unter Freunden ändert sich nichts.
+- Ein eingeschaltetes Bodenradar erfasst einen tief fliegenden Hubschrauber bis zu seinem Radarhorizont (etwa 20 km für einen Hubschrauber 10 m über dem Boden).
+- **1W119 Reostat**: Sein Radar sieht nur Bodenziele, die sich bewegen (Fahrzeuge bis 10 km, Infanterie bis 5 km), wenn es seit 5 Minuten steht, nie durch Wald und im Regen nur halb so weit.
+
+### ✈️ Flugzeuge und Hubschrauber
+- **Deine Flugzeuge** ziehen zwischen zwei Befehlen ihrer Liste nicht mehr allein los, um ein Luftfahrzeug zu jagen. Die automatische Jagd wartet 10 s ununterbrochene Ruhe ab und folgt den Feldern **Hubschrauber bekämpfen / Flugzeuge bekämpfen / Drohnen bekämpfen** (die auch Flugzeuge mit Luft-Luft-Bewaffnung bekommen), selbst gegen den automatischen Angriff des Spiels und bei x4-Geschwindigkeit.
+- Flugzeuge steigen nicht mehr, um auf ein aufgegebenes Fahrzeug zu feuern, und steigen und sinken nicht mehr in einer Schleife über demselben Ziel.
+- Ein Flugzeug, das in den Höhenflug gestiegen ist, um einen Flugkörper auf ein Bodenziel abzufeuern, **bleibt oben**, solange es angreift, statt im Gleitflug wieder hinunterzugehen (wie über dem Kosovo 1999, über 4.500 m gegen leichte Flugabwehr).
+- **Maverick und andere „Fire and Forget“-Flugkörper**: Mit Umschalt+Klick auf mehrere Ziele schickt das Flugzeug oder der Hubschrauber einen Flugkörper pro Ziel; ein lasergelenkter Flugkörper bleibt bis zum Einschlag auf seinem Ziel.
+- Die **Bordkanonen** von F-15, F-16, F/A-18, F-22 (M61), F-35A (GAU-22), Su-24 und MiG-31 (GSch-6-23M) können auf Bodeneinheiten feuern.
+- **Ch-25ML**: Mindestreichweite 2,5 km statt 200 m (Flugzeuge und Hubschrauber).
+- **Neue echte Bewaffnungen**: Su-35S „1x R-37M + 2x R-77M“ (nicht an der chinesischen Su-35); Su-57 „2x R-77M + 2x R-74M2“; Mi-8AMTSch-WN und Ka-29: 8 thermobarische Ataka-Flugkörper.
+- **Su-57**: 2 R-77 pro Hauptschacht statt 3, mit angepassten Preisen.
+- **Z-10W**: Er bekommt seine 23-mm-Kanone und seine Flugkörper zurück (die Mod verweigerte sie bei jedem Laden), und sein Heckrotor dreht sich.
+
+### 🎯 Panzerabwehr, Kanonen und Panzerung
+- **Javelin und Spike LR vom Boden** folgen wieder der Flugbahn des Spiels, die sich der Entfernung anpasst: Auf kurze Entfernung fliegen sie nicht mehr über ihr Ziel hinweg (der Angriff von oben bleibt).
+- **Maschinenkanonen**: Durchschlagsleistung auf die echten Herstellerwerte zurückgesetzt (30 mm Bushmaster II 110 mm statt 125, 57 mm, 2A42 / 2A72, GAU-8, CV9035, 20 mm, NC621 ...).
+- **Bradley ESV und Stryker ESV**: neue Schaltfläche **Minenpflug** (höchstens 16 km/h). Er schiebt oberirdisch verlegte Minen aus dem Weg; vergrabene und magnetische Minen werden nicht berührt. Auch die KI nutzt ihn.
+- **Tarnung**: Ein Fahrzeug, das seit 4 Minuten steht (außerhalb eines Waldes, ohne seit 30 s zu feuern), ist für Beobachter ohne Wärmebildkamera schwerer zu sehen; gegen Wärmebild ändert sich nichts.
+- **Drohnenschutzdach**: Es hält eine kleine einfache Ladung (höchstens 4,5 kg) auf und reißt unter einer schwereren oder Tandemladung.
+- **ZTZ-99A und ZTQ-15**: Die Flugkörper, die ihre Kanone verschießt, folgen einem Laserleitstrahl, wie in echt. Düppel, Störsender und geschleppte Täuschkörper täuschen sie nicht mehr, Rauch aber schon.
+
+### 💣 Kamikazedrohnen
+- Jede Kamikazedrohne hat nur noch die Auswahl ihrer echten Drohne, mit ihrer Ladung im Namen der Auswahl: LUCAS 18,1 kg und 194 km/h, Liutyi 75 kg, Warmate 1,4 kg (elektrisch, 150 km/h), HX-2 4 kg (220 km/h), Switchblade 600 Tandemladung (185 km/h), Mini Harpy 7 kg (elektrisch, 370 km/h). Die alten Auswahlen werden in gespeicherten Decks ersetzt.
+
+### 🚙 Fahrzeuge und Karten
+- **Type-625** und **ZBL-08AG**: Räder des Grundspiels. **ZTZ-20**: Sein Turm dreht sich endlich unabhängig von der Wanne.
+- Die Räder des Grundspiels an unseren Fahrzeugen leuchten nachts nicht mehr weiß.
+- **Fallschirmjäger** (Deutschland): Das Wirkmittel 90 ist durch eine zweite Panzerfaust 3 ersetzt.
+- **Ukraine und Estland**: Der Mörser M252 wird nicht mehr angeboten (er hatte nicht sein echtes Aussehen).
+
+### 🖥️ Oberfläche
+- Karten, die in **Südkorea** und in **Israel** gebaut werden, zeigen die kleine Flagge ihres Landes (zum Beispiel die K9 in Polen und Estland, die Mini Harpy in Estland).
+- Chinesisch: Die Schaltfläche der Mod heißt überall „创建对局“.
+- Neue Texte in 5 Sprachen: PCM-Fraktion, Zeitlimit, Auffüllen der Trupps, Schnee, „Keine KI für dieses Land“.
+- **Gefechtsprotokoll**: Es notiert auch, wenn sich die KI zusammendrängt und wenn sie passiv bleibt (weniger als 10 % ihrer Einheiten feuern in 3 Minuten).
+
+### ⚡ Leistung
+- **Beginn einer Schlacht**: Die Auswahlliste der Flugzeuge wird nur einmal gelesen, unter dem schwarzen Bildschirm, und die 3D-Fahrzeuge der Mod, die die KI gewählt hat, werden im Voraus vorbereitet.
+- **Weniger Ruckler, wenn die 3D-Fahrzeuge der KI erscheinen**: Ein Fahrzeug, das die KI kauft, wird vorbereitet, bevor es erscheint, und seine Bilder werden im Hintergrund dekodiert.
+- **Weniger Speicher**: Die Mod gibt die Daten der 3D-Fahrzeuge frei, die keine Einheit auf der Karte benutzt. Beim Laden einer Schlacht tut sie das, wenn seit dem Start des Spiels viele Fahrzeuge gelesen wurden; in der Schlacht tut sie das für einen Fahrzeugtyp, der seit 8 Minuten nicht mehr auf der Karte ist (2 Minuten im **Modus für schwache PCs**). Die Daten werden wieder gelesen, wenn dieses Fahrzeug zurückkommt.
+- **Zombie-Szenario**: Höchstens 150 tote Trupps werden gezeigt; die ältesten verschwinden (darüber brach die Bildrate ein).
 
 <a id="new-65"></a>
 
@@ -207,7 +314,7 @@ Sie kommen nach und nach, jedes nach seiner Prüfung im Spiel.
 - **Deine Seite:** NATO, OVKS oder **Gemischt** (jedes Deck in den Szenarien; die KI nimmt die Fraktion gegenüber).
 - **Für Ersteller von Szenarien und Submods:** Wahl des Decks der feindlichen KI; die Datei `baro_rules.txt` (oder ein Block `[BARO]` in der Beschreibung) legt für alle Spieler fest: Seite, erlaubte Länder, Land und Deck der KI, verbotene Familien oder Karten, Bots, Stufe und die Musik des Szenarios (`music = ...`, `music_mode = replace | mix`).
 - **Neue Einstellungen des Hosts** (vor der Partie gewählt, für alle gleich): Reichweite der Flugabwehr Realistisch / 25 km / 15 km / Vanilla; Reichweite von Flugkörpern und Artillerie Realistisch / 50 % / 25 % / Vanilla (im Modus Vanilla ausgegraut); Erscheinen der Flugzeuge 1, 5 oder 10 km hinter dem Kartenrand, der Hubschrauber 1, 2, 3 oder 5 km; **Aufgeben erlaubt** Ja / Nein (Nein: Die Fahrzeuge kämpfen bis zum Tod, und die Besatzungen von Luftfahrzeugen haben ihre echten Überlebenschancen).
-- **C-RAM:** zielt auch auf Mörser- und Artilleriegranaten, Raketen und den Grad, mit seinen echten Grenzen: eine Schutzblase von 2 km, ein Ziel nach dem anderen, eine große Salve sättigt ihn, kurzer Feuerstoß und eine echte Chance pro Geschoss.
+- **C-RAM:** zielt auch auf Mörser- und Artilleriegranaten, Raketen und den Grad, mit seinen echten Grenzen: eine Schutzblase von 2 km, ein Ziel nach dem anderen, eine große Salve sättigt ihn, kurzer Feuerstoß und eine echte Chance pro Geschoss. (Seit der 6.6: nur im Solo.)
 - **Sichtlinien:** nie durch einen Wald (Baumkronen bei 20 m); wer hoch steht, sieht darüber hinweg; Infanterie in einem Gebäude schaut von der Fassade, die dem Ziel zugewandt ist, und aus dem obersten Stockwerk.
 - **Gebäude:** Benachbarte Teile stürzen nicht mehr bei einem Treffer ein, der sie nicht trifft; jede Ladung hat ihren echten Radius.
 - **Einnahme nach Kräfteverhältnis** auf den Gefechtszonen: Ein einzelner Schütze blockiert keine Einnahme mehr; der Stärkere nimmt die Zone, umso schneller, je stärker er ist. Der Modus **Zerstörung** ist an der Front zurück: eine große Zone in der Mitte.
@@ -362,7 +469,7 @@ Sie kommen nach und nach, jedes nach seiner Prüfung im Spiel.
 <a id="update"></a>
 
 ### Update von einer älteren Version
-Lade das neue Archiv mit der Schaltfläche **DOWNLOAD** herunter. **Von 6.1, 6.0.3 oder 6.0.2 aus:** Schließe das Spiel, ersetze `Mods\BrokenArrowRealismOverhaul.dll` und kopiere den neuen Ordner `RealismOverhaul_Vehicules` in den Spielordner (lass Windows die Dateien ersetzen). MelonLoader 0.7.3 und die anderen Ordner bleiben, wie sie sind; deine Decks bleiben erhalten. Der erste Start nach dem Spiel-Update auf 1.2.2 dauert ein paar Minuten länger: MelonLoader baut seine Dateien neu. **Von einer älteren Version aus: Lösche vor dem Kopieren den alten Ordner `RealismOverhaul_Vehicules` aus dem Spielordner** (die alten Dateien der 5.9.x werden nicht mehr gebraucht), kopiere dann die neuen Dateien und Ordner über die alten (siehe Schritt 3, mit dem neuen Ordner `RealismOverhaul_SousMods`), öffne danach deine Decks und prüfe sie. Um gemeinsam zu spielen, brauchen du und deine Freunde genau dieselbe Version, die 6.1: Sonst zeigt die Lobbyliste **Falsche Version**.
+Lade das neue Archiv mit der Schaltfläche **DOWNLOAD** herunter. **Von 6.5 oder jeder Version ab 6.0.2 aus:** Schließe das Spiel, ersetze `Mods\BrokenArrowRealismOverhaul.dll` und kopiere den neuen Ordner `RealismOverhaul_Vehicules` in den Spielordner (lass Windows die Dateien ersetzen). MelonLoader 0.7.3 und die anderen Ordner bleiben, wie sie sind; deine Decks bleiben erhalten. Der erste Start nach dem Spiel-Update auf 1.2.2 dauert ein paar Minuten länger: MelonLoader baut seine Dateien neu. **Von einer älteren Version aus: Lösche vor dem Kopieren den alten Ordner `RealismOverhaul_Vehicules` aus dem Spielordner** (die alten Dateien der 5.9.x werden nicht mehr gebraucht), kopiere dann die neuen Dateien und Ordner über die alten (siehe Schritt 3, mit dem neuen Ordner `RealismOverhaul_SousMods`), öffne danach deine Decks und prüfe sie. Um gemeinsam zu spielen, brauchen du und deine Freunde genau dieselbe Version, die 6.6: Sonst zeigt die Lobbyliste **Falsche Version**.
 
 ### Deinstallation
 Lösche `Mods\BrokenArrowRealismOverhaul.dll`, die Ordner `UserData\RealismOverhaul...` sowie die Ordner `RealismOverhaul_Vehicules` und `RealismOverhaul_SousMods`. Um auch MelonLoader zu entfernen, lösche `version.dll` und den Ordner `MelonLoader`. Die eigenen Divisionen und das Menü des Spiels kommen genau wie vorher zurück.
@@ -409,7 +516,7 @@ Die Mod hält das Spiel absichtlich von den offiziellen Servern fern und gibt ih
 - **Starten (n/m bereit)** für den Host, dann **Start in 3… 2… 1…** auf jedem Bildschirm. Ein Lobby-Chat, **Einladen**, **Entfernen** (nur der Host), **Schließen** oder **Verlassen**.
 
 ### In der Schlacht
-- Ein schwarzer Bildschirm **Synchronisierung**: Die Schlacht beginnt, wenn alle bereit sind, mit der geschätzten Wartezeit.
+- Ein schwarzer Bildschirm **Synchronisierung**: Die Schlacht beginnt, wenn alle bereit sind, mit der geschätzten Wartezeit. Ein Spieler, dessen Laden lange dauert, wird nicht aus der Partie entfernt.
 - **F8** zeigt die Spieler, und der Host kann einen entfernen. Mit **Blockieren** sperrt er einen Spieler außerdem für die Partien, die er hostet: Seine Sperrliste bleibt auf seinem eigenen PC, in `UserData\RealismOverhaul_bloques.txt`, und er kann jederzeit wieder entsperren.
 - **Verbindung verloren**: Nach 15 Sekunden ohne Lebenszeichen übernimmt der PC des Hosts die Einheiten des fehlenden Spielers **in reiner Verteidigung**. Kommt er zurück, schickt ihm der Host, was er verpasst hat, und gibt ihm seine Einheiten zurück.
 
@@ -425,9 +532,10 @@ Starte das Spiel neu und öffne **Lobby suchen**: Die Partie deines Hosts zeigt 
 |---|---|
 | **Schlacht-Chat** | **Alle** und **Verbündete**, mit Name und Farbe des Absenders, in jeder Sprache. |
 | **Einheiten, Timer, Spielerliste, Ziele, Punkte** | Auf jedem PC gleich, wie in einer offiziellen Partie. |
-| **Kapitulationsabstimmung** | **Esc > Kapitulieren**: Der Host zählt die Stimmen. |
+| **Kapitulationsabstimmung** | **Esc > Kapitulieren**: Der Host zählt die Stimmen der anwesenden Spieler. |
 | **Geld** | Jeder Spieler hat seine eigenen Startpunkte und seinen Anteil am Einkommen; das Einheitenlimit der Seite ist das Limit pro Spieler mal die Zahl ihrer Spieler. |
-| **Depots, Minen, Explosionen, Reparaturen, Niederhalten, beschädigte Komponenten** | Für alle gleich. |
+| **Depots, Minen, Explosionen, Reparaturen, Niederhalten, beschädigte Komponenten** | Für alle gleich. Der Host nimmt Depots ein wie die anderen Spieler. |
+| **Flugabwehr** | Mit mehreren menschlichen Spielern feuert sie nicht auf Granaten, Raketen und abgeworfene Bomben (das brächte die Partie aus dem Takt); im Solo schon. |
 | **Skripte der Szenarien** | Einheiten, die ein offizielles PvE-Szenario verteilt, kommen beim richtigen Spieler an. |
 | **Dieselbe Schlacht** | Jeder PC baut dieselbe Karte und dieselben Werte. **Die Regeln und Einstellungen des Hosts gelten für alle.** |
 
@@ -459,13 +567,13 @@ Die Mod gibt dem Spiel ein eigenes Menü, aufgeräumt und in deiner Sprache. Ein
 | Kachel | Was sie öffnet |
 |---|---|
 | **Kampagne** | Die Kampagne des Spiels, unberührt, gespielt mit den Regeln der Mod. |
-| **Partie erstellen** | Links: **Mehrspielerkarten** (das Gefecht ist hier), **Spielmodi gegen die KI** (Logistikfront, Durchbruch, Jagd auf den Gefechtsstand), **Offizielle Szenarien** und **Steam Workshop**. Rechts **ein einziges Feld** für alles: Karte, Modus, Größe, empfohlener Arbeitsspeicher, die **Zahl der Spieler**, **Max. Einheiten pro Spieler**, **Realismus-Modus**, deine Seite (NATO, OVKS oder Gemischt), dein Land und deine Kampfgruppe, der feindliche Kommandant (Stufe und Länder), der KI-Verbündete (nur solo), die Lobby, Uhrzeit und Wetter; für ein offizielles Szenario die **Schwierigkeit** und die **Feindlichen Bots** und **Verbündeten Bots**. Dann **Solo spielen** oder **Mehrspieler spielen**. |
+| **Partie erstellen** | Links: **Mehrspielerkarten** (das Gefecht ist hier), **Spielmodi gegen die KI** (Logistikfront, Durchbruch, Jagd auf den Gefechtsstand), **Offizielle Szenarien** und **Steam Workshop**. Rechts **ein einziges Feld** für alles: Karte, Modus, Größe, empfohlener Arbeitsspeicher, die **Zahl der Spieler**, **Max. Einheiten pro Spieler**, **Realismus-Modus** und **Auffüllen der Trupps**, die **PCM-Fraktion** (solo, Mehrspielerkarten), das **Zeitlimit** des Durchbruchs, deine Seite (NATO, OVKS oder Gemischt), dein Land und deine Kampfgruppe, der feindliche Kommandant (Stufe und Länder), der KI-Verbündete (nur solo), die Lobby, Uhrzeit und Wetter; für ein offizielles Szenario die **Schwierigkeit** und die **Feindlichen Bots** und **Verbündeten Bots**. Dann **Solo spielen** oder **Mehrspieler spielen**. |
 | **Lobby suchen** | Die Lobbys der Mod (Steam und VK Play) und deine **Steam-Freunde, die die Mod spielen**. |
 | **Anleitung** | Die ganze Mod erklärt: der Einstieg, Spielmodi, Realismus-Modi, Reichweiten-Einstellungen, Verwundete und Evakuierung, Pioniere und Reparatur, Nachschub, Artillerie, Luftkrieg und Flugabwehr, elektronische Kampfführung, das Gefechtsprotokoll, der KI-Kommandant der Szenarien. Auch auf der Startseite der Mod. |
 | **Ausbildungszentrum** | Lerne die Mod Schritt für Schritt. Auch auf der Startseite der Mod. |
 
 ### Einstellungen > Mod
-**Esc > Einstellungen > Mod** behält, was dir gehört: den **Realismus-Modus**, die Dauer von **Wracks, Gefallenen, Bränden und Kratern**, das **Einheitenlimit**, **Fahrzeuge aufgeben**, **Laser-Zielbeleuchtung**, das **Gefechtsprotokoll**, den **Modus für schwache PCs**, die **Oberfläche (HUD)** und **Über**. [Alle Einstellungen.](#settings)
+**Esc > Einstellungen > Mod** behält, was dir gehört: den **Realismus-Modus**, das **Auffüllen der Trupps**, die Dauer von **Wracks, Gefallenen, Bränden und Kratern**, das **Einheitenlimit**, **Fahrzeuge aufgeben**, **Laser-Zielbeleuchtung**, das **Gefechtsprotokoll**, den **Modus für schwache PCs**, die **Oberfläche (HUD)** und **Über**. [Alle Einstellungen.](#settings)
 
 ### Einen Mod-Fehler melden 🐞
 Die Fehler-Schaltfläche des Spiels, im Hauptmenü und in der Schlacht, öffnet das Fenster **Einen Mod-Fehler melden**: wo du auf dem Discord meldest, die Protokolle, die du **vor dem Neustart des Spiels** anhängst (`Latest.log`, der Ordner `Logs` und der Ordner `GameLogs` des Spiels, jeweils mit einer Schaltfläche **Ordner öffnen**), und eine Zeile mit den Versionen, die du ins Ticket kopierst.
@@ -478,18 +586,21 @@ Alles an der Mod ist immer aktiv, außer den wenigen Dingen unten, angezeigt auf
 | Einstellung | Wo | Auswahl |
 |---|---|---|
 | **Realismus-Modus** | Esc > Einstellungen > Mod oder **Partie erstellen** | **Realistisch** lässt die echten Werte unverändert; **Halbrealistisch** (Standard) gleicht sie aus (+60 % Leben für alle Einheiten, auch für Luftfahrzeuge, Reichweiten unverändert; Flugzeuge etwas glücklicher gegen Flugkörper, mehr Überlebende eines zerstörten Trägers, stabilere Gebäude); **Vanilla**: Jede Karte der Mod übernimmt die Werte ihrer Basiskarte aus dem Spiel. In der Schlacht festgelegt |
-| **Wracks, Gefallene, Brände und Krater** | Esc > Einstellungen > Mod | 5, 15, 30 oder 60 Minuten oder **Unbegrenzt** (standardmäßig 30). Auch die Zeit, nach der sich ein aufgegebenes Fahrzeug, das niemand birgt, selbst zerstört (bei Unbegrenzt nie) |
+| **Auffüllen der Trupps** | Esc > Einstellungen > Mod oder **Partie erstellen** (Reiter Realismus) | **Realistisch: Verwundete evakuiert** (Standard): Ein gefallener Soldat ist tot, leicht oder schwer verwundet; nach 5 Min. Behandlung an einer Kiste, einem Depot oder deiner Basis kehren die Leichtverwundeten zu ihrem Trupp zurück. **Basisspiel: Depots ersetzen die Soldaten**: Eine Kiste, ein Depot oder ein Schützenpanzer füllt den ganzen Trupp auf, Gefallene eingeschlossen (nicht realistisch). Vom Host gewählt; ohne Wirkung im Vanilla-Modus |
+| **Wracks, Gefallene, Brände und Krater** | Esc > Einstellungen > Mod | 5, 15, 30 oder 60 Minuten oder **Unbegrenzt** (standardmäßig 30). Auch die Zeit, nach der sich ein aufgegebenes Fahrzeug, das niemand birgt, selbst zerstört (bei Unbegrenzt nie). Beim Host festgelegt, sobald die Lobby erstellt ist |
 | **Zahl der Spieler** | **Partie erstellen** und Lobby-Bildschirm | Gegen die KI 1 bis 5 Spieler; zwischen Spielern auf den Frontkarten 2, 4, 6, 8 oder 10 (1 gegen 1 bis 5 gegen 5). Vom Host gewählt, beim Start festgelegt |
 | **Max. Einheiten pro Spieler** | **Partie erstellen** oder Esc > Einstellungen > Mod | 25, 50, 75, 100, 125 oder 150 pro Spieler (Standard 100). Eine Seite hat diese Zahl mal ihre Spieler, und die KI gegenüber bekommt dieselbe Summe (höchstens 450, für die Leistung); das Menü zeigt die Summe („100 pro Spieler, 4 Spieler: 400 pro Seite“). Oder **Dynamisch**: keine Grenze für die Spieler; die KI startet bei 150, steigt auf die Zahl der Spielereinheiten auf der Karte, sobald diese größer ist, und sinkt in der Schlacht nie wieder (höchstens 450). Vor der Partie gewählt und in der Schlacht festgelegt |
 | **Deine Seite** | **Partie erstellen** | NATO, OVKS oder **Gemischt** (jedes Deck in den Szenarien; die KI nimmt die Fraktion gegenüber) |
-| **Reichweiten** | Vom Host, vor der Partie | Flugabwehr: Realistisch, 25 km, 15 km oder Vanilla. Flugkörper und Artillerie: Realistisch, 50 %, 25 % oder Vanilla. Im Realismus-Modus Vanilla sind diese Zeilen ausgegraut |
+| **PCM-Fraktion (bewaffnete Gruppen)** | **Partie erstellen**, solo auf einer offiziellen Mehrspielerkarte | **Aus** (Standard), **Mit der NATO verbündet**, **Mit Russland verbündet** oder **Gegen alle**: eine dritte Fraktion, gespielt von der KI der Mod, die über eine Flanke kommt, keine Zone einnimmt und für keinen Sieg zählt. Vor der Partie gewählt |
+| **Zeitlimit** | **Partie erstellen**, Durchbruch | **Pro Linie (normal)** (Standard) oder **Ohne Limit**. Vom Host gewählt |
+| **Reichweiten** | Vom Host, vor der Partie | **Flugabwehr: große Reichweite**: Realistisch, 25 km, 15 km oder Vanilla (kurze Reichweite, schultergestützte Flugabwehr und Kanonen haben eigene Zeilen). Flugkörper und Artillerie: Realistisch, 50 %, 25 % oder Vanilla. Im Realismus-Modus Vanilla sind diese Zeilen ausgegraut |
 | **Erscheinen der Luftfahrzeuge** | Vom Host, vor der Partie | Flugzeuge 1, 5 oder 10 km hinter dem Kartenrand; Hubschrauber 1, 2, 3 oder 5 km |
 | **Aufgeben erlaubt** | Vom Host, vor der Partie | **Ja** oder **Nein** (Nein: Die Fahrzeuge kämpfen bis zum Tod, und die Besatzungen von Luftfahrzeugen haben ihre echten Überlebenschancen) |
 | **Fahrzeuge aufgeben** | Esc > Einstellungen > Mod | **Manuell** (Standard: ein blinkendes gelbes Dreieck und eine Schaltfläche **Aufgeben** bei 30 % Leben oder weniger) oder **Automatisch**; jeder Spieler für seine eigenen Fahrzeuge. Die KI gibt immer automatisch auf |
 | **Laser-Zielbeleuchtung** | Esc > Einstellungen > Mod | **Automatisch** (Standard; ein Laser, den du selbst setzt, wird nie verschoben) oder **Manuell** (nichts geschieht automatisch); jeder Spieler für seine eigenen Einheiten, nie vom Host vorgegeben |
 | **Grafikzeilen** | Optionen > Grafik | **Objektdistanz**, **Grasdistanz**, **Grasdichte**, **Baumdistanz**, **Schattendistanz** (0 bis 5.000 m), Schatten und Effekte einzeln, **Bilder pro Sekunde im Menü**, eine Schaltfläche **Standardwerte**; **DLSS** (NVIDIA RTX) und FSR 3 schalten sich gegenseitig ab. Jeder Spieler stellt seine eigenen ein |
-| **Kartengröße** | **Partie erstellen** | Vanilla, Mittel oder Groß, mit den echten Kilometern jeder Karte. Die Kampagne behält die Originalgröße des Spiels |
-| **Wetter** | **Partie erstellen**, **Weitere Einstellungen** | Automatisch, Klar, Bewölkt, Bedeckt, Regen oder Nebel, und **Wetter während der Partie**: **Fest** oder **Wechselnd** |
+| **Kartengröße** | **Partie erstellen** | Vanilla, Mittel oder Groß, mit den echten Kilometern jeder Karte. Die Kampagne behält die Originalgröße des Spiels. Beim Host festgelegt, sobald die Lobby erstellt ist |
+| **Wetter** | **Partie erstellen**, **Weitere Einstellungen** | Automatisch, Klar, Bewölkt, Bedeckt, Regen oder Nebel, und **Wetter während der Partie**: **Fest** oder **Wechselnd**. Beim Host festgelegt, sobald die Lobby erstellt ist |
 | **Kommandeure** | **Partie erstellen**: **Feindlicher Kommandant** und **KI-Verbündeter (solo)** | Ihre Stufe und ihre Länder |
 | **Szenarien** | **Partie erstellen**, für ein offizielles Szenario | **Schwierigkeit** (Leicht, Normal, Schwer) und **Feindliche Bots** / **Verbündete Bots** (Keine, 1, 2 oder 3) |
 | **KI-Kommandant des Mods (Szenario)** | **Partie erstellen**, für ein Szenario | **Nach Schwierigkeit** (Standard: Leicht = nur das Skript, Normal = wie ein normaler Spieler, Schwer = viel härter) oder **Aus** (kein Kommandant der Mod auf jeder Schwierigkeit). Vom Host gewählt |
@@ -569,7 +680,7 @@ Insgesamt rund 400 Modelle, die nach und nach mit der Mod dazukommen.
 - **Echte Motoren zur Wahl** für jedes Fahrzeug, mit Namen und Leistung: ältere billiger, neuere teurer. Der Motor ändert die Beschleunigung, und die Höchstgeschwindigkeit nur dann, wenn er es auch in echt tut.
 - **Echter Schutz zur Wahl**: Reaktivpanzerung, Shtora, Trophy, Panzerungskits für leichte Fahrzeuge.
 - **Außenschutz (+10)**: Gitterschutz an russischen, belarussischen und ukrainischen Panzern und gepanzerten Fahrzeugen, der wirklich einen Teil der Raketen und Flugkörper mit einfacher Hohlladung an Seiten und Heck aufhält. Der Gitterschutz, der an leichten Fahrzeugen schon montiert ist, schützt ebenfalls (+5).
-- **Drohnenschutzdach (+10)**: hält die erste kleine Drohne auf, die das Dach trifft, dann wird es abgerissen. Große Kamikazedrohnen kommen durch.
+- **Drohnenschutzdach (+10)**: hält die erste kleine Drohne mit einfacher Ladung (höchstens 4,5 kg) auf, die das Dach trifft, dann ist es zerstört. Eine schwerere oder Tandemladung zerreißt es und kommt durch.
 - **Tarnung** an Panzern und gepanzerten Fahrzeugen: geländeangepasstes Muster (+5), Büsche (+10), sehr dichte Büsche (+20). Schwerer zu entdecken, nur Dekor.
 - **Frontausrüstung**: ein Räumschild (+10) an Panzern sowjetischer Schule, um sich ohne Pioniere 3-mal schneller einzugraben, oder **Minenräumer KMT-6 / KMT-8** (+10) an russischen Panzern: Eine Mine im Weg einer Kette detoniert am Räumer, und die Schaltfläche **Minenräummodus** räumt eine Gasse mit 12 km/h. Auch die KI nutzt sie.
 - Bewaffnungen, die das echte Fahrzeug nie trug, sind ausgeblendet, und die Wahlmöglichkeiten der Flugzeug-Pylonen gehen von der stärksten zur schwächsten, mit Filtern.
@@ -626,6 +737,7 @@ Der Stress steigt mit Treffern **und mit knappen Fehlschüssen**, bis **erschüt
 - **Häuserkampf**: Infanterie in einem Gebäude ist mit Handwaffen schwer zu vertreiben, und eine einzelne gewöhnliche Granate löscht keinen Trupp darin mehr aus; Sprengstoff, thermobarische Waffen, Artillerie und Panzerkanonen wirken weiterhin.
 - Gefallene Infanterie bleibt für die gewählte Dauer liegen, auch außerhalb des Bildschirms.
 - **Stehende Soldaten werden versorgt** an einem Depot, einem Versorgungs-Lkw oder der Basis; Scharfschützen erreichen ihre echte praktische Reichweite.
+- **Auffüllen der Trupps**, vor der Partie gewählt: **Realistisch** (Standard), die Leichtverwundeten kehren nach 5 Min. Behandlung zu ihrem Trupp zurück, Tote und Schwerverwundete kommen nicht zurück; **Basisspiel**, eine Kiste, ein Depot oder ein Schützenpanzer füllt den ganzen Trupp auf, Gefallene eingeschlossen.
 
 <a id="entrench"></a>
 
@@ -633,11 +745,12 @@ Der Stress steigt mit Treffern **und mit knappen Fehlschüssen**, bis **erschüt
 - **Fünf echte Stufen** für Infanterie und Fahrzeuge, die an Ort und Stelle bleiben, bis zu 45 Minuten, schneller nahe der Versorgung, mit Pionieren oder mit einem Räumschild. Jede Stufe macht die Einheit schwerer zu entdecken, zu treffen und zu vertreiben.
 - **Zwei Arten von Pionieren** in jedem Land: **Sappeure** legen und räumen Minen (**Gasse räumen**) und reparieren Fahrzeuge; **Baupioniere** befestigen Gebäude und bringen den Bestand eines Depots hinein. Pioniere können ein ganzes Gebiet mit sichtbaren Mauern befestigen.
 - **Spezialkräfte und Aufklärer** bewegen sich, tarnen sich und zielen schneller.
+- **Ein stehendes Fahrzeug versteckt sich**: Nach 4 Minuten Stillstand außerhalb eines Waldes, ohne seit 30 s zu feuern, ist es für Beobachter ohne Wärmebildkamera schwerer zu entdecken; gegen Wärmebild ändert sich nichts.
 
 ### Minen
 - **Pioniere** legen Panzerminen in einer Reihe; eine Mine ist scharf, sobald sie liegt, und **jedes Fahrzeug**, das darüberfährt, wird zerstört, Freund oder Feind.
 - **Fernverminung**, auf jeder Seite gleich viele: Haubitzen mit RAAM-Granaten für die Vereinigten Staaten, Minenwerfer und der Grad mit 9M28K-Raketen für Russland, 10 km Reichweite, Minen, die die ganze Partie liegen bleiben, höchstens 100 pro Seite.
-- **Minenräumen**: Minenräumfahrzeuge, Sappeure und KMT-Räumer mit ihrem **Minenräummodus**.
+- **Minenräumen**: Minenräumfahrzeuge, Sappeure, KMT-Räumer mit ihrem **Minenräummodus** und der **Minenpflug** von Bradley ESV und Stryker ESV (höchstens 16 km/h), der oberirdisch verlegte Minen beiseiteschiebt, aber keine vergrabenen oder magnetischen.
 - Minen werden im Koop von allen Spielern geteilt, mit ihrer Explosion und ihrem Krater.
 
 ### Artillerie
@@ -681,13 +794,13 @@ Jedes Flugzeug und jeder Hubschrauber trägt seine **echte Selbstschutzausstattu
 In Halbrealistisch gelingt jede Gegenmaßnahme 25 % öfter. Mehrere addieren sich, nie über 95 %.
 
 ### Flugzeuge und Hubschrauber
-- **Echte Wendigkeit**: Jeder Jäger kurvt mit seiner echten Rate, die Jäger mit Schubvektorsteuerung vorne, und kann **einem Flugkörper ausweichen**. Deine Jäger ohne Befehl jagen die feindlichen Flugzeuge, die deine Seite sieht, und kehren heim, wenn sie getroffen sind oder die Munition knapp wird.
+- **Echte Wendigkeit**: Jeder Jäger kurvt mit seiner echten Rate, die Jäger mit Schubvektorsteuerung vorne, und kann **einem Flugkörper ausweichen**. Deine Jäger ohne Befehl jagen die feindlichen Flugzeuge, die deine Seite sieht, nach 10 s ununterbrochener Ruhe und so, wie es die Felder **Hubschrauber bekämpfen / Flugzeuge bekämpfen / Drohnen bekämpfen** erlauben, und kehren heim, wenn sie getroffen sind oder die Munition knapp wird.
 - **Tarnkappe nur gegen Radar**: Tarnkappenflugzeuge werden vom Radar viel näher gefunden, je nach Alter des Radars, während Augen und Infrarot sie wie jedes andere Flugzeug sehen.
 - **Echte Antriebe**: echter Schub, echtes Steigen, echtes Kurven.
 - **Echte Flugdauer** auf jeder Karte und eine **echte Wartungszeit** an der Basis (5 bis 45 Minuten). Hubschrauber können **landen**, Motor aus.
 - **Flugzeuge erscheinen 1, 5 oder 10 km und Hubschrauber 1, 2, 3 oder 5 km außerhalb der Karte, hinter ihrer eigenen Seite**, nach Wahl des Hosts. Kein Flugzeug wird mehr beim Erscheinen abgeschossen.
 - **Steigen gegen ein Luftziel**: kein automatisches Steigen mehr gegen ein Ziel jenseits von 10 km, du steigst per Schaltfläche. Große Flugzeuge stürzen im Tiefflug nicht mehr ab.
-- **Tiefflug** verbirgt vor Radarflugkörpern großer Reichweite, liefert dich aber jeder Kanone in Reichweite aus; **hoher Flug** wird von allen gesehen, bis zur echten Gipfelhöhe der Flugabwehr.
+- **Tiefflug** verbirgt vor Radarflugkörpern großer Reichweite, liefert dich aber jeder Kanone in Reichweite aus; **hoher Flug** wird von allen gesehen, bis zur echten Gipfelhöhe der Flugabwehr. Ein Flugzeug, das steigt, um einen Flugkörper auf ein Bodenziel abzufeuern, bleibt während seines Angriffs oben.
 
 ### Luftangriff
 - **Gleitbomben** auf ihre echte Abstandsreichweite (50 bis 100 km), mit dem Befehl für Präzisionsschläge abgeworfen; gelenkte Bomben mehrerer Kaliber werden alle abgeworfen.
@@ -695,12 +808,18 @@ In Halbrealistisch gelingt jede Gegenmaßnahme 25 % öfter. Mehrere addieren sic
 - **Über 160 echte Bewaffnungen** an den richtigen Pylonen; Bewaffnungen, die das echte Flugzeug nie trug, sind ausgeblendet. Neu: UMPK (FAB-500 und FAB-1500), SDB und StormBreaker (bis zu 28 SDB), HARM, JSOW und GBU-54, Ataka + Verba am Hubschrauber; die StormBreaker trifft ein fahrendes Ziel, und schwere Lenkbomben fallen nicht mehr senkrecht herunter.
 - **Echte Flugprofile**: Kinschal, Zirkon und ARRW fliegen wie in echt; Javelin, Spike und Hellfire stürzen auf das Dach.
 - **Die Lasermarkierung** ist automatisch (oder manuell, nach Wahl unter Esc > Einstellungen > Mod) bei den Einheiten, die wirklich einen Laserzielbeleuchter tragen; der automatische Laser markiert keine aufgegebenen Fahrzeuge.
-- **Kamikazedrohnen** (Geran-2, LUCAS): fünf Antriebe, drei Gefechtsköpfe und die Schaltfläche **STURZFLUG HIERHER**. Die Geran-5 mit Strahltriebwerk kann nur von Flugkörpern abgeschossen werden.
+- **Ein Flugkörper pro Ziel**: Mit Umschalt+Klick auf mehrere Ziele schickt ein Flugzeug oder Hubschrauber eine Maverick (oder einen anderen „Fire and Forget“-Flugkörper) pro Ziel; ein lasergelenkter Flugkörper bleibt bis zum Einschlag auf seinem Ziel.
+- **Bordkanonen gegen den Boden**: Die Bordkanonen von F-15, F-16, F/A-18, F-22, F-35A, Su-24 und MiG-31 können auf Bodeneinheiten feuern.
+- **Kamikazedrohnen**: die Geran-2 mit fünf Antrieben und drei Gefechtsköpfen; LUCAS, Liutyi, Warmate, HX-2, Switchblade 600 und Mini Harpy nur mit der Auswahl der echten Drohne, ihre Ladung im Namen der Auswahl; und die Schaltfläche **STURZFLUG HIERHER**. Die Geran-5 mit Strahltriebwerk kann nur von Flugkörpern abgeschossen werden.
 
 ### Flugabwehr und Radar
 - **Zwei Flugabwehrtreffer holen alles herunter, was fliegt.** Ein 12,7-mm-Maschinengewehr erreicht einen Hubschrauber im Flug bis 1.000 m; Kanonen ohne Radar erreichen Hubschrauber höchstens auf 1.500 m. Die Reichweite der Flugabwehr wählt der Host (Realistisch, 25 km, 15 km oder Vanilla).
-- **C-RAM** zielt auch auf Mörser- und Artilleriegranaten, Raketen und den Grad, mit seinen echten Grenzen: eine Schutzblase von 2 km, ein Ziel nach dem anderen, eine große Salve sättigt ihn, kurzer Feuerstoß und eine echte Chance pro Geschoss.
+- **C-RAM** zielt auch auf Mörser- und Artilleriegranaten, Raketen und den Grad, mit seinen echten Grenzen: eine Schutzblase von 2 km, ein Ziel nach dem anderen, eine große Salve sättigt ihn, kurzer Feuerstoß und eine echte Chance pro Geschoss. Er zielt mit der echten Geschwindigkeit der Granate. **Nur im Solo**: Mit mehreren menschlichen Spielern feuert die Flugabwehr nicht auf Granaten, Raketen und abgeworfene Bomben, weil das die Partie aus dem Takt brächte.
 - **Du stellst jeden Werfer ein**: Flugkörper, Hubschrauber, Flugzeuge, Drohnen. Ein Schalter **gegen Luft-Boden-Flugkörper** und **Raketen-/Bombenabwehr** bei den Systemen, die dafür gebaut sind.
+- **Vernetzte Flugabwehr**: Die Waffe, die ein Flugzeug aufgefasst hat, behält es lange genug, um zu zielen und zu feuern.
+- **Hyperschallflugkörper**: Nur Patriot, S-400 und S-350 können die Kinschal und die Ch-32 bekämpfen, und etwa einer von drei wird abgeschossen.
+- **Schiffe**: SM-6- und ESSM-Flugkörper feuern auch auf Hubschrauber und tief fliegende Flugzeuge innerhalb des Radarhorizonts des Schiffs.
+- **Ein eingeschaltetes Bodenradar** erfasst einen tief fliegenden Hubschrauber bis zu seinem Radarhorizont (etwa 20 km für einen Hubschrauber 10 m über dem Boden).
 - **Ein eingeschaltetes Radar wird geortet** von feindlichen Flugzeugen; schalte es ab, um dich zu verstecken.
 
 <div align="right"><a href="#top">nach oben</a></div>
@@ -714,13 +833,15 @@ In Halbrealistisch gelingt jede Gegenmaßnahme 25 % öfter. Mehrere addieren sic
 Ein zweiter Kommandeur spielt in jeder Kampagnenmission neben dem Missionsskript die feindliche Seite, nimmt in Szenarien und Gefechten den Platz der Computerspieler ein und ist in den Modi gegen die KI der einzige Gegner.
 
 - **Ein Kommandeur für je zwei Spieler**: Gegen die KI an der Front gibt es bei 1-2 Spielern einen feindlichen Kommandeur, bei 3-4 zwei und bei 5 drei, und sie greifen von verschiedenen Seiten an.
-- **Die Augen eines Spielers**: Er sieht genau das, was das Spiel seiner Seite zeigt, nicht mehr, und entscheidet nach einer Stabsverzögerung. **Kein versteckter Vorteil.**
+- **Das Tempo eines echten Stabes**: Er entscheidet nach einer Stabsverzögerung, nicht in einem Augenblick.
 - **Du wählst sein Land**, eines oder mehrere des anderen Lagers, und er trägt den Namen des Staatsoberhaupts (für die Vereinigten Staaten General Dan Caine).
 - **Er liest, was du einsetzt, und antwortet darauf**: Deine Hubschrauber bringen Boden-Luft-Flugkörper, deine Artillerie bringt Konterbatterie, deine Panzer bringen Panzerabwehrteams und eine Umfassungsgruppe.
 - **Zuerst die Verteidigung**: eine echte Verteidigungslinie mit ihrer Flugabwehr und einer Reserve, Aufklärung vor jedem Angriff, Hinterhalte an Brücken, Kreuzungen und Waldrändern.
+- **Aufgelockert wie eine echte Einheit**: Seine Fahrzeuge halten Abstand (100 m im Stand, 50 m im vollen Angriff und für Lkw) und sammeln sich 1.000 m hinter der Linie, in Deckung.
+- **An der Logistikfront ergreift er die Initiative**: Panzer von Anfang an, eine Reserve, die der Linie folgt, und ein neuer Vorstoß nach 5 Minuten ohne Aktion.
 - **Diszipliniertes Feuer**: Geschütze, die nach jeder Salve die Stellung wechseln, Flugabwehr nie in der Angriffskolonne, Flugzeuge, die nie in bekannte Flugabwehr fliegen.
 - **Er lernt**: Eine gescheiterte Technik wird am selben Ziel nicht wiederholt, und eine Achse, auf der er Einheiten verloren hat, meidet er.
-- **Er gibt Geld aus wie du**: eine echte Kasse, Karten wie deine, Versorgungs-Lkw, Pioniere und Sappeure.
+- **Er zahlt aus einer echten Kasse**: Karten wie deine, Versorgungs-Lkw, Pioniere und Sappeure.
 - **Er fordert Feuerunterstützung an** und jagt die Flugabwehr, die er gesehen hat.
 - **Er macht nie eine Mission kaputt**: Er prüft das Skript, bevor er etwas hinzufügt.
 
@@ -748,10 +869,17 @@ Der eigene Modus der Mod: zwei Basen, eine große Karte, ein einziger Gegner und
 | **Sieg** | Halte 2 Minuten lang eine Bodeneinheit in der feindlichen Basis, und du gewinnst; dieselbe Regel gilt für deine eigene Basis. |
 
 ### Durchbruch
-Der Angreifer muss in Stadtvierteln **drei Verteidigungslinien** nacheinander nehmen, 45 Minuten pro Linie, gegen einen Verteidiger, der alle seine Linien sieht und von Anfang an Hubschrauber, Flugzeuge und Panzerminenfelder hat.
+Der Angreifer muss in Stadtvierteln **drei Verteidigungslinien** nacheinander nehmen, 45 Minuten pro Linie, gegen einen Verteidiger, der alle seine Linien sieht und von Anfang an Hubschrauber, Flugzeuge und Panzerminenfelder hat. Mit **Zeitlimit: Ohne Limit** gibt es keinen Countdown: Die Schlacht endet, wenn der Angreifer Linie 3 nimmt, wenn eine Seite 1 Minute lang keine Einheiten mehr hat oder wenn der Spieler geht.
 
 ### Jagd auf den Gefechtsstand
 Finde und zerstöre den feindlichen Gefechtsstand, mit deinem Versorgungsbestand als Geld.
+
+<a id="pcm"></a>
+
+### PCM-Fraktion (bewaffnete Gruppen)
+Eine dritte Fraktion, gespielt von der KI der Mod: bewaffnete Gruppen, die keine reale Organisation sind. Sie betreten die Karte über eine Flanke, weit weg von beiden Basen, frühestens nach 3 Minuten. Sie nehmen nie eine Zone ein, zählen für keinen Sieg, und ihre Verluste bringen keine Punkte.
+- **Aus** (Standard): nichts ändert sich. **Mit der NATO verbündet** oder **Mit Russland verbündet**: Sie kämpfen an der Seite dieses Lagers (es ergibt sich aus dem Land der Decks). **Gegen alle**: Sie sind Feinde beider Seiten.
+- Nur solo, auf den offiziellen Mehrspielerkarten: **Partie erstellen > Mehrspielerkarten > Solo spielen**. Nie mit Freunden, nie auf den Servern des Spiels.
 
 ### Spieler gegen Spieler und Szenarien
 - Auf den **Mehrspielerkarten**: der offizielle Modus, Front, Durchbruch oder Jagd als reines **Spieler gegen Spieler**, von 1 gegen 1 bis 5 gegen 5, ohne KI.
@@ -814,7 +942,9 @@ Größen in Kilometern. **Mittel** ist 144 km² oder mehr, **Groß** 200 bis 225
 - **Aus einem Gebäude** schaut die Infanterie von der Fassade, die dem Ziel zugewandt ist, und aus dem obersten Stockwerk.
 - **Ein nicht identifizierter Feind bleibt ein allgemeiner Kontakt**, bis du nahe genug kommst oder er das Feuer eröffnet.
 - **Stehende Infanterie sieht weiter** (Fernglas), stehende Aufklärer noch weiter (Wärmebild), Truppen im Laufschritt sehen weniger. Für die KI genauso.
-- **Wetter**: Regen und Nebel verkürzen die Sicht für alle ein wenig, und das Wetter kann sich während der Partie ändern. Ein für jede Schlacht ausgeloster **Wind** trägt den Rauch.
+- **Wetter**: Regen und Nebel verkürzen die Sicht am Boden für alle, die KI eingeschlossen, ob das Wetter fest ist oder sich während der Partie ändert. Auf Narva und Tallinn Harbour schneit es statt zu regnen. Ein für jede Schlacht ausgeloster **Wind** trägt den Rauch.
+- **Rauch** verbirgt auch vor der KI: Sie sieht nicht mehr hindurch.
+- **Bodenüberwachungsradar**: Das 1W119 Reostat sieht nur Bodenziele, die sich bewegen (Fahrzeuge bis 10 km, Infanterie bis 5 km), nach 5 Minuten im Stand, nie durch Wald und im Regen nur halb so weit.
 - **Wasser**: Fahrzeuge, die nicht schwimmen können, fahren nie hinein und nehmen die Brücken; Schwimmfahrzeuge schwimmen mit ihrer echten Geschwindigkeit, und Infanterie watet durch die Furten. Ein Fahrzeug im Wasser wird getroffen wie an Land. **Schiffe** haben auf den Karten mit echtem Meer auf beiden Seiten einen eigenen Punkt zum Zuwasserlassen für jede Seite.
 - **Gefechtssymbole** bleiben beim Herauszoomen sichtbar, passend zur Kameraentfernung. Der Nebel des Krieges bleibt unverändert.
 
@@ -871,7 +1001,7 @@ Größen in Kilometern. **Mittel** ist 144 km² oder mehr, **Groß** 200 bis 225
 | Die Szenarien des Spiels | ✅ Solo, und Koop für die 16 PvE-Szenarien |
 | Logistikfront, Durchbruch, Jagd auf den Gefechtsstand | ✅ Solo oder Koop mit bis zu 5 Spielern gegen die KI |
 | Gefecht zwischen Spielern | ✅ PvP in einer Lobby der Mod, von 1 gegen 1 bis 5 gegen 5 |
-| Gefecht allein gegen den Kommandeur | ✅ Partie erstellen > Mehrspielerkarten > Solo spielen |
+| Gefecht allein gegen den Kommandeur | ✅ Partie erstellen > Mehrspielerkarten > Solo spielen, auf Wunsch mit der PCM-Fraktion |
 | VK-Play-Version des Spiels | ✅ Solo, Gefecht und Kampagne; die öffentlichen Lobbys der Mod über das optionale Crossplay |
 | Offizielle Server: Lobbys, Schnellsuche, Rangliste | ⛔ Nie genutzt: im Menü ausgeblendet und von der Mod geschlossen |
 | Eine mit EasyAntiCheat gestartete Partie | ⛔ Die Mod schließt das Spiel |
@@ -919,6 +1049,7 @@ Größen in Kilometern. **Mittel** ist 144 km² oder mehr, **Groß** 200 bis 225
 - Die Arsenal-Karte eines Fahrzeugs mit Shtora zeigt noch den Wert des Spiels; in der Schlacht nutzt die Mod den echten.
 - Fast Rope: Die Seile hängen aus der Mitte jedes Hubschraubers.
 - Manche Karten aus dem Steam Workshop erlauben nicht jeden Spielmodus.
+- **Durchbruch ohne Limit**: Als Verteidiger gegen die KI endet die Schlacht nur, wenn der Angreifer Linie 3 nimmt oder 1 Minute lang keine Einheiten mehr hat, oder wenn du gehst.
 - **Beschädigte Komponenten im Koop**: Die Symbole sieht jeder, aber die Meldung auf dem Bildschirm erscheint nur auf dem PC, der geschossen hat.
 
 Noch etwas gefunden? Klicke auf die Fehler-Schaltfläche des Spiels 🐞: Das Fenster **Einen Mod-Fehler melden** sagt dir, wo du es auf dem [Discord](https://discord.gg/brokenarrowrealism) meldest und welche Protokolle du schickst. Übersetzungsfehler kannst du auf dieselbe Weise melden.
@@ -933,6 +1064,7 @@ Noch etwas gefunden? Klicke auf die Fehler-Schaltfläche des Spiels 🐞: Das Fe
 
 | Version | Datum | Höhepunkte |
 |:-:|:-:|---|
+| **6.6** | November 2026 | PCM-Fraktion (bewaffnete Gruppen, von der KI gespielt, solo); Einstellung Auffüllen der Trupps; Durchbruch ohne Zeitlimit; Rückwärtsfahren im Solo; eine weniger passive KI, die Abstand hält und nicht mehr durch Rauch sieht; Korrekturen für Partien unter Freunden; vernetzte Flugabwehr, Hyperschallflugkörper, Schiffe gegen Hubschrauber, Reostat-Radar; Flugzeuge, die nicht mehr allein jagen, ein Flugkörper pro Ziel, Bordkanonen gegen den Boden, neue Bewaffnungen; echte Kamikazedrohnen und echte Durchschlagsleistung der Maschinenkanonen; Minenpflug für die ESV; KI-Flugzeuge, die vor einer bekannten Flugabwehr nicht mehr ohne Schuss umkehren; Skript-Einheiten der Szenarien bleiben beim Skript; weniger Speicher und weniger Ruckler bei 3D-Fahrzeugen; Absturz im Arsenal behoben. |
 | **6.5** | November 2026 | Absturz nach Präzisionsschlägen der KI in einigen Szenarien behoben (Präzisionsschläge wie im Grundspiel); Fahrzeugtexturen in HD (höchstens 2048 px); Lenkflugkörper wieder „Fire and Forget“; Polens Schilka, Geran-2, Boden-Boden-Raketen und die Kamikaze-Drohnen der NATO zurück. |
 | **6.4** | November 2026 | Ein realistischerer KI-Kommandant (Nachschub auf viele Depots verteilt, Flugabwehr und Artillerie hinter der Linie, Fahrzeuge in Deckung, mehr Infanterie, Angriffe auf Schwachstellen); realistische Gebäude nach ihrer echten Fläche; Flugabwehr: der am besten platzierte Werfer feuert, Kaltstart, getrennte Reichweiten-Einstellungen; Präzisionsbombardement, AC-130 und J-20 korrigiert; Modelle der chinesischen Fahrzeuge überarbeitet. |
 | **6.3** | November 2026 | Korrekturen nach der 6.2 und ein klügerer feindlicher Kommandeur. |
@@ -1013,6 +1145,6 @@ Noch etwas gefunden? Klicke auf die Fehler-Schaltfläche des Spiels 🐞: Das Fe
 > [!IMPORTANT]
 > **© 2026 tassassinno74. Alle Rechte vorbehalten.** Du darfst die Mod gern herunterladen und spielen. Sie irgendwo erneut hochzuladen (Steam, Steam Workshop, Nexus Mods, ModDB oder jede andere Seite), sie weiterzuverbreiten, ihren Code oder ihre Daten wiederzuverwenden oder veränderte Versionen ohne die schriftliche Erlaubnis des Autors zu veröffentlichen, ist nicht erlaubt. Vollständige Bedingungen: [LICENSE](LICENSE). MelonLoader, im ALL-IN-ONE-Archiv enthalten, behält seine eigene Lizenz (Apache 2.0, Datei enthalten).
 
-<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.5-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.5"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="von tassassinno74"></p>
+<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.6-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.6"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="von tassassinno74"></p>
 
 <div align="right"><a href="#top">nach oben</a></div>
