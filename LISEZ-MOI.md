@@ -5,8 +5,8 @@
 <p align="center"><b>La campagne, les scénarios et l'escarmouche, menés comme le matériel a réellement été conçu pour combattre.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-6.6-2ea44f?style=for-the-badge" alt="Version 6.6">
-  <img src="https://img.shields.io/badge/Broken%20Arrow-1.2.2-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.2.2">
+  <img src="https://img.shields.io/badge/version-6.8-2ea44f?style=for-the-badge" alt="Version 6.8">
+  <img src="https://img.shields.io/badge/Broken%20Arrow-1.2.2.1-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.2.2.1">
   <img src="https://img.shields.io/badge/MelonLoader-0.7.3-8957e5?style=for-the-badge" alt="MelonLoader 0.7.3">
   <br>
   <img src="https://img.shields.io/badge/languages-EN%20%7C%20FR%20%7C%20RU%20%7C%20DE%20%7C%20ZH-f0883e?style=for-the-badge" alt="Langues : EN, FR, RU, DE, ZH">
@@ -22,7 +22,7 @@
 </div>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.7-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Télécharger ALL-IN-ONE 6.7"></a>
+  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.8-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Télécharger ALL-IN-ONE 6.8"></a>
   <a href="https://discord.gg/brokenarrowrealism"><img src="https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Rejoindre le Discord"></a>
   <a href="https://ko-fi.com/brokenarrowrealism"><img src="https://img.shields.io/badge/KO--FI-SUPPORT%20THE%20MOD-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Soutenir le mod sur Ko-fi"></a>
   <a href="https://www.youtube.com/@FrenchBaguette0609"><img src="https://img.shields.io/badge/YOUTUBE-THE%20CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Chaîne YouTube"></a>
@@ -37,6 +37,10 @@ Broken Arrow te donne de vrais véhicules, de vraies armes et une vraie doctrine
 Ce mod réécrit **plus de 12 000 valeurs** avec des données réelles et reconstruit le jeu autour d'elles : vrais blindages, vrais moteurs, vraies cadences de tir, vrais emports et portées publiées jusqu'à 100 km, chaque prix fixé selon la vraie valeur au combat, et un **commandant ennemi** qui joue comme un vrai état-major. Tu combats pour une **nation**, l'un des treize pays répartis en deux camps, l'OTAN et l'OTSC, avec le matériel qu'il aligne vraiment, et c'est toi qui **choisis ton réalisme** : Vanilla, Réaliste ou Semi-réaliste.
 
 Tu joues la campagne, les scénarios officiels, l'escarmouche et les modes du mod contre l'IA (**Front Logistique**, **Percée**, **Chasse au poste de commandement**) seul, ou ensemble dans les salons du mod : jusqu'à 5 en coop contre l'IA, ou jusqu'à 5 contre 5 en JcJ entre joueurs du mod. Les serveurs officiels ne sont jamais utilisés.
+
+La **6.8** garde les missiles guidés sur leur cible et fait de nouveau tirer les drones FPV ; le commandant IA dépense son argent et attaque avec sa réserve ; des missions de la campagne sont corrigées (Kaliningrad, Ignalina, Self-service, Blockade) ; **Rejoindre un salon** montre les joueurs du mod en ligne ; les réglages **Taille des icônes** et **Caméra** arrivent ; les choix d'emport sont les mêmes dans toutes les langues ; des cartes d'infanterie nationales s'ajoutent et beaucoup de véhicules sont corrigés (modèles, points de tir, vraies armes). [Nouveautés de la 6.8.](#new-68)
+
+La **6.7** est faite pour la mise à jour **1.2.2.1** du jeu : les vraies portées de vue reviennent, un radar allumé relie ta DCA longue portée, le PLB-625 arrive, avec un réglage **Itinéraire des véhicules**, une IA plus logique et de nouveaux véhicules. [Journal des modifications (en anglais).](CHANGELOG.md#67-november-2026)
 
 La **6.6** ajoute la **faction PCM** (des groupes armés joués par l'IA du mod, en solo sur les cartes multijoueur officielles), un réglage **Renfort des escouades**, une Percée **sans limite de temps** et la **marche arrière** en solo. Le commandant IA est moins passif et garde ses distances, la défense antiaérienne, les avions, les drones kamikazes et beaucoup d'armes se rapprochent du vrai, et les parties entre amis reçoivent de nombreuses corrections. [Nouveautés de la 6.6.](#new-66)
 
@@ -74,7 +78,7 @@ La **6.4** apporte un **commandant IA plus réaliste**, des **bâtiments réalis
 
 | Le mod | Le champ de bataille | Pratique |
 |---|---|---|
-| [Nouveautés de la 6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [de la 6.0](#new-60) | [Véhicules et Arsenal](#vehicles) | [Télécharger et installer](#install) |
+| [Nouveautés de la 6.8](#new-68) · [6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [de la 6.0](#new-60) | [Véhicules et Arsenal](#vehicles) | [Télécharger et installer](#install) |
 | [Jouer ensemble](#lobbies) · [crossplay et vie privée](#privacy) | [Guerre au sol](#ground-war) | [Mettre à jour ou désinstaller](#update) |
 | [Le menu du mod](#menu) | [Guerre aérienne](#air-war) | [Réglages](#settings) |
 | [Ton deck](#deck) | [Le commandant ennemi](#commander) | [Où il fonctionne](#where-it-runs) · [Les questions des joueurs](#faq) |
@@ -83,6 +87,22 @@ La **6.4** apporte un **commandant IA plus réaliste**, des **bâtiments réalis
 | | [Sous le capot](#underneath) | [Communauté](#community) · [Crédits et licence](#credits) |
 
 ---
+
+<a id="new-68"></a>
+
+## 🆕 Nouveautés de la 6.8
+
+> **La 6.8 en six lignes**
+> - **Missiles guidés** : Hellfire, JAGM, Spike LR, Javelin, PARS 3 LR et les autres gardent leur cible, un missile par cible ; les drones FPV tirent de nouveau ; les avions ne montent plus d'eux-mêmes pour tirer un missile de courte portée, et l'A-10 fait ses passes au canon à 598 km/h.
+> - **Commandant IA** : d'abord des chars moyens et des véhicules de combat d'infanterie, les chars lourds ensuite ; pendant ses attaques, il dépense son argent (en gardant 3 000 points), utilise sa réserve et contre-attaque plus fort ; plus d'à-coup quand il envoie un véhicule du mod.
+> - **Campagne et réglages** : les missions Kaliningrad, Ignalina, Self-service et Blockade sont corrigées (la mission de nuit américaine à Kaliningrad ne bloque plus) ; **Rejoindre un salon** montre les joueurs du mod en ligne (**Tout le monde**, **Mes amis Steam** ou **Personne**) ; nouveau réglage **Taille des icônes**, et la ligne **Caméra** revient dans l'onglet Mod.
+> - **Parties entre amis** : les mêmes choix d'emport dans toutes les langues (certains avions et hélicoptères pouvaient désynchroniser une partie) ; nouvelles cartes d'infanterie nationales, et les SSO russes ont le RPG-26.
+> - **Véhicules** : Jaguar, KTO Rosomak, Leclerc, CAESAR, VBCI et TB2 montrent leur propre modèle, les missiles pendent sous leurs pylônes, les tirs partent du bon endroit, vraies armes et vraies quantités de munitions, bouton radar sur d'autres radars ; des voitures non blindées portent une petite réserve de ravitaillement (200 kg) ; un véhicule en lisière de forêt se voit.
+> - **14 véhicules jouables en plus** (16 cartes) : F-14D Super Tomcat, D9R, Gerbera, Black Hornet, S-60, Strv 81, Fennek (Allemagne et Pays-Bas), Jackal 2, Leopard 1A5, T-64BV, GBC 180, Type 99 et le radar 1S91.
+
+> Si tu viens de la 6.7, ferme le jeu, remplace `Mods\BrokenArrowRealismOverhaul.dll` et copie le dossier `RealismOverhaul_Vehicules` dans le dossier du jeu, comme avant (laisse Windows remplacer les fichiers). **Tous les joueurs d'un salon doivent avoir la 6.8.**
+
+La liste complète est dans le [journal des modifications](CHANGELOG.md#68-november-2026) (en anglais).
 
 <a id="new-66"></a>
 
@@ -448,7 +468,7 @@ Choisis avant la partie, les mêmes chez tous.
 
 ## 📦 Télécharger et installer
 
-**Configuration requise :** Broken Arrow 1.2.2 (une copie légitime), Windows, 16 Go de mémoire conseillés (30 Go pour l'Autoroute de la mort en 10 x 150 km). Les DLC sont facultatifs. MelonLoader 0.7.3 est inclus dans le téléchargement ([github.com/LavaGang/MelonLoader](https://github.com/LavaGang/MelonLoader/releases), guide sur [melonwiki.xyz](https://melonwiki.xyz/)). Une version **LITE** existe aussi sur [Nexus Mods](https://www.nexusmods.com/brokenarrow/mods/7) : le mod seul, pour les joueurs qui ont déjà MelonLoader 0.7.3.
+**Configuration requise :** Broken Arrow 1.2.2.1 (une copie légitime), Windows, 16 Go de mémoire conseillés (30 Go pour l'Autoroute de la mort en 10 x 150 km). Les DLC sont facultatifs. MelonLoader 0.7.3 est inclus dans le téléchargement ([github.com/LavaGang/MelonLoader](https://github.com/LavaGang/MelonLoader/releases), guide sur [melonwiki.xyz](https://melonwiki.xyz/)). Une version **LITE** existe aussi sur [Nexus Mods](https://www.nexusmods.com/brokenarrow/mods/7) : le mod seul, pour les joueurs qui ont déjà MelonLoader 0.7.3.
 
 ### Installation
 
@@ -472,7 +492,7 @@ Choisis avant la partie, les mêmes chez tous.
 <a id="update"></a>
 
 ### Mettre à jour depuis une ancienne version
-Télécharge la nouvelle archive avec le bouton **DOWNLOAD**. **Si tu viens de la 6.5, ou de toute version depuis la 6.0.2**, ferme le jeu, remplace `Mods\BrokenArrowRealismOverhaul.dll` et copie le nouveau dossier `RealismOverhaul_Vehicules` dans le dossier du jeu, en laissant Windows remplacer les fichiers. Garde MelonLoader 0.7.3 et les autres dossiers tels quels ; tes decks sont gardés. Le premier lancement après la mise à jour du jeu en 1.2.2 prend quelques minutes de plus : MelonLoader refait ses fichiers. **Depuis une version plus ancienne, supprime l'ancien dossier `RealismOverhaul_Vehicules` du jeu avant de copier** : les anciens fichiers de la 5.9.x ne servent plus. Copie ensuite les nouveaux fichiers et dossiers par-dessus les anciens, puis ouvre tes decks et vérifie-les. Pour jouer ensemble, tes amis et toi devez avoir exactement la même version, la 6.6 : sinon, la liste des salons affiche **Mauvaise version**.
+Télécharge la nouvelle archive avec le bouton **DOWNLOAD**. **Si tu viens de la 6.7, ou de toute version depuis la 6.0.2**, ferme le jeu, remplace `Mods\BrokenArrowRealismOverhaul.dll` et copie le nouveau dossier `RealismOverhaul_Vehicules` dans le dossier du jeu, en laissant Windows remplacer les fichiers. Garde MelonLoader 0.7.3 et les autres dossiers tels quels ; tes decks sont gardés. Le premier lancement après la mise à jour du jeu en 1.2.2 prend quelques minutes de plus : MelonLoader refait ses fichiers. **Depuis une version plus ancienne, supprime l'ancien dossier `RealismOverhaul_Vehicules` du jeu avant de copier** : les anciens fichiers de la 5.9.x ne servent plus. Copie ensuite les nouveaux fichiers et dossiers par-dessus les anciens, puis ouvre tes decks et vérifie-les. Pour jouer ensemble, tes amis et toi devez avoir exactement la même version, la 6.8 : sinon, la liste des salons affiche **Mauvaise version**.
 
 ### Désinstaller
 Supprime `Mods\BrokenArrowRealismOverhaul.dll`, les dossiers `UserData\RealismOverhaul...`, le dossier `RealismOverhaul_Vehicules` et le dossier `RealismOverhaul_SousMods`. Pour retirer aussi MelonLoader, supprime `version.dll` et le dossier `MelonLoader`. Les divisions d'origine du jeu et son menu reviennent, exactement comme avant.
@@ -1063,6 +1083,8 @@ Tu as trouvé autre chose ? Clique sur le bouton de bug du jeu 🐞 : la fenêtr
 
 | Version | Date | Points forts |
 |:-:|:-:|---|
+| **6.8** | Novembre 2026 | Missiles guidés qui gardent leur cible et drones FPV qui tirent de nouveau ; une IA qui dépense son argent et attaque avec sa réserve ; corrections de la campagne (Kaliningrad, Ignalina, Self-service, Blockade) ; joueurs du mod en ligne dans Rejoindre un salon ; réglages Taille des icônes et Caméra ; les mêmes emports dans toutes les langues ; cartes d'infanterie nationales ; beaucoup de véhicules corrigés (modèles, points de tir, vraies armes). |
+| **6.7** | Novembre 2026 | Compatible avec la mise à jour 1.2.2.1 du jeu ; retour des vraies portées de vue ; les radars relient la DCA longue portée ; PLB-625 ; réglage Itinéraire des véhicules ; une IA plus logique ; corrections de la météo et de l'éditeur de scénarios ; 2K12 Kub, Mirage 2000-5F, ZU-23-2, Mengshi, Hilux. |
 | **6.6** | Novembre 2026 | Faction PCM (groupes armés joués par l'IA, en solo) ; réglage Renfort des escouades ; Percée sans limite de temps ; marche arrière en solo ; une IA moins passive qui garde ses distances et ne voit plus à travers les fumigènes ; corrections des parties entre amis ; DCA en réseau, missiles hypersoniques, navires contre hélicoptères, radar Reostat ; avions qui ne chassent plus seuls, un missile par cible, canons contre le sol, nouveaux emports ; vrais drones kamikazes et vraie perforation des canons automatiques ; charrue de déminage des ESV ; avions de l'IA qui ne rentrent plus sans tirer devant une DCA connue ; unités du script des scénarios laissées au script ; moins de mémoire et moins d'à-coups pour les véhicules 3D ; plantage de l'Arsenal corrigé. |
 | **6.5** | Novembre 2026 | Plantage après les frappes de précision de l'IA dans certains scénarios corrigé (frappes de précision comme dans le jeu de base) ; textures des véhicules en HD (2048 px au plus) ; missiles guidés de nouveau « tire et oublie » ; retour de la Shilka polonaise, du Geran-2, des missiles sol-sol et des drones kamikazes de l'OTAN. |
 | **6.4** | Novembre 2026 | Un commandant IA plus réaliste (ravitaillement réparti dans de nombreux dépôts, DCA et artillerie derrière la ligne, véhicules à couvert, plus d'infanterie, attaques sur les points faibles) ; bâtiments réalistes selon leur vraie surface ; défense aérienne : le lanceur le mieux placé tire, départ à froid, réglages de portée séparés ; bombardement de précision, AC-130 et J-20 corrigés ; modèles des véhicules chinois refaits. |
@@ -1144,6 +1166,6 @@ Tu as trouvé autre chose ? Clique sur le bouton de bug du jeu 🐞 : la fenêtr
 > [!IMPORTANT]
 > **© 2026 tassassinno74. Tous droits réservés.** Tu peux télécharger le mod et y jouer. Le remettre en ligne où que ce soit (Steam, Steam Workshop, Nexus Mods, ModDB ou tout autre site), le redistribuer, réutiliser son code ou ses données, ou publier des versions modifiées sans l'autorisation écrite de l'auteur n'est pas permis. Conditions complètes : [LICENSE](LICENSE). MelonLoader, inclus dans l'archive ALL-IN-ONE, garde sa propre licence (Apache 2.0, fichier inclus).
 
-<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.6-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.6"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="par tassassinno74"></p>
+<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.8-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.8"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="par tassassinno74"></p>
 
 <div align="right"><a href="#top">retour en haut</a></div>

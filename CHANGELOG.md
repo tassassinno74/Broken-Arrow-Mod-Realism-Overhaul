@@ -2,6 +2,115 @@
 
 All notable changes to Broken Arrow Realism Overhaul. Texts and translations are made with AI tools.
 
+## 6.8 (November 2026)
+
+**Built for Broken Arrow 1.2.2.1.** Needs MelonLoader 0.7.3. Every player in a lobby needs 6.8: an older version shows **Wrong version**.
+
+**Update from 6.7:** close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the `RealismOverhaul_Vehicules` folder into the game folder, as before (let Windows replace the files). Keep MelonLoader 0.7.3 and the other folders as they are. Your decks are kept; a card that was removed disappears from them.
+
+### Missiles and aircraft
+- Hellfire, JAGM, AKD-10, LMUR and PARS 3 LR fly the game's own arc again. They no longer lose their target just after launch: no more strings of misses and no more salvos on the same target.
+- Spike LR, PARS 3 LR, Javelin and JAGM keep their target, and only one guided missile flies at a target at a time.
+- FPV drones fire again: they no longer climb out of the range of their own charge.
+- Aircraft no longer climb on their own to fire a short-range air-to-ground missile (22 km or less: Vikhr, Kh-25, Maverick, Hellfire...). An aircraft ordered to fly low stays low, also to fire.
+- The A-10 slows down to 598 km/h for its gun runs.
+- Your aircraft with no order or on patrol no longer leave on their own to hunt.
+- AIM-9X, R-73, IRIS-T and MICA can fire at cruise missiles (never at anything faster than Mach 3).
+
+### Air defence and radars
+- C-RAM and PLB-625 move on to the next shell after a miss.
+- The 92N6E, 96L6E, HT-233, HQ-16, Type 120 and Type 305B have the radar button: switched on, they count as a radar that is on, and they emit.
+- The 2K12 Kub fires its real 3M9 missile (24 km). The HQ-17 fires its 8 missiles from 8 different cells.
+
+### AI commander
+- At the start of a battle it buys medium tanks and IFVs first; the T-14, T-15 and ZTZ-99A come later.
+- During its attacks it spends its money and always keeps 3,000 points. Its attack group is refilled from its reserve, and its counter-attacks are bigger (up to 4 more units). At its unit cap, it uses its reserve instead of buying.
+- It takes reinforcements within 5 km first and only buys a unit that can arrive in time. Its engineer truck waits for its sappers.
+- A vehicle whose squad is dead goes back into service; an abandoned vehicle no longer gets a mission.
+- No more stutter when it sends one of the mod's vehicles into battle (the vehicle arrives a few seconds later).
+- Its T-90M has its turret again, and the MELLS sights are back.
+
+### Vision and shells
+- A vehicle at the edge of a forest can be seen; only a vehicle really under the trees stays hidden.
+- Tanks pick the right shell: an M1A1 HC fires APFSDS, not HEAT, at the front of a T-72.
+
+### Campaign
+- In missions, the mod leaves the script's units, cameras and dialogues alone.
+- US_M04 Kaliningrad: the Delta Force squads are no longer killed during the cutscene, and the night mission no longer gets stuck when the target is killed during the scene.
+- US_M04 Kaliningrad: the HIMARS PrSM missiles fly the game's ballistic path (about 15 s instead of more than a minute), so they reach their target before it moves away.
+- RU_C01 Ignalina: the script's units appear in their own place, and the allied Mi-8s unload everyone and leave.
+- RU_C02 Self-service: the Mi-26s reach the containers.
+- US_M02 Blockade: the truck column drives to the end; a vehicle of the mod's AI parked on the road moves aside (never yours).
+- In missions, helicopters in high flight fly at 40 m, as in the base game (300 m in skirmish, as before).
+
+### Lobbies and settings
+- **Join a lobby** now lists the mod's players online under the lobbies: in game, in a lobby or in the menu. The **Change** button picks who sees you: **Everyone**, **My Steam friends** or **Nobody**.
+- New setting in **Esc > Options > Mod**: **Icon size**, **Small (default)**, **Medium**, **Base game** or **Large**.
+- The **Camera** line is back in the Mod tab: **Free** (default) or **Game's own**.
+
+### Games between friends
+- Loadout choices are the same in every language. Before, some of the mod's aircraft and helicopters lost choices in French, Russian, German or Chinese, which could put a game out of sync.
+- The elite speeds of the national copies work in every language.
+
+### Infantry
+- New national infantry cards: Ukraine (SSO, HUR), Poland, France (Foreign Legion, 2e REP, COS), Belarus, Kazakhstan, China, North Korea, Lithuania and Germany (Kampfschwimmer, Gebirgsjäger), plus the United Kingdom, Italy, the Netherlands, Spain, Sweden and Norway in the Europe deck. Elite groups.
+- Russian SSO squads carry RPG-26.
+- German teams use the base game's squads (nothing from a DLC), with the G28. The British mortar team has its real name, "L16A2 mortar detachment". No more MILAN in the Polish deck.
+
+### Vehicles
+- EBRC Jaguar shows its own model, with a 40 mm gun that elevates. The Challenger 2 and BTR-4E guns elevate with the aim. FV432 Bulldog: cupola on the right.
+- KTO Rosomak shows its model again, with a base-game turret. Leclerc, CAESAR, VBCI and Bayraktar TB2 show their models again.
+- Missiles hang under their pylons: J-10C, MiG-23ML, J-6, J-15, Z-10W; the H-6K carries its 6 KD-20.
+- Shots leave from the right place: Marder, Gepard, WZ551, PLZ-05, AMX-10RC, BJ212, BMPT-72, PLB-625, Namer, Merkava IV, Puma, PTL-02, BTR-4E, Mengshi CSK-181.
+- No more weapons or parts of another country left visible on the VBL, PVP, Lince, VAB, Fuchs, Boxer, Griffon, Dingo, Kozak-5, Varta, BPM-97, VM90P, Rosomak, Dongfeng, Novator and M3. Cobra and KamAZ: the Kord sits on the roof.
+- Holes closed on many models: you no longer see through them.
+- Marder 1A3 and Challenger 2 have their smoke launchers.
+- Some unarmoured cars carry a small supply reserve (200 kg, 100 m, when stopped).
+
+### Weapons and ammunition
+- ZTL-11: real 105 mm gun. PGZ-04A: real FN-6 missile. Z-10 and Z-10W: Chinese 70 mm rockets. PLZ-05, ZTZ-99A and ZTQ-15: Chinese QJC-88 machine gun; the WZT-3 loses its Kord.
+- Leopard 2A6 and 2A8: the loader's MG3 fires.
+- Real ranges: PL-12 70 km, Meteor 200 km, MMP 4 km, helicopter Mistral 6.5 km.
+- Real shell names for the Leclerc and the Merkava IV.
+- J-6: 2 PL-2 and 3 NR-30 guns. Su-30MKK: Kh-31P and KAB-500. J-10C: LT-2. H-6K: KD-20 with no DLC part.
+- 82-BM-37 and L16 mortars at their real range; 2S22 Bohdana: 5 rounds per minute.
+- Real ammunition counts: Marder 1A3 5 MILAN, BMD-2 2,000 PKT rounds, Scimitar 3,000, M10 Booker 42 shells, MT-LB Strela 8 missiles, Tu-142 8 Kh-35U, Grad 32 HE + 8 9M28K, M109A6 and M109A7 39, Msta-S 50, Akatsia 46, B-1B 30 CBU-105, B-52H 12 GBU-31, RAH-66 one Hellfire per rail.
+- No more DLC parts on the Su-34, Su-24M2 and B-52H.
+- AMX-30D: a single machine gun. ZBD-04A: no hull machine guns. Typhoon-K: 16 seats.
+- The Mirage 2000-5F and the Typhoon no longer carry a US jamming pod by default. The Hrim-2 no longer offers the Iskander turret.
+- Loadouts with no source removed: AH-1Z DAGR, J-10C KD-88, H-6A 6x FAB-1500, Tu-95 2x FAB-5000.
+
+### Cards
+- 14 more playable vehicles (16 cards): F-14D Super Tomcat, D9R, Gerbera, Black Hornet, S-60 (two cards), Strv 81, Fennek (Germany and the Netherlands), Jackal 2, Leopard 1A5, T-64BV (two cards), GBC 180, Type 99 and the 1S91 radar, each with its own model.
+- Merkava IV and Namer removed from the US and Russian sides.
+- Removed: Bal, KamAZ Lancet, German GMW team, T-62MV, T-72B3 obr. 2022, Peugeot P4.
+- The S-125 uses the S-300PM launcher again.
+- Proper descriptions for the mod's cards (Leclerc, CSK-181, Hilux, ZU-23-2...). The Hilux and the L200 show the Japanese flag.
+
+### Arsenal
+- With one country selected, the Arsenal shows that country's heading and flag.
+
+### Stability
+- In battle, the mod restarts the game's memory clean-up if it stops (after a very long battle the game could fill the memory and close).
+
+## 6.7 (November 2026)
+
+**Built for Broken Arrow 1.2.2.1.** Needs MelonLoader 0.7.3. Every player in a lobby needs 6.7: an older version shows **Wrong version**.
+
+**Update from 6.6:** close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the `RealismOverhaul_Vehicules` folder into the game folder, as before (let Windows replace the files). Keep MelonLoader 0.7.3 and the other folders as they are. Your decks are kept.
+
+- Vision: the 6.6 bug is fixed and the real sight ranges are back (real tank sights, aircraft targeting pods at 10 km, Global Hawk at 15 km). Forests still block the view.
+- Mod vehicles checked one by one: real weapons and ammunition from the right country (for example Puma with Spike LR, Jaguar with MMP, VBL and Lince with the 12.7 mm M2), real aircraft loadouts on their real pylons, wheels and remote weapon stations from the original game, a single card for each Leopard 2.
+- Radars: one switched-on radar on your side (allies included) links all your long-range air defence; without a radar, it only fires at close range. A radar that is emitting can be hunted by anti-radiation missiles. Radars are in the Logistics tab.
+- PLB-625: real model, 25 mm rotary cannon and 4 FN-16 missiles; it intercepts shells, rockets and missiles like the C-RAM.
+- Fastest route: units take the route that is quickest in time; the highway passage on Suwalki Gap is open again. Setting: **Vehicle routes**.
+- AI commander: it attacks instead of staying in its base, its artillery fires, no more infantry forgotten at the back, it holds villages, keeps a fallback line and support in the rear, and spends its money (a 3,000-point reserve, like a player). Supply depots in order: small ones at the front, large ones in the rear.
+- Weather: Night and Sun no longer bring rain; it only rains if you choose Rain.
+- Scenario editor: choose the enemy side (CSTO or NATO) and offer a choice of decks (baro_rules: enemy_side, enemy_decks, player_decks).
+- Arsenal: no more empty headings when you filter by country. HX-2: no more duplicate choices in the editor.
+- New vehicles and fixes: 2K12 Kub, Mirage 2000-5F, ZU-23-2 at the right size, Mengshi, Hilux; UAZ Patriot with 6 passengers, text the right way round again; HQ-7A removed.
+- Memory better handled in long games, and a faster return to the menu.
+
 ## 6.6 (November 2026)
 
 **Built for Broken Arrow 1.2.2.** Needs MelonLoader 0.7.3. Every player in a lobby needs 6.6: an older version shows **Wrong version**.
