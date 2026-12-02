@@ -2,6 +2,104 @@
 
 All notable changes to Broken Arrow Realism Overhaul. Texts and translations are made with AI tools.
 
+## 6.9 (December 2026)
+
+**Built for Broken Arrow 1.3.0.** The game's 1.3.0 update broke 6.8: on game 1.3.0, use 6.9. Needs MelonLoader 0.7.3. Every player in a lobby needs 6.9: an older version shows **Wrong version**.
+
+**Update from 6.8:** close the game, replace `Mods\BrokenArrowRealismOverhaul.dll`, then copy the `RealismOverhaul_Vehicules` folder and the **new** `RealismOverhaul_Sons` folder (the mod's sounds) into the game folder (let Windows replace the files). Keep MelonLoader 0.7.3 and the other folders as they are. Your decks are kept; a card that was removed disappears from them.
+
+### Game 1.3.0
+- 6.9 is rebuilt for the game's 1.3.0 update. 6.8 no longer works on game 1.3.0.
+- The game's own intro is skipped; the mod's intro is shown.
+
+### Games and host rules
+- New **Capture zones** mode, with a **Game length** of 30, 45, 60 (default) or 90 minutes.
+- New host rule **Infantry only**: only infantry and unarmed transports and supply vehicles can be deployed.
+- Delay before helicopters and before aircraft can be chosen (from the start, or 2 to 30 minutes).
+- **Supply price per tonne** (x0.5 to x2) and **Income per tonne** for players and for bots (x1 to x3), chosen by the host before the game.
+- **Allied AI deck**: Automatic, or one of your saved decks for the allied AI of each side.
+- **Guns and direct fire**: a new range line for tank guns and autocannons. The host chooses Realistic (default), 50 %, 25 % or Base game.
+- **Nuclear weapons** now have 3 choices: **Limited (2 per side)** (new default), no limit, or disabled. The nuclear Pershing II and Iskander-M cards are removed.
+
+### Logistics Front and Command post hunt
+- The base is a strip at the rear of each side, 2.5 km deep, with 3 ground exits. Each exit is guarded by a free anti-tank team, put back 2 minutes after it is lost.
+- Each player and each AI commander gets 4 free command vehicles: HQ, HQ 2, aviation and helicopters, outside the unit cap. Without the aviation vehicle you can no longer call aircraft; without the helicopter vehicle, no more helicopters; with both HQs lost, your income is halved.
+- An enemy inside your base lowers its income (x0.75 when contested by vehicles, x0.5 when occupied by infantry).
+- A base or an exit held for 3 minutes is searched: what is inside can be seen by both sides.
+- Command post hunt: a side loses when every main HQ of all its players is destroyed.
+
+### Entrenchment and engineers
+- 5 entrenchment levels (Hasty cover, Fighting hole, Dug in, Overhead cover, Strongpoint), shown on your squads with the progress to the next level.
+- Protection depends on the weapon (bullets, heavy machine guns, grenades, autocannons, tank shells, rockets, mortars, light and heavy artillery) and on the ground (forest, forest edge, ruins, open field).
+- A hole stays when its squad leaves it, for the next squad of the same side.
+- Close combat against a position (**Assaulting positions** setting); in forests, artillery, mortar and rocket rounds burst in the trees.
+- Engineers lay **anti-tank obstacles** (hedgehogs and dragon's teeth) that vehicles cannot cross until a breach is made.
+- One engineer card does everything (mines, repairs, building) instead of separate sapper cards.
+- **Clear building**: preparatory fire by the supporting units, then the assault squads rush in; one building after another in a 75 m zone.
+- **Prepared points**: the artillery registers on 3 points of your choice and fires more accurately on them after 3 minutes.
+
+### Combat
+- Explosion blast: troops close to a heavy explosion are knocked down, stunned or left with ringing ears (time shown when you select your unit).
+- Infantry that stays still for 30 s in a forest, in vegetation or in a hole (level 2 or more) without firing hides; it is found by infantry walking past or by a vehicle driving close.
+- Night vision follows each unit's real equipment (thermal sights, night vision goggles or none); illumination shells light up the ground under the flare for both sides.
+- Infantry thermobaric weapons (RShG-1, RShG-2, RPO-A, RPO-M, TBG-7V, TBG-7L, Bur) use their real explosive weight; they no longer wipe out a squad or an IFV in one shot.
+- A tank's high-explosive shell no longer kills a heavy tank from the rear in one shot.
+
+### Explosions and sounds
+- Shell dust, shock wave, bombardment haze and real-size craters, depending on the game's visual effects quality; they step down on their own if the frame rate drops.
+- New sounds for small arms, machine guns, autocannons, tank guns, artillery and explosions, echoes depending on the surroundings, and distant gunfire.
+- The player's Chinese and French units speak their own language (volunteer voices, credited in `RealismOverhaul_Sons`).
+
+### Interface
+- New settings in the Mod tab: **Icon scale**, **Minimap size**, **Unit names**, **Range circles (Alt)**, **Alert reminders**, **Staff report**, **Friendly front line**, **Show reinforcements en route**, **Show cover under the cursor**, **Board transports** key, **Enemy supply markers**.
+- **March in column** button for vehicles.
+- Graphics drop-down menus are readable again.
+
+### Supply
+- Aircraft and drones no longer see depots, crates and supply trucks; ground units and helicopters still do.
+- **Enemy supply markers** show the last known position of enemy supply.
+
+### Civilians
+- New **Civilians** setting (off by default): civilians live in the towns.
+
+### Nuclear and radiation
+- After a nuclear strike, a radioactive zone stays: infantry and crews receive a dose, with a Geiger counter sound; never in the campaign or in missions.
+- CBRN units for 8 countries survey the zone, measure the radiation and show its levels to their side.
+- Radiation no longer removes zones from a scenario.
+
+### Countries and decks
+- **Israel** is playable, on the NATO side: Merkava IV, Namer, D9R, M113, AH-64D, Israeli F-35 and F-16, and its own infantry (Golani, Sayeret...).
+- Poland reworked: F-35A in service, Spike LR anti-tank team, new default deck.
+- Belarus gets the Mi-8MTV-5.
+- North Korea is removed from the mod.
+- 8 cards per category instead of 7 (logistics stays at 7).
+- More infantry in the decks (up to 15 per card, more for some small armies).
+- The armed groups (PCM, not playable) can be viewed in the Arsenal; the Arsenal and the deck builder are tidier.
+
+### Vehicles
+- More playable vehicles for everyone: PT-91A Twardy, DANA, old Rosomak (3rd look of the KTO Rosomak), Strv 103B, Rafale C, Z-9W, J-11, J-15, J-35, H-6, Leopard 2A4, 2A6 and 2A7V, RAM-II, Supercam and CBRN vehicles. The F/A-18F joins the US deck.
+- Real weapons and real stats for many NATO, Chinese and Russian vehicles.
+- German F-35A: 1 bomb and 1 AIM-120 per bay.
+- Su-25SM: its Kh-38ML missiles are back on game 1.3.0.
+- CBRN vehicles: turrets fixed.
+- Real weapons opened to everyone: Tigre HAD with Hellfire, Kh-35U and Kh-31A on Russian aircraft, LS-6, PL-17, Long Neptune, real rates of fire for several anti-aircraft guns.
+- BTR-70 rear and roof armour fixed; real speeds for the Leclerc, Leopard 2A6, Mi-35M and J-6.
+- The MiG-31K (no air-to-air radar) no longer sees aircraft 100 km away; drones see aircraft better.
+
+### Missiles
+- Only one guided missile at a time on the same target, even between different aircraft or helicopters (Maverick included).
+- A notice tells you when your radar exists but is not ready.
+
+### AI commander
+- More offensive on the Logistics Front: counter-attacks and pursuits; a late vehicle waits for a second one instead of attacking alone.
+- It holds a continuous line and fills the gaps, places each unit according to its role (mortars, anti-tank, layered air defence) and knows how to dislodge an entrenched position and clear a building.
+- With 3 players against 1 AI, the AI plays one slot per player.
+
+### Fixes
+- The test range's infinite ammunition, fuel and money no longer reach normal games.
+- Errors at launch fixed (80318 and others).
+- Zombie scenarios: original map size, the game's own fires and Halloween night.
+- French sappers can now lay mines.
 ## 6.8 (November 2026)
 
 **Built for Broken Arrow 1.2.2.1.** Needs MelonLoader 0.7.3. Every player in a lobby needs 6.8: an older version shows **Wrong version**.

@@ -5,8 +5,8 @@
 <p align="center"><b>The campaign, the scenarios and the skirmish, fought the way the equipment was actually built to fight.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-6.8-2ea44f?style=for-the-badge" alt="Version 6.8">
-  <img src="https://img.shields.io/badge/Broken%20Arrow-1.2.2.1-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.2.2.1">
+  <img src="https://img.shields.io/badge/version-6.9-2ea44f?style=for-the-badge" alt="Version 6.9">
+  <img src="https://img.shields.io/badge/Broken%20Arrow-1.3.0-1f6feb?style=for-the-badge&logo=steam&logoColor=white" alt="Broken Arrow 1.3.0">
   <img src="https://img.shields.io/badge/MelonLoader-0.7.3-8957e5?style=for-the-badge" alt="MelonLoader 0.7.3">
   <br>
   <img src="https://img.shields.io/badge/languages-EN%20%7C%20FR%20%7C%20RU%20%7C%20DE%20%7C%20ZH-f0883e?style=for-the-badge" alt="Languages: EN, FR, RU, DE, ZH">
@@ -22,7 +22,7 @@
 </div>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.8-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download ALL-IN-ONE 6.8"></a>
+  <a href="https://drive.google.com/file/d/1rWGtMX0Nxlk2haDhgqK-qkFdArTtVQFB/view?usp=drive_link"><img src="https://img.shields.io/badge/DOWNLOAD-ALL--IN--ONE%206.9-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download ALL-IN-ONE 6.9"></a>
   <a href="https://discord.gg/brokenarrowrealism"><img src="https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
   <a href="https://ko-fi.com/brokenarrowrealism"><img src="https://img.shields.io/badge/KO--FI-SUPPORT%20THE%20MOD-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
   <a href="https://www.youtube.com/@FrenchBaguette0609"><img src="https://img.shields.io/badge/YOUTUBE-THE%20CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
@@ -37,6 +37,8 @@ Broken Arrow gives you real vehicles, real weapons and real doctrine, and then l
 This mod rewrites **more than 12,000 values** with real-world data and rebuilds the game around them: real armour, engines, rates of fire, loadouts and published ranges up to 100 km, every price set on real combat value, and an **enemy commander** who plays like a real staff. You fight as a **nation**, one of thirteen countries in two camps, NATO and CSTO, with the equipment it really fields, and you **choose your realism**: Vanilla, Realistic or Semi-realistic.
 
 You play the campaign, the official scenarios, the skirmish and the mod's own modes against the AI (**Logistics Front**, **Breakthrough**, **Command Post Hunt**) alone, or together in the mod's own lobbies: co-op against the AI with up to 5 players, or PvP between mod players up to 5 v 5. The official servers are never used.
+
+**6.9** is a big update, built for the game's **1.3.0** update: a new **Capture zones** mode and new host rules (**Infantry only**, air delays, supply price), a rebuilt Logistics Front (a strip-shaped base at the rear with 3 exits, 4 command vehicles per player), **entrenchment** in 5 levels, anti-tank obstacles, **Clear building** and prepared artillery points, explosion blast, night vision by equipment, new explosions and sounds, optional **Civilians**, limited nuclear weapons and radioactive zones, **Israel** playable, 8 cards per category and more playable vehicles (PT-91A, DANA, Strv 103B, Rafale C, F/A-18F...). [What's new in 6.9.](#new-69)
 
 **6.8** keeps guided missiles on their target and gets FPV drones firing again, makes the AI commander spend its money and attack with its reserve, fixes campaign missions (Kaliningrad, Ignalina, Self-service, Blockade), lists the mod's players online in **Join a lobby**, adds the **Icon size** and **Camera** settings, gives the same loadouts in every language, adds national infantry cards and fixes many vehicles (models, firing points, real weapons). [What's new in 6.8.](#new-68)
 
@@ -78,7 +80,7 @@ You play the campaign, the official scenarios, the skirmish and the mod's own mo
 
 | The mod | The battlefield | Practical |
 |---|---|---|
-| [What's new in 6.8](#new-68) · [6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [6.0](#new-60) | [Vehicles and the Arsenal](#vehicles) | [Download and install](#install) |
+| [What's new in 6.9](#new-69) · [6.8](#new-68) · [6.6](#new-66) · [6.5](#new-65) · [6.4](#new-64) · [6.2](#new-62) · [6.1](#new-61) · [6.0.3](#new-603) · [6.0.2](#new-602) · [6.0.1](#new-601) · [6.0](#new-60) | [Vehicles and the Arsenal](#vehicles) | [Download and install](#install) |
 | [Playing together](#lobbies) · [crossplay and privacy](#privacy) | [Ground war](#ground-war) | [Update or uninstall](#update) |
 | [The mod's menu](#menu) | [Air war](#air-war) | [Settings](#settings) |
 | [Your deck](#deck) | [The enemy commander](#commander) | [Where it runs](#where-it-runs) · [Questions players ask](#faq) |
@@ -87,6 +89,27 @@ You play the campaign, the official scenarios, the skirmish and the mod's own mo
 | | [Underneath it all](#underneath) | [Community](#community) · [Credits and licence](#credits) |
 
 ---
+
+<a id="new-69"></a>
+
+## 🆕 What's new in 6.9
+
+> **The 6.9 in eleven lines**
+> - **Game 1.3.0**: 6.9 is built for the game's 1.3.0 update. 6.8 no longer works on game 1.3.0.
+> - **Games**: new **Capture zones** mode (30 to 90 min); new host rules: **Infantry only**, delay before helicopters and aircraft (0 to 30 min), **Supply price per tonne**, **Income per tonne** (players and bots), **Allied AI deck** and **Guns and direct fire**.
+> - **Logistics Front**: the base becomes a strip at the rear with 3 exits, each guarded by a free anti-tank team; 4 free command vehicles per player (HQ, HQ 2, aviation, helicopters); losing them costs aircraft, helicopters or income. In **Command Post Hunt**, every main HQ must be destroyed.
+> - **Ground combat**: **entrenchment** in 5 levels shown on your squads, holes that stay, close combat against positions; engineers lay **anti-tank obstacles**; **Clear building** and **Prepared points** for the artillery; explosion blast knocks troops down and stuns them; infantry that stays still under cover hides; night vision follows each unit's real equipment, and illumination shells light up the night.
+> - **Explosions and sounds**: shell dust, shock wave, haze and real-size craters (depending on the visual effects quality); new weapon and explosion sounds, echoes, distant gunfire; the player's Chinese and French units speak their own language.
+> - **Interface and supply**: Icon scale, Minimap size, Unit names, Range circles, Alert reminders, Staff report, Friendly front line, Reinforcements en route, cover under the cursor, March in column, Board transports key; aircraft and drones no longer see supply; enemy supply markers; optional **Civilians**.
+> - **Nuclear**: limited by default to 2 aircraft per side; nuclear Pershing II and Iskander-M removed; radioactive zone after a strike, surveyed by CBRN vehicles.
+> - **Countries and vehicles**: **Israel** playable; Poland reworked; North Korea removed; 8 cards per category; more infantry; more playable vehicles: PT-91A Twardy, DANA, old Rosomak, Strv 103B, Rafale C, Z-9W, F/A-18F and CBRN vehicles, with real weapons open to everyone.
+> - **AI and fixes**: a more offensive AI that attacks in groups, holds a line and clears positions; one guided missile at a time per target; zombie scenarios, infantry thermobaric weapons and drop-down menus fixed.
+> - **Also new**: CBRN units for 8 countries, which measure the radiation; Israel plays on the NATO side; new vehicles for everyone: J-11, J-15, J-35, H-6, Leopard 2A4, 2A6 and 2A7V, RAM-II, Supercam, and the F/A-18F in the US deck; real weapons and real stats for many NATO, Chinese and Russian vehicles; with 3 players against 1 AI, the AI plays one slot per player.
+> - **More fixes**: no more infinite ammunition, fuel and money from the test range; errors at launch (80318...); the MiG-31K that saw 100 km away; radiation that removed scenario zones; German F-35A (1 bomb and 1 AIM-120 per bay); Su-25SM and its Kh-38ML on game 1.3.0; BTR-70 armour; turrets of the CBRN vehicles; the game's intro is skipped.
+
+> From 6.8, close the game, replace `Mods\BrokenArrowRealismOverhaul.dll`, then copy the `RealismOverhaul_Vehicules` folder and the **new** `RealismOverhaul_Sons` folder (the mod's sounds) into the game folder (let Windows replace the files). **Every player in a lobby needs 6.9.**
+
+The full list of changes is in the [changelog](CHANGELOG.md#69-december-2026).
 
 <a id="new-68"></a>
 
@@ -461,13 +484,13 @@ Each Chinese vehicle now has its own 3D model, its real data and the real weapon
 
 ## 📦 Download and install
 
-**Requirements:** Broken Arrow 1.2.2.1 (a legit copy), Windows, 16 GB of memory recommended (30 GB for the Highway of Death at 10 x 150 km). The DLCs are optional. MelonLoader 0.7.3 is included in the download ([github.com/LavaGang/MelonLoader](https://github.com/LavaGang/MelonLoader/releases), guide at [melonwiki.xyz](https://melonwiki.xyz/)). A **LITE** version also exists on [Nexus Mods](https://www.nexusmods.com/brokenarrow/mods/7): the mod alone, for players who already have MelonLoader 0.7.3.
+**Requirements:** Broken Arrow 1.3.0 (a legit copy), Windows, 16 GB of memory recommended (30 GB for the Highway of Death at 10 x 150 km). The DLCs are optional. MelonLoader 0.7.3 is included in the download ([github.com/LavaGang/MelonLoader](https://github.com/LavaGang/MelonLoader/releases), guide at [melonwiki.xyz](https://melonwiki.xyz/)). A **LITE** version also exists on [Nexus Mods](https://www.nexusmods.com/brokenarrow/mods/7): the mod alone, for players who already have MelonLoader 0.7.3.
 
 ### Install
 
 1. Click the green **DOWNLOAD** button at the top of this page. It opens the file on Google Drive: click **Download**, then extract the archive (Windows 11, 7-Zip or WinRAR). It holds the folder **BROKEN ARROW REALISM OVERHAUL**: the mod, MelonLoader, the music, the vehicle files, the sub-mod guides and the licence (`LICENSE BARRO.txt`).
 2. In Steam, right-click **Broken Arrow**, then **Manage**, then **Browse local files**.
-3. Open the folder **BROKEN ARROW REALISM OVERHAUL** and copy `version.dll` and the `MelonLoader`, `Mods`, `UserData`, `RealismOverhaul_Vehicules` and `RealismOverhaul_SousMods` folders into the game folder, next to `BrokenArrow.exe`. `UserData` holds the mod's music, `RealismOverhaul_Vehicules` the mod's vehicle files and `RealismOverhaul_SousMods` the guides of the BARO Workshop (the sub-mods). `LICENSE BARRO.txt` does not need to be copied.
+3. Open the folder **BROKEN ARROW REALISM OVERHAUL** and copy `version.dll` and the `MelonLoader`, `Mods`, `UserData`, `RealismOverhaul_Vehicules`, `RealismOverhaul_Sons` and `RealismOverhaul_SousMods` folders into the game folder, next to `BrokenArrow.exe`. `UserData` holds the mod's music, `RealismOverhaul_Vehicules` the mod's vehicle files, `RealismOverhaul_Sons` the mod's sounds and `RealismOverhaul_SousMods` the guides of the BARO Workshop (the sub-mods). `LICENSE BARRO.txt` does not need to be copied.
 4. Start the game from Steam with **Anti-Cheat Disabled**. The first launch takes a little longer while MelonLoader gets ready, and a console window opens: that is normal.
 5. The **mod's home screen** appears in the main menu, and a **Mod** tab in the Options window. In the Arsenal, create a deck (NATO or CSTO, then your country), or copy the default deck of your country.
 
@@ -485,10 +508,10 @@ Each Chinese vehicle now has its own 3D model, its real data and the real weapon
 <a id="update"></a>
 
 ### Update from an older version
-Download the new archive with the **DOWNLOAD** button. **From 6.7, or any version from 6.0.2 on**, close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the new `RealismOverhaul_Vehicules` folder into the game folder, letting Windows replace the files. Keep MelonLoader 0.7.3 and the other folders as they are; your decks are kept. The first launch after the game update to 1.2.2 takes a few more minutes while MelonLoader rebuilds its files. **From an older version, delete the old `RealismOverhaul_Vehicules` folder from the game folder before you copy anything**: the old files of the 5.9.x versions are no longer used. Then copy the new files and folders over the old ones, open your decks and check them. To play together, you and your friends need exactly the same version, 6.8: otherwise the lobby list shows **Wrong version**.
+Download the new archive with the **DOWNLOAD** button. **From 6.8, or any version from 6.0.2 on**, close the game, replace `Mods\BrokenArrowRealismOverhaul.dll` and copy the new `RealismOverhaul_Vehicules` folder and the `RealismOverhaul_Sons` folder (new in 6.9: the mod's sounds) into the game folder, letting Windows replace the files. Keep MelonLoader 0.7.3 and the other folders as they are; your decks are kept. The first launch after the game update to 1.3.0 takes a few more minutes while MelonLoader rebuilds its files. **From an older version, delete the old `RealismOverhaul_Vehicules` folder from the game folder before you copy anything**: the old files of the 5.9.x versions are no longer used. Then copy the new files and folders over the old ones, open your decks and check them. To play together, you and your friends need exactly the same version, 6.9: otherwise the lobby list shows **Wrong version**.
 
 ### Uninstall
-Delete `Mods\BrokenArrowRealismOverhaul.dll`, the `UserData\RealismOverhaul...` folders, the `RealismOverhaul_Vehicules` folder and the `RealismOverhaul_SousMods` folder. To remove MelonLoader too, delete `version.dll` and the `MelonLoader` folder. The game's own divisions and menu come back, exactly as before.
+Delete `Mods\BrokenArrowRealismOverhaul.dll`, the `UserData\RealismOverhaul...` folders, the `RealismOverhaul_Vehicules`, `RealismOverhaul_Sons` and `RealismOverhaul_SousMods` folders. To remove MelonLoader too, delete `version.dll` and the `MelonLoader` folder. The game's own divisions and menu come back, exactly as before.
 
 > [!TIP]
 > Before uninstalling, keep a copy of your `Decks` folder (`%USERPROFILE%\AppData\LocalLow\SteelBalalaikaStudio\BrokenArrow\Decks`). Decks built on the mod's divisions only make sense with the mod.
@@ -1082,6 +1105,7 @@ Found something else? Click the game's bug button 🐞: the **Report a mod bug**
 
 | Version | Date | Highlights |
 |:-:|:-:|---|
+| **6.9** | December 2026 | Built for game 1.3.0; CBRN units for 8 countries; Capture zones mode and new host rules (Infantry only, air delays, supply price); rebuilt Logistics Front with 3 exits and 4 command vehicles per player; entrenchment in 5 levels, anti-tank obstacles, Clear building, prepared artillery points; explosion blast, night vision by equipment, new explosions and sounds; optional civilians; limited nuclear weapons and radioactive zones; Israel playable; 8 cards per category; PT-91A, DANA, Strv 103B, Rafale C, F/A-18F and more. |
 | **6.8** | November 2026 | Guided missiles that keep their target and FPV drones that fire again; an AI that spends its money and attacks with its reserve; campaign fixes (Kaliningrad, Ignalina, Self-service, Blockade); mod players online in Join a lobby; Icon size and Camera settings; the same loadouts in every language; national infantry cards; many vehicles fixed (models, firing points, real weapons). |
 | **6.7** | November 2026 | Compatible with the game's 1.2.2.1 update; real sight ranges back; radars link long-range air defence; PLB-625; Vehicle routes setting; a more logical AI; weather and scenario editor fixes; 2K12 Kub, Mirage 2000-5F, ZU-23-2, Mengshi, Hilux. |
 | **6.6** | November 2026 | PCM faction (armed groups played by the AI, solo); Squad reinforcement setting; Breakthrough with no time limit; reversing in solo; a less passive AI that keeps its distances and no longer sees through smoke; fixes for games between friends; networked air defence, hypersonic missiles, ships against helicopters, Reostat radar; aircraft that no longer hunt on their own, one missile per target, guns against the ground, new loadouts; real kamikaze drones and autocannon penetration; mine plough for the ESV; AI aircraft that no longer turn back without firing in front of a known air defence; the scenario script's units left to the script; less memory and fewer stutters for 3D vehicles; Arsenal crash fixed. |
@@ -1165,6 +1189,6 @@ Found something else? Click the game's bug button 🐞: the **Report a mod bug**
 > [!IMPORTANT]
 > **© 2026 tassassinno74. All rights reserved.** You are welcome to download the mod and play it. Re-uploading it anywhere (Steam, Steam Workshop, Nexus Mods, ModDB or any other site), redistributing it, reusing its code or data, or publishing modified versions without the author's written permission is not allowed. Full terms: [LICENSE](LICENSE). MelonLoader, included in the ALL-IN-ONE archive, keeps its own licence (Apache 2.0, file included).
 
-<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.8-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.8"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="by tassassinno74"></p>
+<p align="center"><img src="https://img.shields.io/badge/Broken%20Arrow%20Realism%20Overhaul-6.9-2ea44f?style=flat-square" alt="Broken Arrow Realism Overhaul 6.9"> <img src="https://img.shields.io/badge/by-tassassinno74-555555?style=flat-square" alt="by tassassinno74"></p>
 
 <div align="right"><a href="#top">back to top</a></div>
